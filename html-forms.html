@@ -1,0 +1,1631 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - النماذج | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="active">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - النماذج (Forms)</h1>
+      <p>
+        النماذج في HTML هي الوسيلة الأساسية للتفاعل بين المستخدم والموقع. تتيح
+        النماذج جمع البيانات من المستخدمين: تسجيل الدخول، التسجيل، البحث،
+        التعليقات، الطلبات، والمزيد.
+      </p>
+
+      <!-- ==================== form ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;form&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;form&gt;</code> هو الحاوية الرئيسية لأي مجموعة من عناصر
+          الإدخال. يُستخدم لتجميع الحقول التي يملأها المستخدم وإرسالها إلى
+          الخادم (Server) للمعالجة. يحدد <code>&lt;form&gt;</code> كيفية إرسال
+          البيانات (الطريقة، العنوان، الترميز).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>action</code></td>
+            <td>عنوان URL لإرسال البيانات</td>
+            <td>"/submit", "https://api.example.com/send"</td>
+          </tr>
+          <tr>
+            <td><code>method</code></td>
+            <td>طريقة إرسال البيانات</td>
+            <td>"get" (URL), "post" (Body)</td>
+          </tr>
+          <tr>
+            <td><code>enctype</code></td>
+            <td>ترميز البيانات المرسلة</td>
+            <td>
+              "application/x-www-form-urlencoded", "multipart/form-data",
+              "text/plain"
+            </td>
+          </tr>
+          <tr>
+            <td><code>target</code></td>
+            <td>نافذة استجابة الإرسال</td>
+            <td>"_self", "_blank"</td>
+          </tr>
+          <tr>
+            <td><code>autocomplete</code></td>
+            <td>تمكين/تعطيل الإكمال التلقائي</td>
+            <td>"on", "off"</td>
+          </tr>
+          <tr>
+            <td><code>novalidate</code></td>
+            <td>تعطيل التحقق الافتراضي</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>اسم النموذج</td>
+            <td>"loginForm"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;form</span>
+          <span class="attr">action</span>=<span class="value">"/submit"</span>
+          <span class="attr">method</span>=<span class="value">"post"</span>
+          <span class="attr">autocomplete</span>=<span class="value">"on"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;label</span>
+          <span class="attr">for</span>=<span class="value">"email"</span
+          ><span class="tag">&gt;</span
+          ><span class="text">البريد الإلكتروني:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"email"</span>
+          <span class="attr">id</span>=<span class="value">"email"</span>
+          <span class="attr">name</span>=<span class="value">"email"</span>
+          <span class="attr">required</span><span class="tag">&gt;</span
+          ><br /><br />
+          &nbsp;&nbsp;<span class="tag">&lt;label</span>
+          <span class="attr">for</span>=<span class="value">"password"</span
+          ><span class="tag">&gt;</span><span class="text">كلمة المرور:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"password"</span>
+          <span class="attr">id</span>=<span class="value">"password"</span>
+          <span class="attr">name</span>=<span class="value">"password"</span>
+          <span class="attr">required</span><span class="tag">&gt;</span
+          ><br /><br />
+          &nbsp;&nbsp;<span class="tag">&lt;button</span>
+          <span class="attr">type</span>=<span class="value">"submit"</span
+          ><span class="tag">&gt;</span><span class="text">تسجيل الدخول</span
+          ><span class="tag">&lt;/button&gt;</span><br />
+          <span class="tag">&lt;/form&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>method="post"</code> للبيانات الحساسة (كلمات المرور،
+            معلومات شخصية)
+          </li>
+          <li>
+            استخدم <code>method="get"</code> للبحث والفلترة (لأن البيانات تظهر
+            في URL)
+          </li>
+          <li>
+            استخدم <code>enctype="multipart/form-data"</code> عند رفع الملفات
+          </li>
+          <li>لا تضع نماذج متداخلة (form داخل form)</li>
+        </ul>
+      </div>
+
+      <!-- ==================== input text ==================== -->
+      <div class="card">
+        <h2>
+          📌 العنصر: <span class="tag-display">&lt;input type="text"&gt;</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حقل الإدخال النصي هو الحقل العام لإدخال أي نص قصير. يُستخدم للأسماء،
+          العناوين، الموضوعات، أو أي بيانات نصية قصيرة لا تتطلب تنسيقاً خاصاً.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>اسم الحقل عند الإرسال</td>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>القيمة الافتراضية</td>
+          </tr>
+          <tr>
+            <td><code>placeholder</code></td>
+            <td>نص توجيهي يختفي عند الكتابة</td>
+          </tr>
+          <tr>
+            <td><code>maxlength</code></td>
+            <td>أقصى عدد أحرف</td>
+          </tr>
+          <tr>
+            <td><code>minlength</code></td>
+            <td>أقل عدد أحرف</td>
+          </tr>
+          <tr>
+            <td><code>required</code></td>
+            <td>جعل الحقل إلزامياً</td>
+          </tr>
+          <tr>
+            <td><code>readonly</code></td>
+            <td>للقراءة فقط</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>تعطيل الحقل</td>
+          </tr>
+          <tr>
+            <td><code>size</code></td>
+            <td>عرض الحقل بالأحرف</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم - <code>&lt;input&gt;</code> هو عنصر فارغ.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"fullname"</span
+          ><span class="tag">&gt;</span><span class="text">الاسم الكامل:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"text"</span>
+          <span class="attr">id</span>=<span class="value">"fullname"</span>
+          <span class="attr">name</span>=<span class="value">"fullname"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">placeholder</span>=<span class="value"
+            >"أدخل اسمك الكامل"</span
+          >
+          <span class="attr">maxlength</span>=<span class="value">"50"</span>
+          <span class="attr">required</span><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            لا تستخدم <code>type="text"</code> لكل شيء - استخدم الأنواع المتخصصة
+            (email, tel, url)
+          </li>
+          <li>
+            خاصية <code>placeholder</code> ليست بديلاً عن
+            <code>&lt;label&gt;</code> - استخدمهما معاً
+          </li>
+          <li>
+            استخدم <code>autocomplete</code> لمساعدة المتصفح في ملء الحقول
+            تلقائياً
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== input email ==================== -->
+      <div class="card">
+        <h2>
+          📌 العنصر: <span class="tag-display">&lt;input type="email"&gt;</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حقل الإدخال الخاص بعناوين البريد الإلكتروني. يتحقق المتصفح تلقائياً من
+          صحة التنسيق (يجب أن يحتوي على @ ونطاق صالح). يظهر لوحة مفاتيح محسّنة
+          على الأجهزة المحمولة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>
+          نفس خصائص <code>type="text"</code> بالإضافة إلى
+          <code>multiple</code> للسماح بعناوين متعددة مفصولة بفاصلة.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"email"</span
+          ><span class="tag">&gt;</span
+          ><span class="text">البريد الإلكتروني:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"email"</span>
+          <span class="attr">id</span>=<span class="value">"email"</span>
+          <span class="attr">name</span>=<span class="value">"email"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">placeholder</span>=<span class="value"
+            >"example@domain.com"</span
+          >
+          <span class="attr">required</span><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            التحقق الأساسي يتحقق فقط من وجود @ - استخدم التحقق الجانبي
+            (Server-side) للتحقق الكامل
+          </li>
+          <li>استخدم <code>multiple</code> للسماح بإدخال عدة عناوين بريد</li>
+          <li>على الأجهزة المحمولة، يظهر رمز @ في لوحة المفاتيح</li>
+        </ul>
+      </div>
+
+      <!-- ==================== input password ==================== -->
+      <div class="card">
+        <h2>
+          📌 العنصر:
+          <span class="tag-display">&lt;input type="password"&gt;</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حقل إدخال كلمة المرور. يخفي النص المُدخل باستخدام رموز (عادةً نقاط
+          سوداء) لحماية البيانات من المراقبة البصرية.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>نفس خصائص <code>type="text"</code>.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"pass"</span
+          ><span class="tag">&gt;</span><span class="text">كلمة المرور:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"password"</span>
+          <span class="attr">id</span>=<span class="value">"pass"</span>
+          <span class="attr">name</span>=<span class="value">"password"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">minlength</span>=<span class="value"
+            >"8"</span
+          >
+          <span class="attr">required</span><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>الإخفاء البصري لا يعني الأمان - يجب إرسال البيانات عبر HTTPS</li>
+          <li>استخدم <code>minlength</code> لفرض حد أدنى لطول كلمة المرور</li>
+          <li>فكر في إضافة زر "إظهار كلمة المرور" باستخدام JavaScript</li>
+          <li>لا يخفي المتصفح كلمة المرور من أدوات المطورين (DevTools)</li>
+        </ul>
+      </div>
+
+      <!-- ==================== input number ==================== -->
+      <div class="card">
+        <h2>
+          📌 العنصر:
+          <span class="tag-display">&lt;input type="number"&gt;</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حقل إدخال الأرقام. يظهر أزرار زيادة/نقصان (Spinner) في معظم المتصفحات
+          ويظهر لوحة أرقومية على الأجهزة المحمولة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>min</code></td>
+            <td>أقل قيمة مسموحة</td>
+          </tr>
+          <tr>
+            <td><code>max</code></td>
+            <td>أقصى قيمة مسموحة</td>
+          </tr>
+          <tr>
+            <td><code>step</code></td>
+            <td>قيمة الزيادة/النقصان (افتراضي 1)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"age"</span
+          ><span class="tag">&gt;</span><span class="text">العمر:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"number"</span>
+          <span class="attr">id</span>=<span class="value">"age"</span>
+          <span class="attr">name</span>=<span class="value">"age"</span><br />
+          &nbsp;&nbsp;<span class="attr">min</span>=<span class="value"
+            >"18"</span
+          >
+          <span class="attr">max</span>=<span class="value">"100"</span>
+          <span class="attr">step</span>=<span class="value">"1"</span>
+          <span class="attr">required</span><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>min</code> و <code>max</code> لتقييد النطاق المسموح
+          </li>
+          <li>استخدم <code>step</code> للتحكم في الدقة (مثل "0.01" للعملة)</li>
+          <li>
+            تجنب <code>type="number"</code> للبيانات التي تبدو كأرقام لكنها ليست
+            كذلك (مثل رقم الهاتف)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== input search ==================== -->
+      <div class="card">
+        <h2>
+          📌 العنصر:
+          <span class="tag-display">&lt;input type="search"&gt;</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حقل إدخال مخصص للبحث. يشبه <code>type="text"</code> لكنه يضيف زر مسح
+          (X) في بعض المتصفحات ويُتيح للمتصفح تذكر عمليات البحث السابقة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>نفس خصائص <code>type="text"</code>.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"search"</span
+          ><span class="tag">&gt;</span><span class="text">البحث:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"search"</span>
+          <span class="attr">id</span>=<span class="value">"search"</span>
+          <span class="attr">name</span>=<span class="value">"q"</span><br />
+          &nbsp;&nbsp;<span class="attr">placeholder</span>=<span class="value"
+            >"ابحث في الموقع..."</span
+          ><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدمه دائماً لحقول البحث لتحسين تجربة المستخدم</li>
+          <li>زر المسح (X) يظهر في Chrome و Safari تلقائياً</li>
+          <li>يمكن إخفاء زر المسح باستخدام CSS إذا أردت</li>
+        </ul>
+      </div>
+
+      <!-- ==================== input tel ==================== -->
+      <div class="card">
+        <h2>
+          📌 العنصر: <span class="tag-display">&lt;input type="tel"&gt;</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حقل إدخال رقم الهاتف. يظهر لوحة مفاتيح رقمية على الأجهزة المحمولة. لا
+          يتحقق المتصفح من صحة التنسيق تلقائياً - يجب استخدام
+          <code>pattern</code> للتحقق.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>pattern</code></td>
+            <td>تعبير نمطي للتحقق (مثل "[0-9]{10}")</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"phone"</span
+          ><span class="tag">&gt;</span><span class="text">رقم الهاتف:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"tel"</span>
+          <span class="attr">id</span>=<span class="value">"phone"</span>
+          <span class="attr">name</span>=<span class="value">"phone"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">placeholder</span>=<span class="value"
+            >"0500000000"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">pattern</span>=<span class="value"
+            >"[0-9]{10}"</span
+          >
+          <span class="attr">required</span><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدم <code>pattern</code> لتحديد تنسيق رقم الهاتف المتوقع</li>
+          <li>
+            لا تستخدم <code>type="number"</code> لأرقام الهواتف - فالأصفار قد
+            تُحذف
+          </li>
+          <li>
+            على الأجهزة المحمولة، يظهر لوحة مفاتيح رقمية مع رموز + و - و #
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== input url ==================== -->
+      <div class="card">
+        <h2>
+          📌 العنصر: <span class="tag-display">&lt;input type="url"&gt;</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حقل إدخال لعناوين URL. يتحقق المتصفح من صحة التنسيق (يجب أن يبدأ بـ
+          http:// أو https:// أو بروتوكول صالح).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>نفس خصائص <code>type="text"</code>.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"website"</span
+          ><span class="tag">&gt;</span
+          ><span class="text">الموقع الإلكتروني:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"url"</span>
+          <span class="attr">id</span>=<span class="value">"website"</span>
+          <span class="attr">name</span>=<span class="value">"website"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">placeholder</span>=<span class="value"
+            >"https://example.com"</span
+          ><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>التحقق الأساسي يتطلب بروتوكول صالح</li>
+          <li>على الأجهزة المحمولة، قد تظهر زر .com أو / بشكل بارز</li>
+        </ul>
+      </div>
+
+      <!-- ==================== input date/time types ==================== -->
+      <div class="card">
+        <h2>
+          📌 العناصر:
+          <span class="tag-display"
+            >&lt;input type="date/time/datetime-local/month/week"&gt;</span
+          >
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          أنواع الإدخال الزمنية تتيح للمستخدم إدخال تواريخ وأوقات باستخدام منتقي
+          (Picker) أصلي في المتصفح.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>النوع</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>date</code></td>
+            <td>تاريخ (YYYY-MM-DD)</td>
+          </tr>
+          <tr>
+            <td><code>time</code></td>
+            <td>وقت (HH:MM)</td>
+          </tr>
+          <tr>
+            <td><code>datetime-local</code></td>
+            <td>تاريخ ووقت بدون منطقة زمنية</td>
+          </tr>
+          <tr>
+            <td><code>month</code></td>
+            <td>شهر وسنة (YYYY-MM)</td>
+          </tr>
+          <tr>
+            <td><code>week</code></td>
+            <td>أسبوع وسنة (YYYY-W##)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"birthdate"</span
+          ><span class="tag">&gt;</span><span class="text">تاريخ الميلاد:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"date"</span>
+          <span class="attr">id</span>=<span class="value">"birthdate"</span>
+          <span class="attr">name</span>=<span class="value">"birthdate"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">min</span>=<span class="value"
+            >"1900-01-01"</span
+          >
+          <span class="attr">max</span>=<span class="value">"2024-12-31"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"meeting"</span
+          ><span class="tag">&gt;</span><span class="text">وقت الاجتماع:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value"
+            >"datetime-local"</span
+          >
+          <span class="attr">id</span>=<span class="value">"meeting"</span>
+          <span class="attr">name</span>=<span class="value">"meeting"</span
+          ><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>التوافقية متفاوتة - Safari (على Desktop) لا يدعم كل الأنواع</li>
+          <li>استخدم مكتبات JavaScript احتياطية للتوافقية الكاملة</li>
+          <li>التنسيق القياسي هو ISO 8601: YYYY-MM-DD</li>
+        </ul>
+      </div>
+
+      <!-- ==================== radio ==================== -->
+      <div class="card">
+        <h2>
+          📌 العنصر: <span class="tag-display">&lt;input type="radio"&gt;</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          زر الاختيار الواحد (Radio Button) يتيح للمستخدم اختيار خيار واحد فقط
+          من مجموعة خيارات. تُجمع الأزرار باستخدام نفس قيمة <code>name</code>.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>يجب أن تكون متطابقة لجميع الخيارات في المجموعة</td>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>القيمة المرسلة عند الاختيار</td>
+          </tr>
+          <tr>
+            <td><code>checked</code></td>
+            <td>تحديد الخيار افتراضياً</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">اختر طريقة الدفع:</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"radio"</span>
+          <span class="attr">id</span>=<span class="value">"card"</span>
+          <span class="attr">name</span>=<span class="value">"payment"</span>
+          <span class="attr">value</span>=<span class="value">"card"</span>
+          <span class="attr">checked</span><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"card"</span
+          ><span class="tag">&gt;</span><span class="text">بطاقة ائتمان</span
+          ><span class="tag">&lt;/label&gt;&lt;br&gt;</span><br /><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"radio"</span>
+          <span class="attr">id</span>=<span class="value">"cash"</span>
+          <span class="attr">name</span>=<span class="value">"payment"</span>
+          <span class="attr">value</span>=<span class="value">"cash"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"cash"</span
+          ><span class="tag">&gt;</span><span class="text">نقداً</span
+          ><span class="tag">&lt;/label&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن تكون <code>name</code> متطابقة لجميع الأزرار في نفس المجموعة
+          </li>
+          <li>استخدم <code>checked</code> لتحديد قيمة افتراضية واحدة</li>
+          <li>
+            لا يمكن إلغاء تحديد radio بالنقر عليه مرة أخرى (استخدم checkbox
+            بدلاً منه)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== checkbox ==================== -->
+      <div class="card">
+        <h2>
+          📌 العنصر:
+          <span class="tag-display">&lt;input type="checkbox"&gt;</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          مربع الاختيار (Checkbox) يتيح للمuser اختيار عدة خيارات من مجموعة، أو
+          تفعيل/تعطيل خيار واحد (مثل "أوافق على الشروط"). يمكن تحديد عدة مربعات
+          بنفس <code>name</code> (ستُرسل كمصفوفة) أو <code>name</code> مختلفة
+          (ستُرسل كقيم منفصلة).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>اسم الحقل</td>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>القيمة المرسلة عند التحديد</td>
+          </tr>
+          <tr>
+            <td><code>checked</code></td>
+            <td>تحديد الخيار افتراضياً</td>
+          </tr>
+          <tr>
+            <td><code>indeterminate</code></td>
+            <td>حالة غير محددة (JavaScript)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">اختر المهارات:</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"checkbox"</span>
+          <span class="attr">id</span>=<span class="value">"html"</span>
+          <span class="attr">name</span>=<span class="value">"skills"</span>
+          <span class="attr">value</span>=<span class="value">"html"</span>
+          <span class="attr">checked</span><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"html"</span
+          ><span class="tag">&gt;</span><span class="text">HTML</span
+          ><span class="tag">&lt;/label&gt;&lt;br&gt;</span><br /><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"checkbox"</span>
+          <span class="attr">id</span>=<span class="value">"css"</span>
+          <span class="attr">name</span>=<span class="value">"skills"</span>
+          <span class="attr">value</span>=<span class="value">"css"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"css"</span
+          ><span class="tag">&gt;</span><span class="text">CSS</span
+          ><span class="tag">&lt;/label&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>يمكن تحديد/إلغاء تحديد checkbox بالنقر عليه</li>
+          <li>
+            للموافقة على الشروط، استخدم checkbox واحدة مع
+            <code>name="agree"</code> و <code>required</code>
+          </li>
+          <li>يمكن تنسيق checkbox بشكل مخصص باستخدام CSS</li>
+        </ul>
+      </div>
+
+      <!-- ==================== select ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;select&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;select&gt;</code> يُنشئ قائمة منسدلة (Dropdown) تحتوي
+          على خيارات. يتيح للمستخدم اختيار خيار واحد (افتراضياً) أو عدة خيارات
+          (مع <code>multiple</code>). يُستخدم عندما تكون الخيارات معروفة مسبقاً
+          وعددها محدود.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>اسم الحقل</td>
+            <td>"country"</td>
+          </tr>
+          <tr>
+            <td><code>size</code></td>
+            <td>عدد الخيارات المرئية</td>
+            <td>"5"</td>
+          </tr>
+          <tr>
+            <td><code>multiple</code></td>
+            <td>السماح باختيار متعدد</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>required</code></td>
+            <td>جعل الحقل إلزامياً</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>تعطيل القائمة</td>
+            <td>بدون قيمة</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"country"</span
+          ><span class="tag">&gt;</span><span class="text">البلد:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;select</span> <span class="attr">id</span>=<span
+            class="value"
+            >"country"</span
+          >
+          <span class="attr">name</span>=<span class="value">"country"</span>
+          <span class="attr">required</span><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">""</span>
+          <span class="attr">disabled</span> <span class="attr">selected</span
+          ><span class="tag">&gt;</span><span class="text">اختر بلدك</span
+          ><span class="tag">&lt;/option&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"sa"</span
+          ><span class="tag">&gt;</span><span class="text">السعودية</span
+          ><span class="tag">&lt;/option&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"ae"</span
+          ><span class="tag">&gt;</span><span class="text">الإمارات</span
+          ><span class="tag">&lt;/option&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"kw"</span
+          ><span class="tag">&gt;</span><span class="text">الكويت</span
+          ><span class="tag">&lt;/option&gt;</span><br />
+          <span class="tag">&lt;/select&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;option value="" disabled selected&gt;</code> لإنشاء
+            placeholder
+          </li>
+          <li>استخدم <code>&lt;optgroup&gt;</code> لتجميع الخيارات</li>
+          <li>
+            يمكن تنسيق select بشكل مخصص باستخدام CSS (صعب بعض الشيء في Safari)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== option ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;option&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;option&gt;</code> يمثل خياراً واحداً داخل قائمة
+          <code>&lt;select&gt;</code> أو <code>&lt;datalist&gt;</code>. يحتوي
+          على النص المرئي للمستخدم وقيمة <code>value</code> التي تُرسل للخادم.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>القيمة المرسلة</td>
+            <td>"sa"</td>
+          </tr>
+          <tr>
+            <td><code>selected</code></td>
+            <td>تحديد افتراضي</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>تعطيل الخيار</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>label</code></td>
+            <td>تسمية مختصرة</td>
+            <td>"SA"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline (داخل select).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"sa"</span>
+          <span class="attr">selected</span><span class="tag">&gt;</span
+          ><span class="text">السعودية</span
+          ><span class="tag">&lt;/option&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>إذا لم تحدد <code>value</code>، سترسل النص الداخلي كقيمة</li>
+          <li>يمكن تعطيل خيار معين باستخدام <code>disabled</code></li>
+        </ul>
+      </div>
+
+      <!-- ==================== optgroup ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;optgroup&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;optgroup&gt;</code> يُستخدم لتجميع خيارات متعلقة داخل
+          <code>&lt;select&gt;</code> تحت عنوان فرعي. يساعد في تنظيم القوائم
+          الطويلة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>label</code></td>
+            <td>عنوان المجموعة (إلزامي)</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>تعطيل المجموعة بأكملها</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block (داخل select).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;select</span>
+          <span class="attr">name</span>=<span class="value">"cars"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;optgroup</span>
+          <span class="attr">label</span>=<span class="value"
+            >"سيارات ألمانية"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"bmw"</span
+          ><span class="tag">&gt;</span><span class="text">BMW</span
+          ><span class="tag">&lt;/option&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"audi"</span
+          ><span class="tag">&gt;</span><span class="text">Audi</span
+          ><span class="tag">&lt;/option&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/optgroup&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;optgroup</span>
+          <span class="attr">label</span>=<span class="value"
+            >"سيارات يابانية"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"toyota"</span
+          ><span class="tag">&gt;</span><span class="text">Toyota</span
+          ><span class="tag">&lt;/option&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"honda"</span
+          ><span class="tag">&gt;</span><span class="text">Honda</span
+          ><span class="tag">&lt;/option&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/optgroup&gt;</span><br />
+          <span class="tag">&lt;/select&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            خاصية <code>label</code> إلزامية في <code>&lt;optgroup&gt;</code>
+          </li>
+          <li>لا يمكن تحديد خيار داخل optgroup disabled بشكل افتراضي</li>
+          <li>عنوان optgroup لا يمكن اختياره - هو فقط للتنظيم البصري</li>
+        </ul>
+      </div>
+
+      <!-- ==================== textarea ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;textarea&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;textarea&gt;</code> يُنشئ حقل إدخال نصي متعدد الأسطر.
+          يُستخدم للتعليقات، الوصف، الرسائل، أو أي نص طويل. على عكس
+          <code>&lt;input&gt;</code>، يمكن للمستخدم كتابة عدة أسطر.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>اسم الحقل</td>
+          </tr>
+          <tr>
+            <td><code>rows</code></td>
+            <td>عدد الأسطر المرئية</td>
+          </tr>
+          <tr>
+            <td><code>cols</code></td>
+            <td>عدد الأحرف في العرض</td>
+          </tr>
+          <tr>
+            <td><code>maxlength</code></td>
+            <td>أقصى عدد أحرف</td>
+          </tr>
+          <tr>
+            <td><code>minlength</code></td>
+            <td>أقل عدد أحرف</td>
+          </tr>
+          <tr>
+            <td><code>placeholder</code></td>
+            <td>نص توجيهي</td>
+          </tr>
+          <tr>
+            <td><code>required</code></td>
+            <td>إلزامي</td>
+          </tr>
+          <tr>
+            <td><code>readonly</code></td>
+            <td>للقراءة فقط</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>تعطيل</td>
+          </tr>
+          <tr>
+            <td><code>wrap</code></td>
+            <td>كيفية التفاف النص (soft, hard)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Form Element.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"message"</span
+          ><span class="tag">&gt;</span><span class="text">رسالتك:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;textarea</span>
+          <span class="attr">id</span>=<span class="value">"message"</span>
+          <span class="attr">name</span>=<span class="value">"message"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">rows</span>=<span class="value"
+            >"5"</span
+          >
+          <span class="attr">cols</span>=<span class="value">"40"</span><br />
+          &nbsp;&nbsp;<span class="attr">placeholder</span>=<span class="value"
+            >"اكتب رسالتك هنا..."</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">maxlength</span>=<span class="value"
+            >"500"</span
+          ><span class="tag">&gt;&lt;/textarea&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم CSS (width/height) بدلاً من rows/cols للتحكم الدقيق في الحجم
+          </li>
+          <li>
+            النص المبدئي يوضع بين وسمي الفتح والإغلاق (وليس في خاصية value)
+          </li>
+          <li>
+            يمكن تغيير حجم textarea من قبل المستخدم افتراضياً (استخدم CSS
+            resize: none لمنع ذلك)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== label ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;label&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;label&gt;</code> يُستخدم لتحديد تسمية (Label) لعنصر
+          إدخال. يربط <code>&lt;label&gt;</code> بين النص الوصفي وعنصر النموذج،
+          مما يحسن إمكانية الوصول بشكل كبير. عند النقر على
+          <code>&lt;label&gt;</code>، يتم التركيز على عنصر الإدخال المرتبط.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>for</code></td>
+            <td>معرف عنصر الإدخال المرتبط (يجب أن يطابق id)</td>
+          </tr>
+          <tr>
+            <td><code>form</code></td>
+            <td>معرف النموذج (إذا كان Label خارج النموذج)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- الربط باستخدام for + id --&gt;</span
+          ><br />
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"username"</span
+          ><span class="tag">&gt;</span><span class="text">اسم المستخدم:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"text"</span>
+          <span class="attr">id</span>=<span class="value">"username"</span>
+          <span class="attr">name</span>=<span class="value">"username"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="comment">&lt;!-- الربط بالتداخل (Implicit) --&gt;</span
+          ><br />
+          <span class="tag">&lt;label&gt;</span><br />
+          &nbsp;&nbsp;<span class="text">البريد الإلكتروني:</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"email"</span>
+          <span class="attr">name</span>=<span class="value">"email"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;/label&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>for</code> + <code>id</code> دائماً - لا تعتمد على
+            التداخل فقط
+          </li>
+          <li>لا تضع عناصر Heading داخل <code>&lt;label&gt;</code></li>
+          <li>
+            يمكن أن يحتوي <code>&lt;label&gt;</code> على عنصر إدخال واحد فقط
+          </li>
+          <li>
+            النقر على <code>&lt;label&gt;</code> ينشط radio/checkbox المرتبطة
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== fieldset ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;fieldset&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;fieldset&gt;</code> يُستخدم لتجميع مجموعة من حقول
+          النموذج المتعلقة معاً. يرسم حداً حول المجموعة (افتراضياً) ويمكن إرفاق
+          عنوان باستخدام <code>&lt;legend&gt;</code>. يُستخدم لتنظيم النماذج
+          الكبيرة وجعلها أسهل في الفهم.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>تعطيل جميع العناصر داخل المجموعة</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>اسم المجموعة</td>
+            <td>"personalInfo"</td>
+          </tr>
+          <tr>
+            <td><code>form</code></td>
+            <td>معرف النموذج المرتبط</td>
+            <td>"myForm"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;fieldset&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;legend&gt;</span
+          ><span class="text">معلومات شخصية</span
+          ><span class="tag">&lt;/legend&gt;</span><br /><br />
+          &nbsp;&nbsp;<span class="tag">&lt;label</span>
+          <span class="attr">for</span>=<span class="value">"fname"</span
+          ><span class="tag">&gt;</span><span class="text">الاسم:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"text"</span>
+          <span class="attr">id</span>=<span class="value">"fname"</span>
+          <span class="attr">name</span>=<span class="value">"fname"</span
+          ><span class="tag">&gt;&lt;br&gt;&lt;br&gt;</span><br /><br />
+          &nbsp;&nbsp;<span class="tag">&lt;label</span>
+          <span class="attr">for</span>=<span class="value">"lname"</span
+          ><span class="tag">&gt;</span><span class="text">اللقب:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"text"</span>
+          <span class="attr">id</span>=<span class="value">"lname"</span>
+          <span class="attr">name</span>=<span class="value">"lname"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;/fieldset&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;fieldset&gt;</code> لتقسيم النماذج الطويلة إلى
+            أقسام منطقية
+          </li>
+          <li>
+            يجب أن يحتوي <code>&lt;fieldset&gt;</code> على
+            <code>&lt;legend&gt;</code> كأول عنصر
+          </li>
+          <li>يمكن تعطيل مجموعة كاملة باستخدام <code>disabled</code></li>
+          <li>يمكن استخدام CSS لإزالة/تنسيق الحد الافتراضي</li>
+        </ul>
+      </div>
+
+      <!-- ==================== legend ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;legend&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;legend&gt;</code> يُستخدم لإضافة عنوان لمجموعة
+          <code>&lt;fieldset&gt;</code>. يُعرض بشكل افتراضي كجزء من الحد العلوي
+          للـ fieldset. يساعد في توضيح الغرض من مجموعة الحقول.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block (داخل fieldset).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;fieldset&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;legend&gt;</span
+          ><span class="text">طريقة الشحن</span
+          ><span class="tag">&lt;/legend&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"radio"</span>
+          <span class="attr">name</span>=<span class="value">"shipping"</span>
+          <span class="attr">value</span>=<span class="value">"standard"</span
+          ><span class="tag">&gt;</span><span class="text"> عادي&lt;br&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"radio"</span>
+          <span class="attr">name</span>=<span class="value">"shipping"</span>
+          <span class="attr">value</span>=<span class="value">"express"</span
+          ><span class="tag">&gt;</span><span class="text"> سريع</span><br />
+          <span class="tag">&lt;/fieldset&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;legend&gt;</code> أول عنصر داخل
+            <code>&lt;fieldset&gt;</code>
+          </li>
+          <li>
+            يمكن أن يحتوي <code>&lt;fieldset&gt;</code> على
+            <code>&lt;legend&gt;</code> واحد فقط
+          </li>
+          <li>يمكن تنسيق <code>&lt;legend&gt;</code> باستخدام CSS</li>
+        </ul>
+      </div>
+
+      <!-- ==================== datalist ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;datalist&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;datalist&gt;</code> يُستخدم لإنشاء قائمة اقتراحات
+          (Autocomplete) لحقل إدخال. يختلف عن <code>&lt;select&gt;</code> في أن
+          المستخدم يمكنه كتابة أي قيمة - الاقتراحات هي للمساعدة فقط. يُستخدم مع
+          <code>&lt;input&gt;</code> باستخدام خاصية <code>list</code>.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>
+          لا توجد خصائص خاصة. يستخدم <code>&lt;option&gt;</code> داخل
+          <code>&lt;datalist&gt;</code> بدون <code>value</code> (أو مع value).
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;label</span> <span class="attr">for</span>=<span
+            class="value"
+            >"browser"</span
+          ><span class="tag">&gt;</span><span class="text">المتصفح المفضل:</span
+          ><span class="tag">&lt;/label&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"text"</span>
+          <span class="attr">id</span>=<span class="value">"browser"</span>
+          <span class="attr">name</span>=<span class="value">"browser"</span>
+          <span class="attr">list</span>=<span class="value">"browsers"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="tag">&lt;datalist</span>
+          <span class="attr">id</span>=<span class="value">"browsers"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"Chrome"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"Firefox"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"Safari"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;option</span>
+          <span class="attr">value</span>=<span class="value">"Edge"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;/datalist&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            قيمة <code>list</code> في <code>&lt;input&gt;</code> يجب أن تطابق
+            <code>id</code> الـ <code>&lt;datalist&gt;</code>
+          </li>
+          <li>المستخدم يمكنه كتابة أي قيمة - ليس مقتصراً على القائمة</li>
+          <li>التجربة البصرية تختلف بين المتصفحات</li>
+          <li>
+            لا تستخدم <code>&lt;datalist&gt;</code> كبديل عن
+            <code>&lt;select&gt;</code> إذا كنت تريد قيوداً صارمة
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== output ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;output&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;output&gt;</code> يُستخدم لعرض نتيجة حساب أو عملية.
+          يمثل الناتج النهائي لحساب يعتمد على قيم الإدخال. على عكس
+          <code>&lt;input&gt;</code>، <code>&lt;output&gt;</code> لا يُرسل كجزء
+          من النموذج (ما لم يُستخدم <code>name</code>).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>for</code></td>
+            <td>معرفات عناصر الإدخال التي تؤثر في الناتج</td>
+          </tr>
+          <tr>
+            <td><code>form</code></td>
+            <td>معرف النموذج المرتبط</td>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>اسم العنصر</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;form</span>
+          <span class="attr">oninput</span>=<span class="value"
+            >"result.value = parseInt(a.value) + parseInt(b.value)"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"number"</span>
+          <span class="attr">id</span>=<span class="value">"a"</span>
+          <span class="attr">name</span>=<span class="value">"a"</span>
+          <span class="attr">value</span>=<span class="value">"0"</span
+          ><span class="tag">&gt;</span><span class="text"> +</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"number"</span>
+          <span class="attr">id</span>=<span class="value">"b"</span>
+          <span class="attr">name</span>=<span class="value">"b"</span>
+          <span class="attr">value</span>=<span class="value">"0"</span
+          ><span class="tag">&gt;</span><span class="text"> =</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;output</span>
+          <span class="attr">name</span>=<span class="value">"result"</span>
+          <span class="attr">for</span>=<span class="value">"a b"</span
+          ><span class="tag">&gt;</span><span class="text">0</span
+          ><span class="tag">&lt;/output&gt;</span><br />
+          <span class="tag">&lt;/form&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            عنصر <code>&lt;output&gt;</code> يحتاج JavaScript ليكون مفيداً حقاً
+          </li>
+          <li>يمكن استخدامه بدون JavaScript لعرض نتائج حسابية من الخادم</li>
+          <li>
+            يُستخدم <code>for</code> لتحديد العناصر المرتبطة (للقراءة فقط)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== button ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;button&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;button&gt;</code> يُنشئ زراً قابلاً للنقر. يختلف عن
+          <code>&lt;input type="submit"&gt;</code> في أنه يمكن أن يحتوي على
+          محتوى HTML غني (صور، نصوص منسقة، أيقونات). يُستخدم لإرسال النماذج، أو
+          تنفيذ إجراءات JavaScript.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>نوع الزر</td>
+            <td>"submit", "reset", "button"</td>
+          </tr>
+          <tr>
+            <td><code>name / value</code></td>
+            <td>القيمة المرسلة مع النموذج</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td><code>disabled</code></td>
+            <td>تعطيل الزر</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>form</code></td>
+            <td>معرف النموذج المرتبط</td>
+            <td>"myForm"</td>
+          </tr>
+          <tr>
+            <td><code>formaction / formmethod</code></td>
+            <td>تجاوز action/method للنموذج</td>
+            <td>-</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- زر إرسال --&gt;</span><br />
+          <span class="tag">&lt;button</span>
+          <span class="attr">type</span>=<span class="value">"submit"</span
+          ><span class="tag">&gt;</span><span class="text">إرسال النموذج</span
+          ><span class="tag">&lt;/button&gt;</span><br /><br />
+          <span class="comment">&lt;!-- زر إعادة تعيين --&gt;</span><br />
+          <span class="tag">&lt;button</span>
+          <span class="attr">type</span>=<span class="value">"reset"</span
+          ><span class="tag">&gt;</span><span class="text">مسح الحقول</span
+          ><span class="tag">&lt;/button&gt;</span><br /><br />
+          <span class="comment">&lt;!-- زر عادي (للـ JavaScript) --&gt;</span
+          ><br />
+          <span class="tag">&lt;button</span>
+          <span class="attr">type</span>=<span class="value">"button"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;img</span>
+          <span class="attr">src</span>=<span class="value">"icon.png"</span>
+          <span class="attr">alt</span>=<span class="value">"أيقونة"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="text">زر مع أيقونة</span><br />
+          <span class="tag">&lt;/button&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            حدد دائماً <code>type</code> - الافتراضي في النماذج هو "submit" قد
+            يسبب إرسالاً غير مقصود
+          </li>
+          <li>
+            استخدم <code>&lt;button&gt;</code> بدلاً من
+            <code>&lt;input type="submit"&gt;</code> للمحتوى الغني
+          </li>
+          <li>
+            لا تضع روابط (<code>&lt;a&gt;</code>) داخل
+            <code>&lt;button&gt;</code>
+          </li>
+          <li>
+            يمكن وضع <code>&lt;button&gt;</code> خارج النموذج وربطه باستخدام
+            <code>form</code>
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS - التصميم المتجاوب | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="active">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>CSS - التصميم المتجاوب (Responsive Design)</h1>
+      <p>
+        التصميم المتجاوب يجعل موقعك يبدو جيداً على جميع الأجهزة: من الهواتف
+        الصغيرة إلى الشاشات الكبيرة.
+      </p>
+
+      <!-- ==================== media queries ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Media Queries</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          استعلامات الوسائط (Media Queries) هي تقنية CSS3 تتيح تطبيق أنماط
+          مختلفة بناءً على خصائص الجهاز (العرض، الارتفاع، الدقة، الاتجاه). هي
+          العمود الفقري للتصميم المتجاوب.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الميزة</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>width / min-width / max-width</code></td>
+            <td>عرض النافذة</td>
+            <td>min-width: 768px</td>
+          </tr>
+          <tr>
+            <td><code>height / min-height / max-height</code></td>
+            <td>ارتفاع النافذة</td>
+            <td>max-height: 600px</td>
+          </tr>
+          <tr>
+            <td><code>orientation</code></td>
+            <td>اتجاه الشاشة</td>
+            <td>portrait, landscape</td>
+          </tr>
+          <tr>
+            <td><code>prefers-color-scheme</code></td>
+            <td>نظام الألوان المفضل</td>
+            <td>dark, light</td>
+          </tr>
+          <tr>
+            <td><code>hover</code></td>
+            <td>دعم التمرير</td>
+            <td>hover: hover, hover: none</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Layout / Responsive.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يقوم المتصفح بتقييم الشرط. إذا تحقق، يطبق الأنماط الموجودة داخل Media
+          Query.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* أنماط الجوال أولاً (Mobile First) */</span
+          ><br />
+          <span class="text">.container &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">10px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تابلت */</span><br />
+          <span class="text">@media (min-width: 768px) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">.container &#123;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">20px</span>;<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">display</span>:
+          <span class="value">flex</span>;<br />
+          &nbsp;&nbsp;<span class="text">&#125;</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* ديسكتوب */</span><br />
+          <span class="text">@media (min-width: 1024px) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">.container &#123;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">40px</span>;<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">max-width</span>:
+          <span class="value">1200px</span>;<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">margin</span>:
+          <span class="value">0 auto</span>;<br />
+          &nbsp;&nbsp;<span class="text">&#125;</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* الوضع الداكن */</span><br />
+          <span class="text">@media (prefers-color-scheme: dark) &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">body &#123;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">background-color</span>:
+          <span class="value">#1a1a2e</span>;<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">#fff</span>;<br />
+          &nbsp;&nbsp;<span class="text">&#125;</span><br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم نهج "الجوال أولاً" (Mobile First) - ابدأ بالجوال ثم ارفع
+            الأنماط
+          </li>
+          <li>نقاط التوقف الشائعة: 768px (tablet), 1024px (desktop)</li>
+          <li>لا تستهدف أجهزة محددة - استخدم min/max-width</li>
+          <li>
+            استخدم <code>em</code> أو <code>rem</code> لنقاط التوقف بدلاً من
+            <code>px</code>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== viewport meta ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Viewport Meta Tag</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          وسم <code>&lt;meta name="viewport"&gt;</code> ضروري لجعل التصميم
+          المتجاوب يعمل على الأجهزة المحمولة. بدونه، يعرض المتصفح المحمول الصفحة
+          بنفس عرض سطح المكتب (980px تقريباً) ثم يصغرها.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>width=device-width</code></td>
+            <td>تعيين عرض الـ viewport لعرض الجهاز</td>
+          </tr>
+          <tr>
+            <td><code>initial-scale=1.0</code></td>
+            <td>تعيين مستوى التكبير الافتراضي</td>
+          </tr>
+          <tr>
+            <td><code>maximum-scale=1.0</code></td>
+            <td>منع التكبير (غير مستحسن)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Responsive / HTML Meta.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يخبر المتصفح بأن عرض الـ viewport يجب أن يساوي عرض الجهاز، مما يسمح
+          للـ Media Queries بالعمل بشكل صحيح.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;meta</span> <span class="attr">name</span>=<span
+            class="value"
+            >"viewport"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">content</span>=<span class="value"
+            >"width=device-width, initial-scale=1.0"</span
+          ><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>هذا الوسم إلزامي لأي موقع يستهدف الأجهزة المحمولة</li>
+          <li>ضعه دائماً داخل &lt;head&gt;</li>
+          <li>لا تمنع التكبير (maximum-scale) - هذا يضر بإمكانية الوصول</li>
+          <li>بدونه، الموقع لن يكون متجاوباً</li>
+        </ul>
+      </div>
+
+      <!-- ==================== responsive units ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Responsive Units</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          الوحدات النسبية تتيح إنشاء تخطيطات تتكيف مع حجم الشاشة. على عكس البكسل
+          الثابت، تتغير هذه الوحدات بناءً على حجم الخط أو النافذة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الوحدة</th>
+            <th>الوصف</th>
+            <th>الاستخدام</th>
+          </tr>
+          <tr>
+            <td><code>%</code></td>
+            <td>نسبة من العنصر الأب</td>
+            <td>العرض، الارتفاع</td>
+          </tr>
+          <tr>
+            <td><code>vw</code></td>
+            <td>1% من عرض النافذة</td>
+            <td>أقسام كاملة العرض</td>
+          </tr>
+          <tr>
+            <td><code>vh</code></td>
+            <td>1% من ارتفاع النافذة</td>
+            <td>أقسام كاملة الارتفاع</td>
+          </tr>
+          <tr>
+            <td><code>em</code></td>
+            <td>ضعف حجم الخط الأب</td>
+            <td>المكونات المتداخلة</td>
+          </tr>
+          <tr>
+            <td><code>rem</code></td>
+            <td>ضعف حجم الخط الجذر (html)</td>
+            <td>الحجم العام، الهوامش</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Responsive / Layout.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تتغير الوحدات النسبية بناءً على حجم النافذة أو حجم الخط.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">html &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-size</span>:
+          <span class="value">16px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.hero &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">100vw</span>;<br />
+          &nbsp;&nbsp;<span class="attr">height</span>:
+          <span class="value">50vh</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.container &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">90%</span>;<br />
+          &nbsp;&nbsp;<span class="attr">max-width</span>:
+          <span class="value">1200px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">margin</span>:
+          <span class="value">0 auto</span>;<br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">2rem</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدم rem للأحجام والهوامش</li>
+          <li>استخدم % للأبعاد داخل حاويات</li>
+          <li>استخدم vw/vh للعناصر التي تملأ النافذة</li>
+          <li>تجنب vw للنصوص (قد تصبح صغيرة جداً على الموبايل)</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

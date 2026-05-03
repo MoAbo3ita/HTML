@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - الروابط والتنقل | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="active">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - الروابط والتنقل</h1>
+      <p>
+        الروابط (Hyperlinks) هي أساس الويب. تتيح الروابط للمستخدمين الانتقال بين
+        الصفحات والمواقع المختلفة، وتنزيل الملفات، وإرسال رسائل البريد
+        الإلكتروني، والمزيد.
+      </p>
+
+      <!-- ==================== a ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;a&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;a&gt;</code> (Anchor) هو العنصر الأساسي لإنشاء الروابط
+          التشعبية في HTML. يربط <code>&lt;a&gt;</code> بين صفحات الويب، وملفات
+          التنزيل، وعناوين البريد الإلكتروني، وأرقام الهواتف، وأقسام داخل نفس
+          الصفحة (روابط داخلية - Anchor Links). بدون عنصر
+          <code>&lt;a&gt;</code>، لن يكون الويب شبكة مترابطة.
+        </p>
+        <p>
+          يعمل <code>&lt;a&gt;</code> عن طريق خاصية <code>href</code> التي تحدد
+          وجهة الرابط. عندما ينقر المستخدم على محتوى
+          <code>&lt;a&gt;</code> (النص أو الصورة داخله)، يتم التنقل إلى الوجهة
+          المحددة. يمكن أن يكون الرابط مطلقاً (يبدأ بـ http:// أو https://) أو
+          نسبياً (يبدأ بـ / أو اسم الملف).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>href</code></td>
+            <td>عنوان URL الوجهة</td>
+            <td>"page.html", "https://example.com", "#section1"</td>
+          </tr>
+          <tr>
+            <td><code>target</code></td>
+            <td>كيفية فتح الرابط</td>
+            <td>"_self", "_blank", "_parent", "_top"</td>
+          </tr>
+          <tr>
+            <td><code>rel</code></td>
+            <td>نوع العلاقة</td>
+            <td>"noopener", "noreferrer", "nofollow"</td>
+          </tr>
+          <tr>
+            <td><code>download</code></td>
+            <td>تنزيل الملف بدلاً من فتحه</td>
+            <td>"filename.pdf" أو بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>hreflang</code></td>
+            <td>لغة المستند المرتبط</td>
+            <td>"ar", "en"</td>
+          </tr>
+          <tr>
+            <td><code>title</code></td>
+            <td>تلميح يظهر عند تمرير الفأرة</td>
+            <td>"اضغط هنا للمزيد"</td>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>نوع MIME للمستند المرتبط</td>
+            <td>"text/html", "application/pdf"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>
+          Inline - يبقى ضمن تدفق النص، لكن يمكن أن يحتوي على عناصر Block في
+          HTML5.
+        </p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>
+          لا - يتطلب وسم فتح ووسم إغلاق لأنه يحتوي على نص أو محتوى مرئي (مثل
+          الصور).
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- رابط خارجي --&gt;</span><br />
+          <span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+            class="value"
+            >"https://example.com"</span
+          >
+          <span class="attr">target</span>=<span class="value">"_blank"</span>
+          <span class="attr">rel</span>=<span class="value"
+            >"noopener noreferrer"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="text">زيارة الموقع</span><br />
+          <span class="tag">&lt;/a&gt;</span><br /><br />
+          <span class="comment">&lt;!-- رابط داخلي --&gt;</span><br />
+          <span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+            class="value"
+            >"about.html"</span
+          ><span class="tag">&gt;</span><span class="text">من نحن</span
+          ><span class="tag">&lt;/a&gt;</span><br /><br />
+          <span class="comment">&lt;!-- رابط لقسم في نفس الصفحة --&gt;</span
+          ><br />
+          <span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+            class="value"
+            >"#contact"</span
+          ><span class="tag">&gt;</span
+          ><span class="text">الانتقال إلى التواصل</span
+          ><span class="tag">&lt;/a&gt;</span><br /><br />
+          <span class="comment">&lt;!-- بريد إلكتروني --&gt;</span><br />
+          <span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+            class="value"
+            >"mailto:info@example.com"</span
+          ><span class="tag">&gt;</span><span class="text">إرسال بريد</span
+          ><span class="tag">&lt;/a&gt;</span><br /><br />
+          <span class="comment">&lt;!-- رقم هاتف --&gt;</span><br />
+          <span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+            class="value"
+            >"tel:+966500000000"</span
+          ><span class="tag">&gt;</span><span class="text">اتصل بنا</span
+          ><span class="tag">&lt;/a&gt;</span><br /><br />
+          <span class="comment">&lt;!-- تنزيل ملف --&gt;</span><br />
+          <span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+            class="value"
+            >"document.pdf"</span
+          >
+          <span class="attr">download</span><span class="tag">&gt;</span
+          ><span class="text">تحميل الملف</span
+          ><span class="tag">&lt;/a&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب دائماً استخدام <code>rel="noopener noreferrer"</code> مع
+            <code>target="_blank"</code> لأسباب أمنية
+          </li>
+          <li>
+            الروابط الداخلية (نسبية) أفضل لسرعة التحميل وSEO من الروابط المطلقة
+          </li>
+          <li>استخدم الروابط الوصفية (وصف المحتوى) بدلاً من "اضغط هنا"</li>
+          <li>تأكد من أن لون الروابط يختلف عن النص العادي (للتمييز البصري)</li>
+          <li>
+            لا تضع روابط فارغة (<code>href=""</code> أو <code>href="#"</code>) -
+            استخدم <code>&lt;button&gt;</code> للإجراءات
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== nav ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;nav&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;nav&gt;</code> (Navigation) هو عنصر دلالي (Semantic)
+          يُستخدم لتجميع روابط التنقل الرئيسية في الصفحة. يساعد هذا العنصر
+          المتصفحات وأدوات قراءة الشاشة والمحركات في التعرف على قسم التنقل في
+          الصفحة.
+        </p>
+        <p>
+          يجب أن تحتوي <code>&lt;nav&gt;</code> على روابط التنقل الرئيسية فقط -
+          ليس كل الروابط في الصفحة. على سبيل المثال: قائمة الصفحات الرئيسية،
+          روابط الأقسام، أو روابط الخطوات في عملية متعددة المراحل. الروابط في
+          تذييل الصفحة (Footer Links) أو الروابط داخل مقال عادةً ما لا تُضع داخل
+          <code>&lt;nav&gt;</code>.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة. يمكن استخدام السمات العامة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block - يشغل سطراً كاملاً.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا - يتطلب وسم فتح ووسم إغلاق.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;nav&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;ul&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;li&gt;&lt;a</span>
+          <span class="attr">href</span>=<span class="value">"index.html"</span
+          ><span class="tag">&gt;</span><span class="text">الرئيسية</span
+          ><span class="tag">&lt;/a&gt;&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;li&gt;&lt;a</span>
+          <span class="attr">href</span>=<span class="value">"about.html"</span
+          ><span class="tag">&gt;</span><span class="text">من نحن</span
+          ><span class="tag">&lt;/a&gt;&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;li&gt;&lt;a</span>
+          <span class="attr">href</span>=<span class="value"
+            >"services.html"</span
+          ><span class="tag">&gt;</span><span class="text">الخدمات</span
+          ><span class="tag">&lt;/a&gt;&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;li&gt;&lt;a</span>
+          <span class="attr">href</span>=<span class="value"
+            >"contact.html"</span
+          ><span class="tag">&gt;</span><span class="text">اتصل بنا</span
+          ><span class="tag">&lt;/a&gt;&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/ul&gt;</span><br />
+          <span class="tag">&lt;/nav&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يمكن أن تحتوي الصفحة على أكثر من <code>&lt;nav&gt;</code> واحد (مثل
+            تنقل رئيسي وثانوي)
+          </li>
+          <li>
+            لا تضع كل الروابط داخل <code>&lt;nav&gt;</code> - فقط روابط التنقل
+            الرئيسية
+          </li>
+          <li>
+            عند وجود أكثر من <code>&lt;nav&gt;</code> واحد، استخدم
+            <code>aria-label</code> للتمييز بينهما
+          </li>
+          <li>
+            <code>&lt;nav&gt;</code> لا يغني عن <code>&lt;ul&gt;</code> و
+            <code>&lt;li&gt;</code> - استخدم القوائم داخلها
+          </li>
+          <li>
+            لا تستخدم <code>&lt;nav&gt;</code> كبديل عن
+            <code>&lt;div&gt;</code> لأي مجموعة روابط
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

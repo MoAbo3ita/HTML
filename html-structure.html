@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - عناصر الهيكل الأساسية | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="active">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - عناصر الهيكل الأساسية</h1>
+      <p>
+        تُعد عناصر الهيكل الأساسية في HTML حجر الزاوية لأي صفحة ويب. هذه العناصر
+        الثلاثة (<code>&lt;html&gt;</code> و <code>&lt;head&gt;</code> و
+        <code>&lt;body&gt;</code>) هي المكونات الإلزامية التي يجب أن تحتويها كل
+        صفحة HTML صالحة.
+      </p>
+
+      <!-- ==================== html tag ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;html&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;html&gt;</code> هو الجذر (Root) لكل صفحة HTML. يعمل
+          كحاوية رئيسية تجمع كل محتوى الصفحة داخله. هذا العنصر يخبر المتصفح بأن
+          الملف يحتوي على لغة ترميز النصوص التشعبية (HyperText Markup Language).
+          بدون هذا العنصر، لا يمكن للمتصفح التعرف على المستند كصفحة ويب صالحة.
+        </p>
+        <p>
+          يعتبر <code>&lt;html&gt;</code> أعلى عنصر في التسلسل الهرمي لـ DOM،
+          وكل العناصر الأخرى يجب أن تكون أبناء له (داخل
+          <code>&lt;head&gt;</code> أو <code>&lt;body&gt;</code>). كما أنه يحتوي
+          على سمة <code>lang</code> التي تحدد لغة الصفحة وهو أمر ضروري لأدوات
+          قراءة الشاشة (Screen Readers) ومحركات البحث.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم الشائعة</th>
+          </tr>
+          <tr>
+            <td><code>lang</code></td>
+            <td>تحديد لغة محتوى الصفحة</td>
+            <td>"ar" للعربية، "en" للإنجليزية</td>
+          </tr>
+          <tr>
+            <td><code>dir</code></td>
+            <td>اتجاه النص</td>
+            <td>"rtl" لليمين إلى اليسار، "ltr" لليسار إلى اليمين</td>
+          </tr>
+          <tr>
+            <td><code>xmlns</code></td>
+            <td>مساحة الأسماء لـ XHTML</td>
+            <td>"http://www.w3.org/1999/xhtml"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block - يشغل العرض الكامل ويبدأ على سطر جديد.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>
+          لا - يتطلب وسم فتح <code>&lt;html&gt;</code> ووسم إغلاق
+          <code>&lt;/html&gt;</code> لأنه يحتوي على محتوى داخلي (head و body).
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!DOCTYPE html&gt;</span><br />
+          <span class="tag">&lt;html</span> <span class="attr">lang</span>=<span
+            class="value"
+            >"ar"</span
+          >
+          <span class="attr">dir</span>=<span class="value">"rtl"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;head&gt;</span
+          ><span class="text">...</span><span class="tag">&lt;/head&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;body&gt;</span
+          ><span class="text">...</span><span class="tag">&lt;/body&gt;</span
+          ><br />
+          <span class="tag">&lt;/html&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;html&gt;</code> العنصر الأول بعد
+            <code>&lt;!DOCTYPE html&gt;</code>
+          </li>
+          <li>
+            يوصى بشدة باستخدام خاصية <code>lang</code> لتحسين الوصولية
+            (Accessibility)
+          </li>
+          <li>
+            لا يجب وضع أي نصوص مباشرة داخل <code>&lt;html&gt;</code> - فقط
+            <code>&lt;head&gt;</code> و <code>&lt;body&gt;</code>
+          </li>
+          <li>
+            في HTML5، أصبحت خاصية <code>xmlns</code> اختيارية (كانت إلزامية في
+            XHTML)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== head tag ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;head&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;head&gt;</code> هو الحاوية التي تحتوي على كل البيانات
+          الوصفية (Metadata) للصفحة. هذه البيانات لا تظهر بشكل مباشر للمستخدم
+          على الصفحة، لكنها ضرورية لعمل الصفحة بشكل صحيح. يتضمن
+          <code>&lt;head&gt;</code> العنوان، روابط الأنماط، الميتا تاجز،
+          السكريبتات، والمزيد.
+        </p>
+        <p>
+          يعتبر <code>&lt;head&gt;</code> المركز العصبي للصفحة حيث يتم فيه تهيئة
+          إعدادات الصفحة قبل عرض المحتوى. المتصفح يقرأ محتوى
+          <code>&lt;head&gt;</code> أولاً ثم يبدأ في عرض
+          <code>&lt;body&gt;</code>.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>
+          لا يحتوي <code>&lt;head&gt;</code> على خصائص محددة له. يمكن استخدام
+          <a href="css-selectors.html">سمات عامة</a> مثل <code>class</code> و
+          <code>id</code> لكنها نادراً ما تُستخدم عملياً.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block - يشغل العرض الكامل ويبدأ على سطر جديد.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>
+          لا - يتطلب وسم فتح <code>&lt;head&gt;</code> ووسم إغلاق
+          <code>&lt;/head&gt;</code> لأنه يحتوي على عناصر فرعية.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;head&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;meta</span>
+          <span class="attr">charset</span>=<span class="value">"UTF-8"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;title&gt;</span
+          ><span class="text">عنوان الصفحة</span
+          ><span class="tag">&lt;/title&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;link</span>
+          <span class="attr">rel</span>=<span class="value">"stylesheet"</span>
+          <span class="attr">href</span>=<span class="value">"styles.css"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;/head&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;head&gt;</code> أول عنصر داخل
+            <code>&lt;html&gt;</code> (قبل <code>&lt;body&gt;</code>)
+          </li>
+          <li>
+            لا يمكن وضع عناصر مرئية مثل <code>&lt;p&gt;</code> أو
+            <code>&lt;div&gt;</code> داخل <code>&lt;head&gt;</code>
+          </li>
+          <li>
+            العناصر المسموح بها: <code>&lt;title&gt;</code>,
+            <code>&lt;meta&gt;</code>, <code>&lt;link&gt;</code>,
+            <code>&lt;style&gt;</code>, <code>&lt;script&gt;</code>,
+            <code>&lt;base&gt;</code>, <code>&lt;noscript&gt;</code>
+          </li>
+          <li>
+            في HTML5، يمكن إغفال وسم <code>&lt;head&gt;</code> لكنه غير مستحسن
+            لأسباب الوضوح
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== body tag ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;body&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;body&gt;</code> هو الحاوية الرئيسية لكل محتوى الصفحة
+          المرئي والتفاعلي. أي شيء يظهر للمستخدم على الصفحة يجب أن يكون داخل هذا
+          العنصر: النصوص، الصور، الروابط، الجداول، القوائم، النماذج، الفيديو،
+          والعناصر التفاعلية كلها تقع داخل <code>&lt;body&gt;</code>.
+        </p>
+        <p>
+          يعتبر <code>&lt;body&gt;</code> المسرح الرئيسي للصفحة حيث يتم عرض كل
+          المحتوى. يمكن أن تحتوي صفحة HTML على عنصر
+          <code>&lt;body&gt;</code> واحد فقط. كل الأحداث (Events) والتفاعلات
+          التي يقوم بها المستخدم تحدث داخل هذا العنصر.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>bgcolor</code></td>
+            <td>لون الخلفية (مهملة في HTML5، استخدم CSS)</td>
+          </tr>
+          <tr>
+            <td><code>background</code></td>
+            <td>صورة خلفية (مهملة في HTML5، استخدم CSS)</td>
+          </tr>
+          <tr>
+            <td><code>text</code></td>
+            <td>لون النص (مهملة في HTML5)</td>
+          </tr>
+          <tr>
+            <td><code>link / vlink / alink</code></td>
+            <td>ألوان الروابط (مهملة في HTML5)</td>
+          </tr>
+          <tr>
+            <td><code>onload</code></td>
+            <td>حدث JavaScript عند اكتمال تحميل الصفحة</td>
+          </tr>
+          <tr>
+            <td><code>onunload</code></td>
+            <td>حدث JavaScript عند مغادرة الصفحة</td>
+          </tr>
+        </table>
+        <p>
+          ملاحظة: الخصائص المُعلمة بـ "مهملة" يجب تجنبها واستخدام CSS بدلاً
+          منها.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block - يشغل العرض الكامل ويبدأ على سطر جديد.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>
+          لا - يتطلب وسم فتح <code>&lt;body&gt;</code> ووسم إغلاق
+          <code>&lt;/body&gt;</code> لأنه يحتوي على كل المحتوى المرئي للصفحة.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;body&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;h1&gt;</span
+          ><span class="text">مرحباً بالعالم</span
+          ><span class="tag">&lt;/h1&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">هذا هو المحتوى الرئيسي للصفحة.</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;img</span>
+          <span class="attr">src</span>=<span class="value">"photo.jpg"</span>
+          <span class="attr">alt</span>=<span class="value">"صورة"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;/body&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            لا يمكن أن تحتوي صفحة HTML على أكثر من عنصر
+            <code>&lt;body&gt;</code> واحد
+          </li>
+          <li>
+            يجب أن يكون <code>&lt;body&gt;</code> ثاني عنصر داخل
+            <code>&lt;html&gt;</code> (بعد <code>&lt;head&gt;</code>)
+          </li>
+          <li>
+            جميع العناصر المرئية يجب أن تكون داخل <code>&lt;body&gt;</code>
+          </li>
+          <li>
+            لا تستخدم خصائص التنسيق القديمة (bgcolor, text) - استخدم CSS دائماً
+          </li>
+          <li>
+            يعدّ <code>&lt;body&gt;</code> العنصر الأب لكل العناصر المرئية في
+            DOM
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

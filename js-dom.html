@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript - DOM Manipulation | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="active">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>JavaScript - DOM Manipulation</h1>
+      <p>
+        DOM (Document Object Model) هو تمثيل شجري لصفحة HTML. JavaScript يمكنها
+        التفاعل مع DOM لتغيير المحتوى والأنماط والتفاعل مع العناصر.
+      </p>
+
+      <!-- ==================== getElementById ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">getElementById()</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          طريقة <code>getElementById()</code> تُستخدم للعثور على عنصر HTML
+          بواسطة خاصية <code>id</code>. تُرجع عنصراً واحداً (أو null إذا لم
+          يُعثر عليه). هي الطريقة الأسرع لاختيار عنصر.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يجب أن يكون المعرف (id) فريداً في الصفحة. تُرجع Element واحد. لا تحتاج
+          إلى # قبل المعرف.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Method / DOM.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تبحث في DOM عن العنصر بالمعرف المحدد وتُرجعه.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// HTML</span><br />
+          <span class="comment"
+            >// &lt;div id="message"&gt;مرحباً&lt;/div&gt;</span
+          ><br /><br />
+          <span class="comment">// JavaScript</span><br />
+          <span class="text"
+            >let messageDiv = document.getElementById("message");</span
+          ><br />
+          <span class="text"
+            >console.log(messageDiv); // &lt;div id="message"&gt;...</span
+          ><br /><br />
+          <span class="comment">// تغيير النص</span><br />
+          <span class="text">messageDiv.innerText = "مرحباً بك!";</span
+          ><br /><br />
+          <span class="comment">// تغيير لون الخلفية</span><br />
+          <span class="text">messageDiv.style.backgroundColor = "yellow";</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>أسرع طريقة لاختيار عنصر</li>
+          <li>تُرجع null إذا لم يُعثر على العنصر</li>
+          <li>تحقق من null قبل العمل على العنصر</li>
+          <li>لا تستخدم # في الاسم المُمرر</li>
+        </ul>
+      </div>
+
+      <!-- ==================== querySelector ==================== -->
+      <div class="card">
+        <h2>
+          📌 المفهوم:
+          <span class="tag-display">querySelector() / querySelectorAll()</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          طريقة <code>querySelector()</code> تُستخدم لاختيار أول عنصر يطابق محدد
+          CSS. <code>querySelectorAll()</code> تُستخدم لاختيار جميع العناصر
+          المطابقة. تدعم جميع محددات CSS.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الطريقة</th>
+            <th>الإرجاع</th>
+          </tr>
+          <tr>
+            <td><code>querySelector(selector)</code></td>
+            <td>أول عنصر مطابق (أو null)</td>
+          </tr>
+          <tr>
+            <td><code>querySelectorAll(selector)</code></td>
+            <td>NodeList بجميع العناصر المطابقة</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Method / DOM.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تستخدم محرك محددات CSS للعثور على العناصر.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// اختيار عنصر واحد</span><br />
+          <span class="text"
+            >let header = document.querySelector("header");</span
+          ><br /><br />
+          <span class="comment">// اختيار بفئة</span><br />
+          <span class="text"
+            >let button = document.querySelector(".btn-primary");</span
+          ><br /><br />
+          <span class="comment">// اختيار بمعرف</span><br />
+          <span class="text">let logo = document.querySelector("#logo");</span
+          ><br /><br />
+          <span class="comment">// اختيار جميع الروابط</span><br />
+          <span class="text">let links = document.querySelectorAll("a");</span
+          ><br />
+          <span class="text">links.forEach(link => &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log(link.href);</span><br />
+          <span class="text">&#125;);</span><br /><br />
+          <span class="comment">// اختيار معقد</span><br />
+          <span class="text"
+            >let items = document.querySelectorAll("nav ul li a");</span
+          ><br />
+          <span class="text">console.log(items.length);</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>querySelector أبطأ قليلاً من getElementById</li>
+          <li>querySelectorAll تُرجع NodeList (وليس Array)</li>
+          <li>يمكن تحويل NodeList إلى Array بـ Array.from()</li>
+          <li>
+            تدعم جميع محددات CSS ( Pseudo-classes, attributes, combinators)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== innerText / innerHTML ==================== -->
+      <div class="card">
+        <h2>
+          📌 المفهوم:
+          <span class="tag-display">innerText / innerHTML / textContent</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          هذه الخصائص تُستخدم لقراءة أو تغيير محتوى عنصر HTML. innerText يعمل
+          على النص المرئي، innerHTML يعمل على HTML كاملاً، و textContent يعمل
+          على كل النص (بما في ذلك المخفي).
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمان</th>
+          </tr>
+          <tr>
+            <td><code>innerText</code></td>
+            <td>النص المرئي فقط</td>
+            <td>آمن</td>
+          </tr>
+          <tr>
+            <td><code>textContent</code></td>
+            <td>كل النص (حتى المخفي)</td>
+            <td>آمن</td>
+          </tr>
+          <tr>
+            <td><code>innerHTML</code></td>
+            <td>HTML كاملاً</td>
+            <td>خطر (XSS)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property / DOM.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تقرأ أو تكتب محتوى العنصر.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// HTML</span><br />
+          <span class="comment"
+            >// &lt;div id="box"&gt;&lt;p&gt;مرحباً
+            &lt;strong&gt;بك&lt;/strong&gt;&lt;/p&gt;&lt;/div&gt;</span
+          ><br /><br />
+          <span class="text">let box = document.getElementById("box");</span
+          ><br /><br />
+          <span class="comment">// innerText - النص المرئي فقط</span><br />
+          <span class="text">console.log(box.innerText); // "مرحباً بك"</span
+          ><br /><br />
+          <span class="comment">// textContent - كل النص</span><br />
+          <span class="text">console.log(box.textContent); // "مرحباً بك"</span
+          ><br /><br />
+          <span class="comment">// innerHTML - HTML كاملاً</span><br />
+          <span class="text"
+            >console.log(box.innerHTML); // "&lt;p&gt;مرحباً
+            &lt;strong&gt;بك&lt;/strong&gt;&lt;/p&gt;"</span
+          ><br /><br />
+          <span class="comment">// تغيير النص</span><br />
+          <span class="text">box.innerText = "نص جديد";</span><br /><br />
+          <span class="comment">// إضافة HTML (كن حذراً!)</span><br />
+          <span class="text"
+            >box.innerHTML = "&lt;p&gt;فقرة
+            &lt;em&gt;جديدة&lt;/em&gt;&lt;/p&gt;";</span
+          >
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>تجنب innerHTML مع بيانات مستخدم - خطر XSS</li>
+          <li>textContent أسرع من innerText</li>
+          <li>innerHTML يُعيد تحليل HTML كاملاً - قد يبطئ</li>
+          <li>لإضافة عناصر آمنة، استخدم createElement</li>
+        </ul>
+      </div>
+
+      <!-- ==================== style manipulation ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">style Manipulation</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          يمكن تعديل أنماط CSS للعناصر مباشرة من JavaScript باستخدام خاصية
+          <code>style</code>. كل خاصية CSS تُعبر عنها بـ camelCase (مثل
+          background-color -> backgroundColor).
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          الأنماط المُعدلة عبر style تُضاف كـ inline styles (attribute
+          style=""). هذه الأنماط لها أولوية عالية (Specificity = 1,0,0,0).
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Property / DOM.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تُعدل الأنماط Inline للعنصر مباشرة.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">let box = document.getElementById("box");</span
+          ><br /><br />
+          <span class="comment">// تغيير خاصية واحدة</span><br />
+          <span class="text">box.style.color = "red";</span><br />
+          <span class="text">box.style.backgroundColor = "yellow";</span><br />
+          <span class="text">box.style.fontSize = "20px";</span><br /><br />
+          <span class="comment">// عدة خصائص دفعة واحدة</span><br />
+          <span class="text"
+            >box.style.cssText = "color: red; background: yellow; padding:
+            10px;";</span
+          ><br /><br />
+          <span class="comment">// إضافة/إزالة فئة (الطريقة المفضلة)</span
+          ><br />
+          <span class="text">box.classList.add("active");</span><br />
+          <span class="text">box.classList.remove("hidden");</span><br />
+          <span class="text">box.classList.toggle("visible");</span><br />
+          <span class="text"
+            >box.classList.contains("active"); // true/false</span
+          >
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>تجنب تعديل style مباشرة - استخدم classList</li>
+          <li>classList هي الطريقة المفضلة لتعديل الأنماط</li>
+          <li>استخدم cssText لعدة خصائص دفعة واحدة</li>
+          <li>الأنماط المُعدلة عبر JS لها أولوية عالية</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

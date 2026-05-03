@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - الجداول | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="active">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - الجداول</h1>
+      <p>
+        الجداول في HTML تُستخدم لعرض البيانات في صفوف وأعمدة منظمة. يجب استخدام
+        الجداول للبيانات الجدولية فقط (مثل الإحصائيات، الجداول الزمنية، قوائم
+        الأسعار)، وليس لتصميم تخطيط الصفحة - استخدم CSS Grid أو Flexbox للتخطيط.
+      </p>
+
+      <!-- ==================== table ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;table&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;table&gt;</code> هو الحاوية الرئيسية لأي جدول في HTML.
+          يجمع كل العناصر المتعلقة بالجدول: الصفوف، الخلايا، الرؤوس، الأقدام.
+          الجدول ينظم البيانات في شبكة من الصفوف (Rows) والأعمدة (Columns).
+        </p>
+        <p>
+          قبل CSS، كانت الجداول تُستخدم لتصميم تخطيط الصفحات. هذا أمر مهمل
+          تماماً اليوم لأنه يعطل إمكانية الوصول والتصميم المتجاوب. استخدم
+          الجداول للبيانات الجدولية فقط.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>border</code></td>
+            <td>عرض الحدود (مهملة في HTML5)</td>
+            <td>"1"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;table&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;thead&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;tr&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;th&gt;</span
+          ><span class="text">الاسم</span><span class="tag">&lt;/th&gt;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;th&gt;</span
+          ><span class="text">العمر</span><span class="tag">&lt;/th&gt;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;th&gt;</span
+          ><span class="text">المدينة</span><span class="tag">&lt;/th&gt;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;/tr&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/thead&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;tbody&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;tr&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">أحمد</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">25</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">الرياض</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;/tr&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/tbody&gt;</span><br />
+          <span class="tag">&lt;/table&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تستخدم الجداول لتصميم تخطيط الصفحة - استخدم CSS</li>
+          <li>استخدم <code>&lt;caption&gt;</code> لوصف محتوى الجدول</li>
+          <li>
+            استخدم <code>&lt;thead&gt;</code> و <code>&lt;tbody&gt;</code> و
+            <code>&lt;tfoot&gt;</code> لهيكلة الجدول دلالياً
+          </li>
+          <li>
+            أضف خاصية <code>scope</code> لخلايا الرأس لتحسين إمكانية الوصول
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== tr ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;tr&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;tr&gt;</code> (Table Row) يُستخدم لتحديد صف واحد في
+          الجدول. يجب أن يحتوي <code>&lt;tr&gt;</code> على خلية واحدة أو أكثر
+          (<code>&lt;td&gt;</code> أو <code>&lt;th&gt;</code>). كل
+          <code>&lt;tr&gt;</code> يمثل سطراً أفقياً في شبكة الجدول.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block (داخل الجدول).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;tr&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">الخلية 1</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">الخلية 2</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">الخلية 3</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          <span class="tag">&lt;/tr&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;tr&gt;</code> داخل
+            <code>&lt;table&gt;</code> أو <code>&lt;thead&gt;</code> أو
+            <code>&lt;tbody&gt;</code> أو <code>&lt;tfoot&gt;</code>
+          </li>
+          <li>
+            عدد الخلايا في كل صف يجب أن يكون متساوياً (أو استخدم
+            <code>colspan</code>)
+          </li>
+          <li>
+            لا تضع نصوصاً مباشرة داخل <code>&lt;tr&gt;</code> - ضعها داخل
+            <code>&lt;td&gt;</code> أو <code>&lt;th&gt;</code>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== td ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;td&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;td&gt;</code> (Table Data Cell) يُستخدم لإنشاء خلية
+          بيانات عادية في الجدول. يمثل <code>&lt;td&gt;</code> نقطة تقاطع صف
+          وعمود تحتوي على البيانات الفعلية. يُعرض بشكل افتراضي بدون تنسيق خاص
+          (عادي).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>colspan</code></td>
+            <td>عدد الأعمدة التي تمتد عبرها الخلية</td>
+            <td>"2", "3"</td>
+          </tr>
+          <tr>
+            <td><code>rowspan</code></td>
+            <td>عدد الصفوف التي تمتد عبرها الخلية</td>
+            <td>"2", "3"</td>
+          </tr>
+          <tr>
+            <td><code>headers</code></td>
+            <td>معرف خلايا الرأس المرتبطة</td>
+            <td>"header1 header2"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block (داخل الجدول).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;td&gt;</span
+          ><span class="text">بيانات الخلية</span
+          ><span class="tag">&lt;/td&gt;</span><br />
+          <span class="tag">&lt;td</span>
+          <span class="attr">colspan</span>=<span class="value">"2"</span
+          ><span class="tag">&gt;</span
+          ><span class="text">خلية تمتد على عمودين</span
+          ><span class="tag">&lt;/td&gt;</span><br />
+          <span class="tag">&lt;td</span>
+          <span class="attr">rowspan</span>=<span class="value">"2"</span
+          ><span class="tag">&gt;</span
+          ><span class="text">خلية تمتد على صفين</span
+          ><span class="tag">&lt;/td&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>colspan</code> و <code>rowspan</code> بعناية لتجنب
+            اختلال بنية الجدول
+          </li>
+          <li>
+            خاصية <code>headers</code> مهمة لإمكانية الوصول لربط الخلايا برؤوسها
+          </li>
+          <li>يمكن أن تحتوي <code>&lt;td&gt;</code> على أي محتوى HTML</li>
+        </ul>
+      </div>
+
+      <!-- ==================== th ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;th&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;th&gt;</code> (Table Header Cell) يُستخدم لإنشاء خلية
+          رأس في الجدول. يمثل <code>&lt;th&gt;</code> عنوان عمود أو صف. يُعرض
+          بشكل افتراضي بخط عريض ومحاذاة في المنتصف للأعمدة. يُستخدم هذا العنصر
+          لتحديد ما تمثله البيانات في العمود/الصف.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>scope</code></td>
+            <td>تحديد ما إذا كان الرأس لعمود أو صف</td>
+            <td>"col" (عمود), "row" (صف), "colgroup", "rowgroup"</td>
+          </tr>
+          <tr>
+            <td><code>colspan</code></td>
+            <td>عدد الأعمدة الممتدة</td>
+            <td>"2"</td>
+          </tr>
+          <tr>
+            <td><code>rowspan</code></td>
+            <td>عدد الصفوف الممتدة</td>
+            <td>"2"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block (داخل الجدول).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;tr&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;th</span>
+          <span class="attr">scope</span>=<span class="value">"col"</span
+          ><span class="tag">&gt;</span><span class="text">الاسم</span
+          ><span class="tag">&lt;/th&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;th</span>
+          <span class="attr">scope</span>=<span class="value">"col"</span
+          ><span class="tag">&gt;</span><span class="text">السعر</span
+          ><span class="tag">&lt;/th&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;th</span>
+          <span class="attr">scope</span>=<span class="value">"col"</span
+          ><span class="tag">&gt;</span><span class="text">الكمية</span
+          ><span class="tag">&lt;/th&gt;</span><br />
+          <span class="tag">&lt;/tr&gt;</span><br /><br />
+          <span class="tag">&lt;tr&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;th</span>
+          <span class="attr">scope</span>=<span class="value">"row"</span
+          ><span class="tag">&gt;</span><span class="text">المنتج 1</span
+          ><span class="tag">&lt;/th&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">100</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">5</span><span class="tag">&lt;/td&gt;</span><br />
+          <span class="tag">&lt;/tr&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>scope="col"</code> لرؤوس الأعمدة و
+            <code>scope="row"</code> لرؤوس الصفوف
+          </li>
+          <li>
+            خاصية <code>scope</code> ضرورية لأدوات قراءة الشاشة لفهم بنية الجدول
+          </li>
+          <li>
+            لا تستخدم <code>&lt;td&gt;</code> بدلاً من
+            <code>&lt;th&gt;</code> للرؤوس - فالفرق دلالي مهم
+          </li>
+          <li>يمكن تغيير المظهر الافتراضي باستخدام CSS</li>
+        </ul>
+      </div>
+
+      <!-- ==================== thead ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;thead&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;thead&gt;</code> يُستخدم لتجميع محتوى رأس الجدول. يحتوي
+          عادةً على صف واحد أو أكثر من خلايا الرأس (<code>&lt;th&gt;</code>).
+          يساعد <code>&lt;thead&gt;</code> في تنظيم الجدول دلالياً ويمكن أن يكرر
+          رؤوس الأعمدة عند الطباعة إذا امتد الجدول على عدة صفحات.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;thead&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;tr&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;th</span>
+          <span class="attr">scope</span>=<span class="value">"col"</span
+          ><span class="tag">&gt;</span><span class="text">الشهر</span
+          ><span class="tag">&lt;/th&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;th</span>
+          <span class="attr">scope</span>=<span class="value">"col"</span
+          ><span class="tag">&gt;</span><span class="text">المبيعات</span
+          ><span class="tag">&lt;/th&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/tr&gt;</span><br />
+          <span class="tag">&lt;/thead&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;thead&gt;</code> قبل
+            <code>&lt;tbody&gt;</code> و <code>&lt;tfoot&gt;</code>
+          </li>
+          <li>يمكن أن يحتوي <code>&lt;thead&gt;</code> على صفوف متعددة</li>
+          <li>
+            استخدام <code>&lt;thead&gt;</code> يحسن إمكانية الوصول ويسهل تنسيق
+            الرؤوس بـ CSS
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== tbody ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;tbody&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;tbody&gt;</code> يُستخدم لتجميع محتوى جسم الجدول
+          (البيانات الفعلية). يمكن أن يحتوي الجدول على عدة
+          <code>&lt;tbody&gt;</code> (لتقسيم البيانات إلى مجموعات منفصلة). إذا
+          لم يتم تحديد <code>&lt;tbody&gt;</code>، يقوم المتصفح بإنشاؤه ضمنياً.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;tbody&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;tr&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">يناير</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">5000</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/tr&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;tr&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">فبراير</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">7000</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/tr&gt;</span><br />
+          <span class="tag">&lt;/tbody&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            إذا لم تحدد <code>&lt;tbody&gt;</code>، سيقوم المتصفح بإنشائه
+            تلقائياً حول صفوف البيانات
+          </li>
+          <li>
+            يمكن أن يكون هناك عدة <code>&lt;tbody&gt;</code> لتقسيم البيانات إلى
+            مجموعات
+          </li>
+          <li>استخدام <code>&lt;tbody&gt;</code> يسهل تنسيق البيانات بـ CSS</li>
+        </ul>
+      </div>
+
+      <!-- ==================== tfoot ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;tfoot&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;tfoot&gt;</code> يُستخدم لتجميع محتوى تذييل الجدول.
+          يحتوي عادةً على صفوف المجاميع، المتوسطات، أو أي معلومات ختامية. يمكن
+          أن يظهر <code>&lt;tfoot&gt;</code> قبل <code>&lt;tbody&gt;</code> في
+          الكود (لتحميل المجاميع أولاً)، لكنه يُعرض دائماً في أسفل الجدول
+          بصرياً.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;tfoot&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;tr&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;th</span>
+          <span class="attr">scope</span>=<span class="value">"row"</span
+          ><span class="tag">&gt;</span><span class="text">المجموع</span
+          ><span class="tag">&lt;/th&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;td&gt;</span
+          ><span class="text">12000</span><span class="tag">&lt;/td&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/tr&gt;</span><br />
+          <span class="tag">&lt;/tfoot&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يمكن وضع <code>&lt;tfoot&gt;</code> قبل
+            <code>&lt;tbody&gt;</code> في HTML (للتحميل المسبق)
+          </li>
+          <li>يمكن أن يحتوي الجدول على <code>&lt;tfoot&gt;</code> واحد فقط</li>
+          <li>
+            استخدم <code>&lt;tfoot&gt;</code> للبيانات الختامية أو المجاميع
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== caption ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;caption&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;caption&gt;</code> يُستخدم لإضافة عنوان أو وصف للجدول.
+          يجب أن يكون <code>&lt;caption&gt;</code> أول عنصر داخل
+          <code>&lt;table&gt;</code>. يُعرض بشكل افتراضي أعلى الجدول ومحاذاة في
+          المنتصف. يساعد المستخدمين ومحركات البحث في فهم الغرض من الجدول.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>align</code></td>
+            <td>محاذاة العنوان (مهملة)</td>
+            <td>"top", "bottom", "left", "right"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;table&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;caption&gt;</span
+          ><span class="text">جدول مبيعات الربع الأول</span
+          ><span class="tag">&lt;/caption&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;thead&gt;</span
+          ><span class="text">...</span><span class="tag">&lt;/thead&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;tbody&gt;</span
+          ><span class="text">...</span><span class="tag">&lt;/tbody&gt;</span
+          ><br />
+          <span class="tag">&lt;/table&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;caption&gt;</code> أول عنصر داخل
+            <code>&lt;table&gt;</code>
+          </li>
+          <li>
+            يمكن أن يحتوي الجدول على <code>&lt;caption&gt;</code> واحد فقط
+          </li>
+          <li>
+            استخدم CSS <code>caption-side</code> لتحديد موقع العنوان (أعلى/أسفل)
+          </li>
+          <li>العنوان مهم لإمكانية الوصول وفهم سياق الجدول</li>
+        </ul>
+      </div>
+
+      <!-- ==================== col ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;col&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;col&gt;</code> يُستخدم لتحديد خصائص عمود واحد أو أكثر
+          داخل جدول. يُستخدم داخل <code>&lt;colgroup&gt;</code> لتنسيق الأعمدة
+          بشكل جماعي. يتيح تطبيق أنماط على عمود كامل دون الحاجة لتنسيق كل خلية
+          على حدة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>span</code></td>
+            <td>عدد الأعمدة التي تنطبق عليها الخصائص</td>
+            <td>"2", "3"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Void.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;table&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;colgroup&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;col</span>
+          <span class="attr">style</span>=<span class="value"
+            >"background-color: #f0f0f0;"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;col</span>
+          <span class="attr">span</span>=<span class="value">"2"</span>
+          <span class="attr">style</span>=<span class="value"
+            >"background-color: #e0e0e0;"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/colgroup&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;tr&gt;</span
+          ><span class="text">...</span><span class="tag">&lt;/tr&gt;</span
+          ><br />
+          <span class="tag">&lt;/table&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            لا يمكن استخدام <code>&lt;col&gt;</code> إلا داخل
+            <code>&lt;colgroup&gt;</code>
+          </li>
+          <li>
+            التنسيقات المطبقة على <code>&lt;col&gt;</code> محدودة (عادةً خلفية
+            وعرض فقط)
+          </li>
+          <li>استخدم <code>span</code> لتطبيق الخصائص على عدة أعمدة</li>
+        </ul>
+      </div>
+
+      <!-- ==================== colgroup ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;colgroup&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;colgroup&gt;</code> يُستخدم لتجميع عمودين أو أكثر معاً
+          لتنسيقهم بشكل جماعي. يحتوي <code>&lt;colgroup&gt;</code> على عناصر
+          <code>&lt;col&gt;</code> أو يستخدم خاصية <code>span</code> لتعيين عدد
+          الأعمدة. يجب أن يكون <code>&lt;colgroup&gt;</code> بعد
+          <code>&lt;caption&gt;</code> (إن وجد) وقبل <code>&lt;thead&gt;</code>.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>span</code></td>
+            <td>عدد الأعمدة في المجموعة</td>
+            <td>"2", "3"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block (داخل الجدول).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;table&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;colgroup&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;col</span>
+          <span class="attr">style</span>=<span class="value"
+            >"width: 150px;"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;col</span>
+          <span class="attr">style</span>=<span class="value"
+            >"width: 100px;"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;col</span>
+          <span class="attr">style</span>=<span class="value"
+            >"width: 200px;"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/colgroup&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;thead&gt;</span
+          ><span class="text">...</span><span class="tag">&lt;/thead&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;tbody&gt;</span
+          ><span class="text">...</span><span class="tag">&lt;/tbody&gt;</span
+          ><br />
+          <span class="tag">&lt;/table&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;colgroup&gt;</code> بعد
+            <code>&lt;caption&gt;</code> وقبل <code>&lt;thead&gt;</code>
+          </li>
+          <li>
+            يمكن استخدام <code>&lt;colgroup&gt;</code> مع <code>span</code> دون
+            <code>&lt;col&gt;</code> داخلي
+          </li>
+          <li>
+            التنسيقات محدودة على <code>&lt;colgroup&gt;</code> و
+            <code>&lt;col&gt;</code>
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

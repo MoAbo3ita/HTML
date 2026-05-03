@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript - المعاملات | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="active">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>JavaScript - المعاملات (Operators)</h1>
+      <p>
+        المعاملات في JavaScript هي الرموز التي تُستخدم لإجراء العمليات على القيم
+        والمتغيرات. تشمل العمليات الحسابية، المقارنة، والمنطقية.
+      </p>
+
+      <!-- ==================== Arithmetic ==================== -->
+      <div class="card">
+        <h2>
+          📌 المفهوم: <span class="tag-display">Arithmetic Operators</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          معاملات الحساب تُستخدم لإجراء العمليات الرياضية الأساسية: الجمع،
+          الطرح، الضرب، القسمة، الباقي، والأس.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>المعامل</th>
+            <th>الوصف</th>
+            <th>مثال</th>
+            <th>الناتج</th>
+          </tr>
+          <tr>
+            <td><code>+</code></td>
+            <td>الجمع</td>
+            <td>5 + 3</td>
+            <td>8</td>
+          </tr>
+          <tr>
+            <td><code>-</code></td>
+            <td>الطرح</td>
+            <td>5 - 3</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td><code>*</code></td>
+            <td>الضرب</td>
+            <td>5 * 3</td>
+            <td>15</td>
+          </tr>
+          <tr>
+            <td><code>/</code></td>
+            <td>القسمة</td>
+            <td>5 / 2</td>
+            <td>2.5</td>
+          </tr>
+          <tr>
+            <td><code>%</code></td>
+            <td>باقي القسمة</td>
+            <td>5 % 2</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td><code>**</code></td>
+            <td>الأس</td>
+            <td>2 ** 3</td>
+            <td>8</td>
+          </tr>
+          <tr>
+            <td><code>++</code></td>
+            <td>زيادة بمقدار 1</td>
+            <td>let x = 5; x++</td>
+            <td>6</td>
+          </tr>
+          <tr>
+            <td><code>--</code></td>
+            <td>نقصان بمقدار 1</td>
+            <td>let x = 5; x--</td>
+            <td>4</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Operator.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تُجرى العملية على القيم وتُرجع الناتج.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">let a = 10;</span><br />
+          <span class="text">let b = 3;</span><br /><br />
+          <span class="text">console.log(a + b); // 13</span><br />
+          <span class="text">console.log(a - b); // 7</span><br />
+          <span class="text">console.log(a * b); // 30</span><br />
+          <span class="text">console.log(a / b); // 3.333...</span><br />
+          <span class="text">console.log(a % b); // 1 (الباقي)</span><br />
+          <span class="text">console.log(a ** b); // 1000 (10^3)</span
+          ><br /><br />
+          <span class="comment">// ال++ وال--</span><br />
+          <span class="text">let counter = 0;</span><br />
+          <span class="text">counter++; // 1</span><br />
+          <span class="text">counter--; // 0</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>الجمع مع strings ينتج concatenation: "5" + 3 = "53"</li>
+          <li>
+            استخدم <code>parseInt()</code> أو <code>Number()</code> للتحويل قبل
+            العمليات
+          </li>
+          <li>JavaScript لا يميز بين integers و floats</li>
+          <li>قسمة على صفر تعطي Infinity (وليس خطأ)</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Comparison ==================== -->
+      <div class="card">
+        <h2>
+          📌 المفهوم: <span class="tag-display">Comparison Operators</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          معاملات المقارنة تُستخدم لمقارنة قيمتين وإرجاع نتيجة boolean (true أو
+          false). تُستخدم في الشروط (if/else) والحلقات.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>المعامل</th>
+            <th>الوصف</th>
+            <th>مثال</th>
+            <th>الناتج</th>
+          </tr>
+          <tr>
+            <td><code>==</code></td>
+            <td>مساواة (مع تحويل النوع)</td>
+            <td>5 == "5"</td>
+            <td>true</td>
+          </tr>
+          <tr>
+            <td><code>===</code></td>
+            <td>مساواة صارمة (بدون تحويل)</td>
+            <td>5 === "5"</td>
+            <td>false</td>
+          </tr>
+          <tr>
+            <td><code>!=</code></td>
+            <td>عدم مساواة (مع تحويل)</td>
+            <td>5 != "3"</td>
+            <td>true</td>
+          </tr>
+          <tr>
+            <td><code>!==</code></td>
+            <td>عدم مساواة صارمة</td>
+            <td>5 !== "5"</td>
+            <td>true</td>
+          </tr>
+          <tr>
+            <td><code>></code></td>
+            <td>أكبر من</td>
+            <td>5 > 3</td>
+            <td>true</td>
+          </tr>
+          <tr>
+            <td><code><</code></td>
+            <td>أصغر من</td>
+            <td>5 < 3</td>
+            <td>false</td>
+          </tr>
+          <tr>
+            <td><code>>=</code></td>
+            <td>أكبر أو يساوي</td>
+            <td>5 >= 5</td>
+            <td>true</td>
+          </tr>
+          <tr>
+            <td><code><=</code></td>
+            <td>أصغر أو يساوي</td>
+            <td>5 <= 3</td>
+            <td>false</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Operator.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تقارن القيم وترجع true أو false.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">let x = 5;</span><br />
+          <span class="text">let y = "5";</span><br /><br />
+          <span class="text">console.log(x == y); // true (تحويل النوع)</span
+          ><br />
+          <span class="text">console.log(x === y); // false (أنواع مختلفة)</span
+          ><br /><br />
+          <span class="text">console.log(x > 3); // true</span><br />
+          <span class="text">console.log(x <= 5); // true</span><br /><br />
+          <span class="comment">// استخدم دائماً === و !==</span><br />
+          <span class="text">if (x === 5) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log("صحيح");</span><br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>===</code> و <code>!==</code> دائماً - تجنب
+            <code>==</code> و <code>!=</code>
+          </li>
+          <li>
+            <code>null == undefined</code> = true، لكن
+            <code>null === undefined</code> = false
+          </li>
+          <li>
+            NaN لا يساوي أي شيء حتى نفسه - استخدم <code>Number.isNaN()</code>
+          </li>
+          <li>المقارنة بين strings تتم حرفياً (lexicographically)</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Logical ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Logical Operators</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          معاملات المنطق تُستخدم لدمج شروط متعددة. تُستخدم بشكل شائع في if/else
+          للتحقق من عدة شروط معاً.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>المعامل</th>
+            <th>الوصف</th>
+            <th>مثال</th>
+            <th>الناتج</th>
+          </tr>
+          <tr>
+            <td><code>&&</code></td>
+            <td>AND - صحيح إذا كان كلاهما صحيح</td>
+            <td>true && false</td>
+            <td>false</td>
+          </tr>
+          <tr>
+            <td><code>||</code></td>
+            <td>OR - صحيح إذا كان أحدهما صحيح</td>
+            <td>true || false</td>
+            <td>true</td>
+          </tr>
+          <tr>
+            <td><code>!</code></td>
+            <td>NOT - عكس القيمة</td>
+            <td>!true</td>
+            <td>false</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Operator.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يُقيّم الشرط الأول. إذا كان يكفي لتحديد الناتج (Short-circuit)، يتوقف.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">let age = 25;</span><br />
+          <span class="text">let hasLicense = true;</span><br /><br />
+          <span class="comment">// AND</span><br />
+          <span class="text">if (age >= 18 && hasLicense) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log("يمكنك القيادة");</span
+          ><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// OR</span><br />
+          <span class="text">let isWeekend = false;</span><br />
+          <span class="text">let isHoliday = true;</span><br />
+          <span class="text">if (isWeekend || isHoliday) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log("يوم عطلة");</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// NOT</span><br />
+          <span class="text">let isLoggedIn = false;</span><br />
+          <span class="text">if (!isLoggedIn) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log("يرجى تسجيل الدخول");</span
+          ><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// Short-circuit evaluation</span><br />
+          <span class="text"
+            >let name = "" || "زائر"; // "زائر" (لأن "" falsy)</span
+          ><br />
+          <span class="text"
+            >let user = name && "مرحباً"; // "مرحباً" (لأن name truthy)</span
+          >
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>&& يُرجع أول قيمة falsy أو آخر قيمة truthy</li>
+          <li>|| يُرجع أول قيمة truthy أو آخر قيمة falsy</li>
+          <li>استخدم ?? (Nullish Coalescing) بدلاً من || للقيم الافتراضية</li>
+          <li>! يرجع boolean دائماً</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - تصنيف العناصر | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="active">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - تصنيف العناصر</h1>
+      <p>
+        تُصنف عناصر HTML إلى أنواع مختلفة بناءً على سلوكها في التخطيط. فهم هذه
+        التصنيفات ضروري لإتقان CSS ومعرفة كيفية تفاعل العناصر مع بعضها.
+      </p>
+
+      <!-- ==================== Block Elements ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">Block Elements</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          العناصر من نوع Block هي العناصر التي تشغل العرض الكامل المتاح (Full
+          Width) وتبدأ دائماً على سطر جديد. يتم ترتيبها عمودياً واحداً تلو
+          الآخر. يمكن التحكم في أبعادها (العرض والارتفاع) بسهولة باستخدام CSS.
+        </p>
+        <p>
+          العناصر Block تُنشئ "كتلاً" مستقلة في التخطيط. كل كتلة تبدأ بعد نهاية
+          الكتلة السابقة. هذا يجعلها مثالية لهيكلة الصفحة وإنشاء الأقسام
+          الرئيسية.
+        </p>
+
+        <span class="label">⚙️ الخصائص السلوكية</span>
+        <ul class="notes-list">
+          <li>تبدأ دائماً على سطر جديد</li>
+          <li>تشغل العرض الكامل المتاح (100% من العنصر الأب)</li>
+          <li>الهوامش (margin) والحشو (padding) تنطبق على جميع الجوانب</li>
+          <li>العرض (width) والارتفاع (height) يمكن ضبطهما مباشرة</li>
+        </ul>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 أمثلة على عناصر Block</span>
+        <div class="code-block">
+          <span class="tag">&lt;div&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;p&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;h1&gt;</span><span class="text">-</span
+          ><span class="tag">&lt;h6&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;header&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;footer&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;section&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;article&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;nav&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;aside&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;main&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;form&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;table&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;ul&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;ol&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;li&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;blockquote&gt;</span
+          ><span class="text">, </span><span class="tag">&lt;pre&gt;</span
+          ><span class="text">, </span><span class="tag">&lt;hr&gt;</span>
+        </div>
+
+        <span class="label">🧪 مثال عملي على السلوك</span>
+        <div class="code-block">
+          <span class="tag">&lt;div</span> <span class="attr">style</span>=<span
+            class="value"
+            >"background: red;"</span
+          ><span class="tag">&gt;</span><span class="text">عنصر Block أول</span
+          ><span class="tag">&lt;/div&gt;</span><br />
+          <span class="tag">&lt;div</span> <span class="attr">style</span>=<span
+            class="value"
+            >"background: blue;"</span
+          ><span class="tag">&gt;</span><span class="text">عنصر Block ثاني</span
+          ><span class="tag">&lt;/div&gt;</span><br />
+          <span class="tag">&lt;p</span> <span class="attr">style</span>=<span
+            class="value"
+            >"background: green;"</span
+          ><span class="tag">&gt;</span><span class="text">فقرة Block</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            لا يمكن وضع عناصر Block داخل عناصر Inline (باستثناء
+            <code>&lt;a&gt;</code> في HTML5)
+          </li>
+          <li>يمكن وضع عناصر Block داخل عناصر Block أخرى</li>
+          <li>
+            استخدم CSS <code>display: block</code> لجعل أي عنصر يتصرف كـ Block
+          </li>
+          <li>العناصر Block هي الأساس في تخطيط صفحات الويب</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Inline Elements ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">Inline Elements</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          العناصر من نوع Inline هي العناصر التي لا تبدأ على سطر جديد وتبقى ضمن
+          تدفق النص (Flow). تأخذ فقط العرض الذي يحتاجونه لمحتواهم. تُستخدم
+          لتنسيق أجزاء صغيرة من المحتوى داخل عناصر Block.
+        </p>
+        <p>
+          العناصر Inline تتدفق مع النص كأحرف عادية. إذا كان هناك مسافة كافية في
+          السطر، تستمر في نفس السطر. إذا لم تكن هناك مساحة كافية، تنتقل إلى
+          السطر التالي.
+        </p>
+
+        <span class="label">⚙️ الخصائص السلوكية</span>
+        <ul class="notes-list">
+          <li>لا تبدأ على سطر جديد</li>
+          <li>تأخذ فقط العرض اللازم لمحتواها</li>
+          <li>
+            الهوامكن (margin) والحشو (padding) الأفقي تنطبق، لكن الرأسي قد
+            يتجاوز العناصر المجاورة
+          </li>
+          <li>العرض (width) والارتفاع (height) لا يمكن ضبطهما مباشرة</li>
+        </ul>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 أمثلة على عناصر Inline</span>
+        <div class="code-block">
+          <span class="tag">&lt;span&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;a&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;strong&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;em&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;b&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;i&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;mark&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;small&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;del&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;ins&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;sub&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;sup&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;code&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;label&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;input&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;img&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;br&gt;</span><span class="text">, </span
+          ><span class="tag">&lt;button&gt;</span>
+        </div>
+
+        <span class="label">🧪 مثال عملي على السلوك</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">هذا نص عادي مع </span
+          ><span class="tag">&lt;span</span>
+          <span class="attr">style</span>=<span class="value"
+            >"background: yellow;"</span
+          ><span class="tag">&gt;</span><span class="text">span inline</span
+          ><span class="tag">&lt;/span&gt;</span
+          ><span class="text"> في المنتصف و</span><span class="tag">&lt;a</span>
+          <span class="attr">href</span>=<span class="value">"#"</span
+          ><span class="tag">&gt;</span><span class="text">رابط inline</span
+          ><span class="tag">&lt;/a&gt;</span><span class="text"> بعده.</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            لا يمكن وضع عناصر Block داخل عناصر Inline (ما عدا
+            <code>&lt;a&gt;</code> في HTML5)
+          </li>
+          <li>يمكن وضع عناصر Inline داخل عناصر Inline أخرى</li>
+          <li>
+            استخدم CSS <code>display: inline</code> لجعل أي عنصر يتصرف كـ Inline
+          </li>
+          <li>
+            لتحكم في الأبعاد لعنصر Inline، استخدم
+            <code>display: inline-block</code>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== Void Elements ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">Void Elements</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          العناصر الفارغة (Void Elements) هي العناصر التي لا يمكن أن تحتوي على
+          أي محتوى داخلي أو عناصر فرعية. لا تحتاج إلى وسم إغلاق منفصل - تكتب
+          بوسم فتح واحد فقط. هذه العناصر تؤدي وظيفة محددة لا تعتمد على محتوى
+          داخلي.
+        </p>
+
+        <span class="label">⚙️ الخصائص السلوكية</span>
+        <ul class="notes-list">
+          <li>لا تحتوي على محتوى داخلي أو عناصر فرعية</li>
+          <li>لا تحتاج إلى وسم إغلاق</li>
+          <li>
+            تكتب إما <code>&lt;element&gt;</code> أو
+            <code>&lt;element /&gt;</code> (XHTML style)
+          </li>
+          <li>بعضها Inline وبعضها Block</li>
+        </ul>
+
+        <span class="label">📦 النوع</span>
+        <p>Void - يختلف السلوك حسب العنصر (Inline أو Block).</p>
+
+        <span class="label">🔁 أمثلة على عناصر Void</span>
+        <div class="code-block">
+          <span class="tag">&lt;img&gt;</span
+          ><span class="text"> - إدراج صورة</span><br />
+          <span class="tag">&lt;input&gt;</span
+          ><span class="text"> - حقل إدخال نموذج</span><br />
+          <span class="tag">&lt;br&gt;</span
+          ><span class="text"> - فاصل سطر</span><br />
+          <span class="tag">&lt;hr&gt;</span
+          ><span class="text"> - خط أفقي فاصل</span><br />
+          <span class="tag">&lt;meta&gt;</span
+          ><span class="text"> - بيانات وصفية</span><br />
+          <span class="tag">&lt;link&gt;</span
+          ><span class="text"> - رابط مورد خارجي</span><br />
+          <span class="tag">&lt;base&gt;</span
+          ><span class="text"> - عنوان URL أساسي</span><br />
+          <span class="tag">&lt;area&gt;</span
+          ><span class="text"> - منطقة خريطة صورة</span><br />
+          <span class="tag">&lt;col&gt;</span
+          ><span class="text"> - عمود جدول</span><br />
+          <span class="tag">&lt;embed&gt;</span
+          ><span class="text"> - تضمين محتوى خارجي</span><br />
+          <span class="tag">&lt;param&gt;</span
+          ><span class="text"> - معامل لعنصر object</span><br />
+          <span class="tag">&lt;source&gt;</span
+          ><span class="text"> - مصدر وسائط</span><br />
+          <span class="tag">&lt;track&gt;</span
+          ><span class="text"> - مسار نصي للفيديو</span><br />
+          <span class="tag">&lt;wbr&gt;</span
+          ><span class="text"> - فرصة فصل سطر</span>
+        </div>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;img</span> <span class="attr">src</span>=<span
+            class="value"
+            >"photo.jpg"</span
+          >
+          <span class="attr">alt</span>=<span class="value">"صورة"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;input</span>
+          <span class="attr">type</span>=<span class="value">"text"</span>
+          <span class="attr">name</span>=<span class="value">"username"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;br&gt;</span><br />
+          <span class="tag">&lt;hr&gt;</span><br />
+          <span class="tag">&lt;meta</span>
+          <span class="attr">charset</span>=<span class="value">"UTF-8"</span
+          ><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            لا تضع وسم إغلاق لعناصر Void -
+            <code>&lt;br&gt;&lt;/br&gt;</code> خاطئ
+          </li>
+          <li>
+            في XHTML/XML، تُكتب بشكل self-closing: <code>&lt;br /&gt;</code>
+          </li>
+          <li>في HTML5، يُفضل <code>&lt;br&gt;</code> بدون slash</li>
+          <li>لا تحاول وضع محتوى داخل Void Elements</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Comparison Table ==================== -->
+      <div class="card">
+        <h2>📌 جدول مقارنة</h2>
+        <table class="compare-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>Block</th>
+            <th>Inline</th>
+            <th>Void</th>
+          </tr>
+          <tr>
+            <td>يبدأ بسطر جديد</td>
+            <td class="highlight">نعم</td>
+            <td>لا</td>
+            <td>يختلف</td>
+          </tr>
+          <tr>
+            <td>العرض</td>
+            <td class="highlight">100% من الأب</td>
+            <td>حسب المحتوى</td>
+            <td>يختلف</td>
+          </tr>
+          <tr>
+            <td>width/height</td>
+            <td class="highlight">نعم</td>
+            <td>لا</td>
+            <td>يختلف</td>
+          </tr>
+          <tr>
+            <td>margin (جميع الجوانب)</td>
+            <td class="highlight">نعم</td>
+            <td>أفقي فقط</td>
+            <td>يختلف</td>
+          </tr>
+          <tr>
+            <td>يحتوي على محتوى داخلي</td>
+            <td class="highlight">نعم</td>
+            <td>نعم</td>
+            <td>لا</td>
+          </tr>
+          <tr>
+            <td>وسم إغلاق</td>
+            <td class="highlight">نعم</td>
+            <td>نعم</td>
+            <td>لا</td>
+          </tr>
+        </table>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

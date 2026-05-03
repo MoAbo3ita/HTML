@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS - أنظمة الموضع | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="active">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>CSS - أنظمة الموضع (Positioning)</h1>
+      <p>
+        أنظمة الموضع في CSS تتحكم في كيفية وضع العنصر في الصفحة. تشمل هذه
+        الأنظمة: static, relative, absolute, fixed, و sticky.
+      </p>
+
+      <!-- ==================== static ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">position: static</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          الموضع الثابت (Static Positioning) هو الوضع الافتراضي لجميع العناصر.
+          العنصر يتبع التدفق العادي (Normal Flow) للصفحة ويُعرض في موقعه الطبيعي
+          حسب ترتيب HTML. خصائص <code>top</code>، <code>right</code>،
+          <code>bottom</code>، و <code>left</code> لا تؤثر على العنصر.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          جميع العناصر تبدأ بـ static. لا يُزاح العنصر عن موقعه الطبيعي. لا تؤثر
+          خصائص الإزاحة (top/right/bottom/left).
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Positioning.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يتبع العنصر التدفق العادي للمستند.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.box &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">position</span>:
+          <span class="value">static</span>;<br />
+          &nbsp;&nbsp;<span class="comment">/* top و left لا يؤثران */</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">top</span>:
+          <span class="value">100px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">left</span>:
+          <span class="value">100px</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>الوضع الافتراضي - لا تحتاج لتحديده عادة</li>
+          <li>top/right/bottom/left لا يعملان مع static</li>
+          <li>z-index لا يعمل مع static</li>
+        </ul>
+      </div>
+
+      <!-- ==================== relative ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">position: relative</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          الموضع النسبي (Relative Positioning) يُزيح العنصر عن موقعه الطبيعي
+          بناءً على خصائص <code>top</code>، <code>right</code>،
+          <code>bottom</code>، و <code>left</code>. يحتفظ العنصر بمساحته الأصلية
+          في التدفق - لا يؤثر على مواقع العناصر المجاورة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يُستخدم relative بشكل شائع كإطار مرجعي (Reference Frame) للعناصر
+          absolute الداخلية. يمكن إزاحة العنصر بدون إزعاج التخطيط المحيط.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Positioning.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>الإزاحة تكون نسبية إلى موقع العنصر الأصلي في التدفق العادي.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.offset &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">position</span>:
+          <span class="value">relative</span>;<br />
+          &nbsp;&nbsp;<span class="attr">top</span>:
+          <span class="value">-10px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">left</span>:
+          <span class="value">20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* إطار مرجعي للـ absolute */</span><br />
+          <span class="text">.parent &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">position</span>:
+          <span class="value">relative</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>العنصر يحتفظ بمساحته الأصلية</li>
+          <li>z-index يعمل مع relative</li>
+          <li>القيم السالبة تعني الإزاحة في الاتجاه المعاكس</li>
+          <li>أفضل استخدام: كإطار مرجعي للأبناء absolute</li>
+        </ul>
+      </div>
+
+      <!-- ==================== absolute ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">position: absolute</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          الموضع المطلق (Absolute Positioning) يُخرج العنصر من التدفق العادي
+          ويُزيحه نسبةً إلى أقرب أب له بـ
+          <code>position: relative/absolute/fixed/sticky</code>. إذا لم يوجد أب
+          موضعي، يُزيح نسبةً إلى <code>&lt;body&gt;</code>.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يُستخدم absolute للعناصر التي تحتاج إلى موضع دقيق داخل حاوية: أزرار
+          إغلاق، علامات (Badges)، نوافذ منبثقة، قائمة منسدلة.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Positioning.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يُخرج العنصر من التدفق. الموضع يكون نسبةً إلى أقرب أب موضعي.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.card &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">position</span>:
+          <span class="value">relative</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.badge &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">position</span>:
+          <span class="value">absolute</span>;<br />
+          &nbsp;&nbsp;<span class="attr">top</span>:
+          <span class="value">10px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">right</span>:
+          <span class="value">10px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.overlay &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">position</span>:
+          <span class="value">absolute</span>;<br />
+          &nbsp;&nbsp;<span class="attr">top</span>:
+          <span class="value">0</span>;<br />
+          &nbsp;&nbsp;<span class="attr">left</span>:
+          <span class="value">0</span>;<br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">100%</span>;<br />
+          &nbsp;&nbsp;<span class="attr">height</span>:
+          <span class="value">100%</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>يُخرج العنصر من التدفق - لا يحجز مساحة</li>
+          <li>
+            يجب أن يكون الأب <code>position: relative</code> (أو غير static)
+          </li>
+          <li>z-index يعمل مع absolute</li>
+          <li>استخدمه بحذر - قد يسبب تداخلات غير متوقعة</li>
+        </ul>
+      </div>
+
+      <!-- ==================== fixed ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">position: fixed</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          الموضع الثابت (Fixed Positioning) يُخرج العنصر من التدفق ويُثبته نسبةً
+          إلى نافذة العرض (Viewport). يبقى العنصر في نفس الموضع حتى عند التمرير
+          (Scrolling). يُستخدم للرؤوس الثابتة، الأزرار العائمة، والإعلانات.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          الإزاحة (top/right/bottom/left) تكون دائماً نسبةً إلى نافذة العرض،
+          وليس إلى أي عنصر آخر. العنصر لا يتأثر بالتمرير.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Positioning.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يُثبت العنصر بالنسبة للـ viewport ويبقى ثابتاً عند التمرير.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.sticky-header &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">position</span>:
+          <span class="value">fixed</span>;<br />
+          &nbsp;&nbsp;<span class="attr">top</span>:
+          <span class="value">0</span>;<br />
+          &nbsp;&nbsp;<span class="attr">left</span>:
+          <span class="value">0</span>;<br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">100%</span>;<br />
+          &nbsp;&nbsp;<span class="attr">z-index</span>:
+          <span class="value">1000</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.floating-button &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">position</span>:
+          <span class="value">fixed</span>;<br />
+          &nbsp;&nbsp;<span class="attr">bottom</span>:
+          <span class="value">20px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">right</span>:
+          <span class="value">20px</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>يُخرج العنصر من التدفق تماماً</li>
+          <li>قد يغطي fixed content المحتوى الآخر - استخدم padding</li>
+          <li>في بعض المتصفحات، fixed قد لا يعمل داخل transform</li>
+          <li>استخدم z-index عالي لتجنب التداخل</li>
+        </ul>
+      </div>
+
+      <!-- ==================== sticky ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">position: sticky</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          الموضع اللاصق (Sticky Positioning) هو مزيج بين relative و fixed.
+          العنصر يتصرف كـ relative حتى يصل إلى نقطة محددة أثناء التمرير، ثم
+          يُثبت (يصبح fixed) في تلك النقطة. يُستخدم لأشرطة التنقل، عناوين
+          الأقسام، وأزرار الفلترة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يتطلب sticky تحديد <code>top</code> أو <code>bottom</code> أو
+          <code>left</code> أو <code>right</code> لتحديد نقطة الالتصاق. يعمل
+          sticky داخل أب block-level له overflow visible (افتراضياً).
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Positioning.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يبدأ كـ relative، وعندما يصل إلى الحد المحدد أثناء التمرير، يصبح
+          fixed.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.sticky-nav &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">position</span>:
+          <span class="value">sticky</span>;<br />
+          &nbsp;&nbsp;<span class="attr">top</span>:
+          <span class="value">0</span>;<br />
+          &nbsp;&nbsp;<span class="attr">background</span>:
+          <span class="value">white</span>;<br />
+          &nbsp;&nbsp;<span class="attr">z-index</span>:
+          <span class="value">100</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.section-header &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">position</span>:
+          <span class="value">sticky</span>;<br />
+          &nbsp;&nbsp;<span class="attr">top</span>:
+          <span class="value">60px</span>;
+          <span class="comment">/* أسفل navbar */</span><br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>يتطلب تحديد top/left/right/bottom</li>
+          <li>
+            لا يعمل إذا كان الأب له
+            <code>overflow: hidden/scroll/auto</code> (في بعض الحالات)
+          </li>
+          <li>أكثر أداءً من fixed لأنه لا يُخرج العنصر من التدفق</li>
+          <li>تأكد من وجود مساحة كافية للتمرير لكي يعمل sticky</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

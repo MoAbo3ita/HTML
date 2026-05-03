@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript - التحكم في التدفق | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="active">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>JavaScript - التحكم في التدفق (Control Flow)</h1>
+      <p>
+        هياكل التحكم تتيح تنفيذ كود مختلف بناءً على شروط معينة. تشمل if/else و
+        switch.
+      </p>
+
+      <!-- ==================== if / else ==================== -->
+      <div class="card">
+        <h2>
+          📌 المفهوم: <span class="tag-display">if / else if / else</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          هيكل if/else يُستخدم لتنفيذ كود مختلف بناءً على شرط. إذا تحقق الشرط
+          (true)، يُنفذ كتلة if. إذا لم يتحقق، يُنفذ كتلة else (إن وجدت). يمكن
+          إضافة else if للتحقق من شروط متعددة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          الشرط يُقيّم إلى true أو false. القيم التالية تعتبر falsy: false, 0,
+          "", null, undefined, NaN. كل شيء آخر truthy.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Control Structure.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يُقيّم الشرط. إذا true، ينفذ الكتلة. يتحقق من else if بالترتيب.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">let score = 85;</span><br /><br />
+          <span class="text">if (score >= 90) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log("ممتاز");</span><br />
+          <span class="text">&#125; else if (score >= 80) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log("جيد جداً");</span><br />
+          <span class="text">&#125; else if (score >= 70) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log("جيد");</span><br />
+          <span class="text">&#125; else &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log("يحتاج تحسين");</span
+          ><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// شرط مختصر (Ternary)</span><br />
+          <span class="text">let age = 20;</span><br />
+          <span class="text">let status = age >= 18 ? "بالغ" : "قاصر";</span
+          ><br />
+          <span class="text">console.log(status); // "بالغ"</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدم === في الشروط دائماً</li>
+          <li>تجنب التداخل العميق (Nested if) - استخدم Early Return</li>
+          <li>الـ Ternary مفيد للقيم البسيطة: condition ? value1 : value2</li>
+          <li>لا تضع شرط مع assignment (=) بدلاً من (===)</li>
+        </ul>
+      </div>
+
+      <!-- ==================== switch ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">switch</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          هيكل switch يُستخدم للاختيار بين عدة قيم محددة مسبقاً. هو بديل أنظف لـ
+          if/else if عند مقارنة قيمة واحدة مع عدة احتمالات. يُستخدم مع strings و
+          numbers.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يُقيّم التعبير ثم يبحث عن case مطابق. يجب استخدام break لمنع الوقوع
+          (Fall-through) إلى الـ case التالي. default يُنفذ إذا لم يُعثر على
+          تطابق.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Control Structure.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يقارن القيمة مع كل case حتى يجد تطابقاً، ثم ينفذ الكود ويوقف عند
+          break.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">let day = 3;</span><br />
+          <span class="text">let dayName;</span><br /><br />
+          <span class="text">switch (day) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">case 1:</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">dayName = "الأحد";</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">break;</span><br />
+          &nbsp;&nbsp;<span class="text">case 2:</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">dayName = "الإثنين";</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">break;</span><br />
+          &nbsp;&nbsp;<span class="text">case 3:</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">dayName = "الثلاثاء";</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">break;</span><br />
+          &nbsp;&nbsp;<span class="text">case 4:</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">dayName = "الأربعاء";</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">break;</span><br />
+          &nbsp;&nbsp;<span class="text">default:</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text"
+            >dayName = "يوم غير معروف";</span
+          ><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">console.log(dayName); // "الثلاثاء"</span
+          ><br /><br />
+          <span class="comment">// switch مع string</span><br />
+          <span class="text">let role = "admin";</span><br /><br />
+          <span class="text">switch (role) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">case "admin":</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text"
+            >console.log("صلاحيات كاملة");</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">break;</span><br />
+          &nbsp;&nbsp;<span class="text">case "user":</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text"
+            >console.log("صلاحيات محدودة");</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">break;</span><br />
+          &nbsp;&nbsp;<span class="text">default:</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">console.log("زائر");</span
+          ><br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تنسى break - بدونه سيستمر التنفيذ للـ cases التالية</li>
+          <li>switch يستخدم === للمقارنة (صارم)</li>
+          <li>default اختياري لكنه مستحسن</li>
+          <li>يمكن تجميع cases: <code>case 1: case 2: ... break;</code></li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

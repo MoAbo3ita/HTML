@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS - المحددات | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="active">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>CSS - المحددات (Selectors)</h1>
+      <p>
+        المحددات في CSS هي الأنماط التي تُستخدم لتحديد العناصر التي سيتم تطبيق
+        الأنماط عليها. فهم المحددات ضروري لكتابة CSS فعال وقابل للصيانة.
+      </p>
+
+      <!-- ==================== Element Selector ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Element Selector</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          محدد العنصر (Element Selector) يُستخدم لتحديد جميع العناصر من نوع معين
+          في الصفحة. يتم كتابته ببساطة باسم العنصر HTML. هذا المحدد يطبق الأنماط
+          على كل مثيل من ذلك العنصر.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يُستخدم محدد العنصر لتطبيق أنماط عامة على عناصر محددة. على سبيل
+          المثال، يمكنك تحديد جميع الفقرات أو جميع الروابط أو جميع العناوين. هذا
+          المحدد له أقل درجة تحديد (Specificity) بين المحددات.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Selector.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يقوم المتصفح بمسح كل العناصر في DOM ويطبق الأنماط على كل عنصر يطابق
+          اسم العنصر المحدد.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* تحديد جميع الفقرات */</span><br />
+          <span class="text">p &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">#333</span>;<br />
+          &nbsp;&nbsp;<span class="attr">line-height</span>:
+          <span class="value">1.6</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تحديد جميع الروابط */</span><br />
+          <span class="text">a &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">text-decoration</span>:
+          <span class="value">none</span>;<br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">blue</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تحديد جميع العناوين من h1 إلى h6 */</span
+          ><br />
+          <span class="text">h1, h2, h3, h4, h5, h6 &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-family</span>:
+          <span class="value">'Arial', sans-serif</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>محدد العنصر يؤثر على كل العناصر من ذلك النوع في الصفحة</li>
+          <li>استخدمه للأنماط العامة والأساسية</li>
+          <li>
+            تجنب الاعتماد الكامل على محددات العناصر - استخدم classes للأنماط
+            المخصصة
+          </li>
+          <li>التحديد (Specificity): 0,0,1</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Class Selector ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Class Selector</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          محدد الفئة (Class Selector) يُستخدم لتحديد عناصر HTML بناءً على قيمة
+          خاصية <code>class</code>. يمكن إعادة استخدام نفس الفئة على عدة عناصر
+          مختلفة، مما يجعلها الأكثر شيوعاً في CSS. يُكتب المحدد باستخدام نقطة
+          (.) قبل اسم الفئة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يمكن أن يحتوي العنصر الواحد على عدة فئات (مفصولة بمسافات). يمكن أيضاً
+          دمج محددات الفئات (مثل <code>.class1.class2</code>) لتحديد العناصر
+          التي تحتوي على فئات متعددة. الفئات هي الأداة الأساسية لإعادة استخدام
+          الأنماط.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Selector.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يقوم المتصفح بمسح جميع العناصر ويطبق الأنماط على العناصر التي تحتوي
+          على الفئة المحددة في خاصية <code>class</code>.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* محدد فئة واحدة */</span><br />
+          <span class="text">.button &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">10px 20px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">background-color</span>:
+          <span class="value">blue</span>;<br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">white</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* محدد فئات متعددة على نفس العنصر */</span
+          ><br />
+          <span class="text">.button.primary &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">background-color</span>:
+          <span class="value">darkblue</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* HTML المقابل */</span><br />
+          <span class="tag">&lt;button</span>
+          <span class="attr">class</span>=<span class="value"
+            >"button primary"</span
+          ><span class="tag">&gt;</span><span class="text">زر أساسي</span
+          ><span class="tag">&lt;/button&gt;</span><br />
+          <span class="tag">&lt;button</span>
+          <span class="attr">class</span>=<span class="value">"button"</span
+          ><span class="tag">&gt;</span><span class="text">زر عادي</span
+          ><span class="tag">&lt;/button&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>يمكن إعادة استخدام الفئة على أي عدد من العناصر</li>
+          <li>التحديد (Specificity): 0,1,0</li>
+          <li>يمكن دمج الفئات: <code>.class1.class2</code></li>
+          <li>
+            لا تستخدم الأسماء الوصفية (مثل .red أو .left) - استخدم أسماء دلالية
+            (مثل .primary أو .sidebar)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== ID Selector ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">ID Selector</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          محدد المعرف (ID Selector) يُستخدم لتحديد عنصر واحد فريد في الصفحة.
+          يُكتب باستخدام علامة (#) قبل اسم المعرف. يجب أن يكون
+          <code>id</code> فريداً في كل صفحة - لا يمكن أن يتكرر.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          محدد المعرف له أعلى درجة تحديد بين المحددات الأساسية (1,0,0). يُستخدم
+          للعناصر الفريدة مثل: رأس الصفحة، التذييل، المحتوى الرئيسي، أو أقسام
+          محددة.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Selector.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يقوم المتصفح بالعثور على العنصر الوحيد الذي يحتوي على المعرف المحدد.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* محدد المعرف */</span><br />
+          <span class="text">#main-header &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">background-color</span>:
+          <span class="value">#16213e</span>;<br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">white</span>;<br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* HTML المقابل */</span><br />
+          <span class="tag">&lt;header</span> <span class="attr">id</span>=<span
+            class="value"
+            >"main-header"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;h1&gt;</span
+          ><span class="text">عنوان الموقع</span
+          ><span class="tag">&lt;/h1&gt;</span><br />
+          <span class="tag">&lt;/header&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>يجب أن يكون كل <code>id</code> فريداً في الصفحة</li>
+          <li>التحديد (Specificity): 1,0,0 - أعلى من الفئات والعناصر</li>
+          <li>تجنب استخدام ID للأنماط - استخدم Classes لأنها أكثر مرونة</li>
+          <li>استخدم ID للروابط الداخلية (Anchor Links) و JavaScript</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Universal Selector ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Universal Selector</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          المحدد الشامل (Universal Selector) يُستخدم لتحديد جميع العناصر في
+          الصفحة. يُكتب بالعلامة النجمية (*). يُستخدم عادةً لإعادة تعيين الأنماط
+          الافتراضية (CSS Reset) أو لتطبيق أنماط عامة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          المحدد الشامل يؤثر على كل عنصر في DOM بما في ذلك العناصر المُدمجة
+          (Pseudo-elements). يجب استخدامه بحذر لأنه قد يؤثر على الأداء إذا
+          استُخدم بشكل معقد.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Selector.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يطبق الأنماط على كل عنصر في DOM.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* إعادة تعيين box-sizing */</span><br />
+          <span class="text">* &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">box-sizing</span>:
+          <span class="value">border-box</span>;<br />
+          &nbsp;&nbsp;<span class="attr">margin</span>:
+          <span class="value">0</span>;<br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">0</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تحديد جميع العناصر داخل حاوية */</span><br />
+          <span class="text">.container * &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">#333</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>التحديد (Specificity): 0,0,0 - أقل درجة تحديد</li>
+          <li>استخدمه بحذر - قد يبطئ المتصفح إذا استُخدم مع محددات معقدة</li>
+          <li>
+            شائع الاستخدام: <code>* &#123; box-sizing: border-box; &#125;</code>
+          </li>
+          <li>لا تستخدمه لتطبيق أنماط محددة - استخدم محددات أكثر تحديداً</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Grouping Selector ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Grouping Selector</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          محدد التجميع (Grouping Selector) يُستخدم لتطبيق نفس الأنماط على عدة
+          محددات مختلفة. يتم فصل المحددات بفاصلة (,) بينها. هذا يقلل من تكرار
+          الكود ويجعل CSS أكثر كفاءة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يمكن تجميع أي نوع من المحددات: عناصر، فئات، معرفات، محددات معقدة.
+          الفاصلة تعني "أو" - أي من هذه المحددات سيتلقى الأنماط.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Selector.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يقوم المتصفح بتطبيق الأنماط على كل محدد في المجموعة على حدة.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* تجميع محددات متعددة */</span><br />
+          <span class="text">h1, h2, h3 &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-family</span>:
+          <span class="value">'Georgia', serif</span>;<br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">#16213e</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تجميع عناصر وفئات */</span><br />
+          <span class="text">.button, input[type="submit"], button &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">cursor</span>:
+          <span class="value">pointer</span>;<br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">10px 20px</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدم التجميع لتقليل تكرار الأنماط المتطابقة</li>
+          <li>تجنب تجميع محددات لا علاقة بينها - قد يسبب مشاكل في الصيانة</li>
+          <li>الفاصلة هي فاصل المجموعة - لا تضع فاصلة بعد آخر محدد</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Descendant Selector ==================== -->
+      <div class="card">
+        <h2>
+          📌 المفهوم: <span class="tag-display">Descendant Selector</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          محدد الأحفاد (Descendant Selector) يُستخدم لتحديد عنصر ما داخل عنصر
+          آخر (بغض النظر عن المستوى). يُكتب بفصل المحددات بمسافة. هذا يعني أن
+          العنصر الثاني يجب أن يكون داخل العنصر الأول بأي مستوى من التداخل.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          على عكس محدد الطفل المباشر (Child Selector)، لا يهم المستوى الذي يوجد
+          فيه العنصر. إذا كان العنصر موجوداً في أي مكان داخل العنصر الأب، سيتم
+          تحديده.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Selector.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يقوم المتصفح بالبحث عن العناصر التي تحتوي على المحدد الثاني في أي مكان
+          داخل العناصر التي تطابق المحدد الأول.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* جميع الروابط داخل nav */</span><br />
+          <span class="text">nav a &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">white</span>;<br />
+          &nbsp;&nbsp;<span class="attr">text-decoration</span>:
+          <span class="value">none</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* جميع الفقرات داخل article */</span><br />
+          <span class="text">article p &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-size</span>:
+          <span class="value">1.1rem</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* HTML */</span><br />
+          <span class="tag">&lt;nav&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;ul&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;li&gt;&lt;a</span>
+          <span class="attr">href</span>=<span class="value">"#"</span
+          ><span class="tag">&gt;</span><span class="text">رابط</span
+          ><span class="tag">&lt;/a&gt;&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/ul&gt;</span><br />
+          <span class="tag">&lt;/nav&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا يهم مستوى التداخل - أي حفل سيتم تحديده</li>
+          <li>
+            استخدمه بحذار - محددات الأحفاد لها تأثير على الأداء إذا كانت معقدة
+          </li>
+          <li>للتحديد الأكثر دقة، استخدم محدد الطفل المباشر (>)</li>
+          <li>تجنب السلاسل الطويلة (مثل div ul li a span)</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Child Selector ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Child Selector</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          محدد الطفل المباشر (Child Selector) يُستخدم لتحديد عنصر ما فقط إذا كان
+          طفلاً مباشراً (Child) لعنصر آخر. يُكتب باستخدام علامة (>). هذا يعني أن
+          العنصر يجب أن يكون في المستوى المباشر التالي - لا يعمل مع الأحفاد.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          على عكس محدد الأحفاد، محدد الطفل يتطلب علاقة أبوة مباشرة. هذا يجعله
+          أكثر تحديداً وأقل تأثيراً على العناصر غير المقصودة.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Selector.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يقوم المتصفح بالبحث عن العناصر التي هي أطفال مباشرين للعنصر الأب
+          المحدد.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* الفقرات المباشرة داخل article فقط */</span
+          ><br />
+          <span class="text">article > p &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">margin-bottom</span>:
+          <span class="value">1rem</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* عناصر li المباشرة داخل ul */</span><br />
+          <span class="text">ul > li &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">list-style-type</span>:
+          <span class="value">square</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* HTML */</span><br />
+          <span class="tag">&lt;article&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">سيتم تطبيق الأنماط (طفل مباشر)</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;div&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">لن يتم تطبيق الأنماط (حفل)</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/div&gt;</span><br />
+          <span class="tag">&lt;/article&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>أكثر تحديداً من محدد الأحفاد</li>
+          <li>يمنع التأثير على العناصر المتداخلة غير المقصودة</li>
+          <li>استخدمه عندما تريد تحديداً دقيقاً للمستوى المباشر</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Pseudo-classes ==================== -->
+      <div class="card">
+        <h2>
+          📌 المفهوم:
+          <span class="tag-display"
+            >Pseudo-classes (:hover, :focus, :nth-child)</span
+          >
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          الأصناف الزائفة (Pseudo-classes) هي كلمات مفتاحية تُضاف إلى المحددات
+          لتحديد حالة خاصة للعنصر. على سبيل المثال، <code>:hover</code> تحدد
+          العنصر عند تمرير الفأرة فوقه، <code>:focus</code> تحدد العنصر عند
+          التركيز، و <code>:nth-child()</code> تحدد العناصر بناءً على موقعها.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الPseudo-class</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>:hover</code></td>
+            <td>عند تمرير الفأرة</td>
+          </tr>
+          <tr>
+            <td><code>:focus</code></td>
+            <td>عند التركيز (Tab/Click)</td>
+          </tr>
+          <tr>
+            <td><code>:active</code></td>
+            <td>عند النقر (اللحظة التي يكون فيها الزر مضغوطاً)</td>
+          </tr>
+          <tr>
+            <td><code>:visited</code></td>
+            <td>رابط تمت زيارته</td>
+          </tr>
+          <tr>
+            <td><code>:link</code></td>
+            <td>رابط لم تتم زيارته</td>
+          </tr>
+          <tr>
+            <td><code>:first-child</code></td>
+            <td>أول طفل</td>
+          </tr>
+          <tr>
+            <td><code>:last-child</code></td>
+            <td>آخر طفل</td>
+          </tr>
+          <tr>
+            <td><code>:nth-child(n)</code></td>
+            <td>الطفل رقم n</td>
+          </tr>
+          <tr>
+            <td><code>:nth-of-type(n)</code></td>
+            <td>العنصر رقم n من نوعه</td>
+          </tr>
+          <tr>
+            <td><code>:not()</code></td>
+            <td>استثناء محدد</td>
+          </tr>
+          <tr>
+            <td><code>:disabled</code></td>
+            <td>عنصر معطل</td>
+          </tr>
+          <tr>
+            <td><code>:checked</code></td>
+            <td>checkbox/radio محدد</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Selector.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يقوم المتصفح بتطبيق الأنماط عندما يكون العنصر في الحالة المحددة.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* تغيير لون الرابط عند التمرير */</span><br />
+          <span class="text">a:hover &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">red</span>;<br />
+          &nbsp;&nbsp;<span class="attr">text-decoration</span>:
+          <span class="value">underline</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تنسيق الحقل عند التركيز */</span><br />
+          <span class="text">input:focus &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">border-color</span>:
+          <span class="value">blue</span>;<br />
+          &nbsp;&nbsp;<span class="attr">outline</span>:
+          <span class="value">none</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تنسيق الصفوف الزوجية في جدول */</span><br />
+          <span class="text">tr:nth-child(even) &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">background-color</span>:
+          <span class="value">#f2f2f2</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تحديد كل عنصر ثالث */</span><br />
+          <span class="text">li:nth-child(3n) &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">background</span>:
+          <span class="value">yellow</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            الترتيب مهم: <code>:link</code> -> <code>:visited</code> ->
+            <code>:hover</code> -> <code>:active</code> (LVHA)
+          </li>
+          <li>
+            <code>:focus-visible</code> أفضل من <code>:focus</code> لتجنب
+            التأثيرات عند النقر بالفأرة
+          </li>
+          <li>
+            <code>:nth-child()</code> يقبل قيماً مثل <code>even</code>,
+            <code>odd</code>, <code>2n+1</code>
+          </li>
+          <li>التحديد: 0,1,0 (نفس الفئة) + محدد الأب</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

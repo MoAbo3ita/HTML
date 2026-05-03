@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - القوائم | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="active">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - القوائم</h1>
+      <p>
+        القوائم في HTML تُستخدم لتنظيم مجموعات من العناصر المتشابهة. هناك ثلاثة
+        أنواع رئيسية من القوائم: القوائم غير المرتبة (Unordered)، القوائم
+        المرتبة (Ordered)، وقوائم التعريف (Description/Definition).
+      </p>
+
+      <!-- ==================== ul ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;ul&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;ul&gt;</code> (Unordered List) يُنشئ قائمة من العناصر
+          غير المرتبة. يتم عرض عناصر القائمة بعلامات (Bullet Points) افتراضياً
+          (دائرة سوداء). يُستخدم <code>&lt;ul&gt;</code> للقوائم التي لا يهم
+          فيها الترتيب: قائمة مكونات، مميزات منتج، روابط تنقل، عناصر قائمة
+          جانبية.
+        </p>
+        <p>
+          القوائم غير المرتبة هي الأكثر استخداماً في الويب. يمكن تغيير شكل
+          العلامات باستخدام CSS <code>list-style-type</code> (دائرة، مربع، قرص،
+          أو حتى صورة مخصصة).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>نوع العلامة (مهمل في HTML5)</td>
+            <td>"disc", "circle", "square"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;ul&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">تفاح</span><span class="tag">&lt;/li&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">موز</span><span class="tag">&lt;/li&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">برتقال</span><span class="tag">&lt;/li&gt;</span
+          ><br />
+          <span class="tag">&lt;/ul&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يحتوي <code>&lt;ul&gt;</code> مباشرةً على عناصر
+            <code>&lt;li&gt;</code> فقط (بدون نصوص أو عناصر أخرى)
+          </li>
+          <li>
+            يمكن تداخل القوائم (وضع <code>&lt;ul&gt;</code> داخل
+            <code>&lt;li&gt;</code>) لإنشاء قوائم متدرجة
+          </li>
+          <li>
+            لا تستخدم <code>&lt;ul&gt;</code> فقط للعلامات - استخدم CSS
+            <code>::before</code> للعلامات المخصصة
+          </li>
+          <li>
+            تجنب استخدام <code>type</code> واستخدم CSS
+            <code>list-style-type</code> بدلاً منه
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== ol ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;ol&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;ol&gt;</code> (Ordered List) يُنشئ قائمة من العناصر
+          المرتبة. يتم عرض عناصر القائمة بأرقام (1, 2, 3) افتراضياً. يُستخدم
+          <code>&lt;ol&gt;</code> للقوائم التي يهم فيها الترتيب: خطوات طريقة عمل
+          وصفة، تعليمات التركيب، ترتيب أفضل المنتجات، أو أي تسلسل منطقي.
+        </p>
+        <p>
+          يمكن تخصيص نوع الترقيم (أرقام، حروف، أرقام رومانية) ونقطة البداية
+          باستخدام الخصائص أو CSS.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>نوع الترقيم</td>
+            <td>
+              "1" (أرقام), "A" (حروف كبيرة), "a" (حروف صغيرة), "I" (روماني
+              كبير), "i" (روماني صغير)
+            </td>
+          </tr>
+          <tr>
+            <td><code>start</code></td>
+            <td>رقم البداية</td>
+            <td>"5"</td>
+          </tr>
+          <tr>
+            <td><code>reversed</code></td>
+            <td>عكس الترتيب</td>
+            <td>بدون قيمة (Boolean)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- قائمة مرتبة عادية --&gt;</span><br />
+          <span class="tag">&lt;ol&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">سخن الفرن على 180 درجة</span
+          ><span class="tag">&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">اخلط المكونات الجافة</span
+          ><span class="tag">&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">أضف البيض والحليب</span
+          ><span class="tag">&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">اخبز لمدة 30 دقيقة</span
+          ><span class="tag">&lt;/li&gt;</span><br />
+          <span class="tag">&lt;/ol&gt;</span><br /><br />
+          <span class="comment">&lt;!-- قائمة مع حروف وبداية من 3 --&gt;</span
+          ><br />
+          <span class="tag">&lt;ol</span> <span class="attr">type</span>=<span
+            class="value"
+            >"A"</span
+          >
+          <span class="attr">start</span>=<span class="value">"3"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">الخيار الثالث</span
+          ><span class="tag">&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">الخيار الرابع</span
+          ><span class="tag">&lt;/li&gt;</span><br />
+          <span class="tag">&lt;/ol&gt;</span><br /><br />
+          <span class="comment">&lt;!-- قائمة معكوسة --&gt;</span><br />
+          <span class="tag">&lt;ol</span> <span class="attr">reversed</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">الأول</span><span class="tag">&lt;/li&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">الثاني</span><span class="tag">&lt;/li&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">الثالث</span><span class="tag">&lt;/li&gt;</span
+          ><br />
+          <span class="tag">&lt;/ol&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;ol&gt;</code> فقط عندما يكون الترتيب مهمًا (مثل
+            الخطوات المتسلسلة)
+          </li>
+          <li>
+            إذا كان الترتيب غير مهم، استخدم <code>&lt;ul&gt;</code> بدلاً منه
+          </li>
+          <li>
+            يمكن تغيير شكل الأرقام باستخدام CSS <code>list-style-type</code>
+          </li>
+          <li>
+            يمكن تداخل <code>&lt;ol&gt;</code> داخل
+            <code>&lt;li&gt;</code> لقوائم فرعية مرقمة
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== li ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;li&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;li&gt;</code> (List Item) يُستخدم لتمثيل عنصر واحد في
+          قائمة. يمكن استخدامه داخل <code>&lt;ul&gt;</code> (للحصول على علامة)
+          أو <code>&lt;ol&gt;</code> (للحصول على رقم). يمثل
+          <code>&lt;li&gt;</code> الوحدة الأساسية لأي قائمة في HTML.
+        </p>
+        <p>
+          يمكن أن يحتوي <code>&lt;li&gt;</code> على أي محتوى HTML: نصوص، صور،
+          روابط، حتى قوائم أخرى (لإنشاء قوائم متداخلة). يجب أن يكون
+          <code>&lt;li&gt;</code> دائماً داخل <code>&lt;ul&gt;</code> أو
+          <code>&lt;ol&gt;</code> (أو <code>&lt;menu&gt;</code>).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>value</code></td>
+            <td>تحديد القيمة الرقمية (لـ ol فقط)</td>
+            <td>"5"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block (داخل القائمة).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;ul&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">عنصر بسيط</span
+          ><span class="tag">&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+            class="value"
+            >"page.html"</span
+          ><span class="tag">&gt;</span><span class="text">عنصر رابط</span
+          ><span class="tag">&lt;/a&gt;&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">عنصر مع قائمة فرعية:</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;ul&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">فرعي 1</span><span class="tag">&lt;/li&gt;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">فرعي 2</span><span class="tag">&lt;/li&gt;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;/ul&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/li&gt;</span><br />
+          <span class="tag">&lt;/ul&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;li&gt;</code> دائماً داخل
+            <code>&lt;ul&gt;</code> أو <code>&lt;ol&gt;</code>
+          </li>
+          <li>يمكن أن يحتوي <code>&lt;li&gt;</code> على أي عناصر HTML أخرى</li>
+          <li>خاصية <code>value</code> مفيدة لبدء ترقيم فرعي من رقم محدد</li>
+          <li>
+            لا تستخدم <code>&lt;li&gt;</code> خارج القوائم - استخدم
+            <code>&lt;div&gt;</code> أو <code>&lt;p&gt;</code>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== dl ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;dl&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;dl&gt;</code> (Description List) يُنشئ قائمة من
+          المصطلحات وأوصافها. يُستخدم عادةً لقواميس المصطلحات، قوائم البيانات
+          الوصفية (Key-Value Pairs)، أو أي محتوى يتكون من "اسم" مقترن بـ "وصف".
+          يختلف عن <code>&lt;ul&gt;</code> و <code>&lt;ol&gt;</code> في أنه لا
+          يستخدم علامات أو أرقام.
+        </p>
+        <p>
+          قبل HTML5، كان يُعرف باسم "Definition List" ويُستخدم للمصطلحات
+          والتعريفات. اليوم تم توسيع استخدامه ليشمل أي أزواج من الاسم والقيمة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;dl&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;dt&gt;</span
+          ><span class="text">HTML</span><span class="tag">&lt;/dt&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;dd&gt;</span
+          ><span class="text"
+            >لغة ترميز النصوص التشعبية، لغة بناء صفحات الويب.</span
+          ><span class="tag">&lt;/dd&gt;</span><br /><br />
+          &nbsp;&nbsp;<span class="tag">&lt;dt&gt;</span
+          ><span class="text">CSS</span><span class="tag">&lt;/dt&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;dd&gt;</span
+          ><span class="text"
+            >أوراق الأنماط المتتالية، تستخدم لتنسيق صفحات الويب.</span
+          ><span class="tag">&lt;/dd&gt;</span><br /><br />
+          &nbsp;&nbsp;<span class="tag">&lt;dt&gt;</span
+          ><span class="text">JavaScript</span
+          ><span class="tag">&lt;/dt&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;dd&gt;</span
+          ><span class="text">لغة برمجة تستخدم لإضافة التفاعلية للمواقع.</span
+          ><span class="tag">&lt;/dd&gt;</span><br />
+          <span class="tag">&lt;/dl&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يحتوي <code>&lt;dl&gt;</code> على مجموعات من
+            <code>&lt;dt&gt;</code> و <code>&lt;dd&gt;</code>
+          </li>
+          <li>
+            يمكن أن يكون هناك عدة <code>&lt;dd&gt;</code> لـ
+            <code>&lt;dt&gt;</code> واحد (وصف متعدد)
+          </li>
+          <li>
+            يمكن أن يكون هناك عدة <code>&lt;dt&gt;</code> لـ
+            <code>&lt;dd&gt;</code> واحد (مرادفات)
+          </li>
+          <li>
+            لا تستخدم <code>&lt;dl&gt;</code> للتصميم العام - استخدمه فقط لأزواج
+            الاسم/القيمة
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== dt ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;dt&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;dt&gt;</code> (Description Term) يُستخدم لتحديد المصطلح
+          أو الاسم في قائمة التعريفات. يجب أن يكون دائماً داخل
+          <code>&lt;dl&gt;</code> ويتبعه عنصر <code>&lt;dd&gt;</code> واحد أو
+          أكثر يحتوي على الوصف.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block (داخل dl).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;dl&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;dt&gt;</span
+          ><span class="text">المصطلح الأول</span
+          ><span class="tag">&lt;/dt&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;dd&gt;</span
+          ><span class="text">وصف المصطلح الأول.</span
+          ><span class="tag">&lt;/dd&gt;</span><br />
+          <span class="tag">&lt;/dl&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;dt&gt;</code> دائماً داخل
+            <code>&lt;dl&gt;</code>
+          </li>
+          <li>
+            يمكن أن يتبع <code>&lt;dt&gt;</code> عدة <code>&lt;dd&gt;</code>
+          </li>
+          <li>
+            <code>&lt;dt&gt;</code> يُستخدم للمصطلحات أو المفاتيح أو الأسماء
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== dd ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;dd&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;dd&gt;</code> (Description Details) يُستخدم لوصف
+          المصطلح المحدد في <code>&lt;dt&gt;</code>. يمثل الوصف أو التعريف أو
+          القيمة المرتبطة بالمصطلح. يُعرض بمسافة بادئة افتراضياً عن
+          <code>&lt;dt&gt;</code>.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block (داخل dl).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;dl&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;dt&gt;</span
+          ><span class="text">HTTP</span><span class="tag">&lt;/dt&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;dd&gt;</span
+          ><span class="text"
+            >بروتوكول نقل النصوص التشعبية، البروتوكول الأساسي للويب.</span
+          ><span class="tag">&lt;/dd&gt;</span><br />
+          <span class="tag">&lt;/dl&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;dd&gt;</code> دائماً داخل
+            <code>&lt;dl&gt;</code>
+          </li>
+          <li>يمكن أن يحتوي <code>&lt;dd&gt;</code> على أي محتوى HTML</li>
+          <li>
+            يمكن أن يكون هناك عدة <code>&lt;dd&gt;</code> لـ
+            <code>&lt;dt&gt;</code> واحد
+          </li>
+          <li>
+            المسافة البادئة الافتراضية يمكن تعديلها باستخدام CSS
+            <code>margin</code>
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

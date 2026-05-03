@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript - الأحداث | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="active">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>JavaScript - الأحداث (Events)</h1>
+      <p>
+        الأحداث في JavaScript هي إجراءات يقوم بها المستخدم أو المتصفح (نقر،
+        كتابة، تحميل، إلخ). يمكنك الاستماع لهذه الأحداث وتنفيذ كود استجابةً لها.
+      </p>
+
+      <!-- ==================== click ==================== -->
+      <div class="card">
+        <h2>📌 الحدث: <span class="tag-display">click</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حدث النقر (Click) يُطلق عندما ينقر المستخدم على عنصر (باستخدام الفأرة
+          أو اللمس). هو الحدث الأكثر استخداماً في التفاعل مع المستخدم.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يمكن إضافة مستمع الحدث باستخدام addEventListener أو خاصية onclick.
+          addEventListener هي الطريقة المفضلة لأنها تسمح بإضافة عدة مستمعين.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Event.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يستمع المتصفح للنقر -> يُطلق الحدث -> يُنفذ callback.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// HTML</span><br />
+          <span class="comment"
+            >// &lt;button id="myBtn"&gt;اضغط هنا&lt;/button&gt;</span
+          ><br /><br />
+          <span class="comment">// JavaScript</span><br />
+          <span class="text"
+            >let button = document.getElementById("myBtn");</span
+          ><br /><br />
+          <span class="comment">// addEventListener (المفضل)</span><br />
+          <span class="text"
+            >button.addEventListener("click", function() &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">alert("تم النقر!");</span><br />
+          <span class="text">&#125;);</span><br /><br />
+          <span class="comment">// مع Arrow Function</span><br />
+          <span class="text">button.addEventListener("click", () => &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">console.log("نقر!");</span><br />
+          <span class="text">&#125;);</span><br /><br />
+          <span class="comment"
+            >// onclick (طريقة قديمة - لا تدعم أكثر من مستمع)</span
+          ><br />
+          <span class="text">button.onclick = function() &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log("نقر!");</span><br />
+          <span class="text">&#125;;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدم addEventListener دائماً</li>
+          <li>يمكن إضافة عدة مستمعين لنفس الحدث</li>
+          <li>استخدم removeEventListener لإزالة المستمع</li>
+          <li>للأزرار داخل نماذج، قد تحتاج preventDefault()</li>
+        </ul>
+      </div>
+
+      <!-- ==================== input ==================== -->
+      <div class="card">
+        <h2>📌 الحدث: <span class="tag-display">input</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حدث الإدخال (Input) يُطلق في كل مرة يتغير فيها قيمة حقل الإدخال.
+          يُستخدم للتحقق من البيانات المباشر، عداد الأحرف، أو البحث الفوري.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يُطلق على input, textarea, و select. يُرجع القيمة الجديدة فوراً. يختلف
+          عن change (الذي يُطلق عند مغادرة الحقل).
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Event.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يستمع لتغييرات الإدخال -> يُطلق فوراً عند كل تغيير.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// HTML</span><br />
+          <span class="comment"
+            >// &lt;input type="text" id="nameInput"&gt;</span
+          ><br />
+          <span class="comment">// &lt;p id="display"&gt;&lt;/p&gt;</span
+          ><br /><br />
+          <span class="text"
+            >let input = document.getElementById("nameInput");</span
+          ><br />
+          <span class="text"
+            >let display = document.getElementById("display");</span
+          ><br /><br />
+          <span class="text"
+            >input.addEventListener("input", function() &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >display.textContent = "مرحباً " + input.value;</span
+          ><br />
+          <span class="text">&#125;);</span><br /><br />
+          <span class="comment">// عداد الأحرف</span><br />
+          <span class="text"
+            >let textarea = document.getElementById("message");</span
+          ><br />
+          <span class="text"
+            >let counter = document.getElementById("counter");</span
+          ><br /><br />
+          <span class="text"
+            >textarea.addEventListener("input", function() &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >let remaining = 200 - textarea.value.length;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >counter.textContent = remaining + " حرف متبقي";</span
+          ><br />
+          <span class="text">&#125;);</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>يُطلق فوراً عند كل حرف - قد يكون كثيفاً</li>
+          <li>استخدم debouncing للمهام الثقيلة</li>
+          <li>change يُطلق عند مغادرة الحقل (للـ input, select)</li>
+          <li>لا يعمل مع checkboxes/radios - استخدم change</li>
+        </ul>
+      </div>
+
+      <!-- ==================== submit ==================== -->
+      <div class="card">
+        <h2>📌 الحدث: <span class="tag-display">submit</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حدث الإرسال (Submit) يُطلق عند إرسال نموذج (form). يُستخدم للتحقق من
+          البيانات قبل الإرسال، أو إرسال البيانات بـ JavaScript (AJAX) بدون
+          إعادة تحميل الصفحة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يُطلق على عنصر form. يمكن منع الإرسال الافتراضي باستخدام
+          preventDefault(). يمكن الوصول إلى حقول النموذج عبر event.target.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Event.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يُطلق عند الضغط على submit أو Enter -> يمكن منع الإرسال -> التحقق من
+          البيانات.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// HTML</span><br />
+          <span class="comment">// &lt;form id="loginForm"&gt;</span><br />
+          <span class="comment"
+            >// &lt;input type="email" name="email" required&gt;</span
+          ><br />
+          <span class="comment"
+            >// &lt;input type="password" name="password" required&gt;</span
+          ><br />
+          <span class="comment"
+            >// &lt;button type="submit"&gt;تسجيل الدخول&lt;/button&gt;</span
+          ><br />
+          <span class="comment">// &lt;/form&gt;</span><br /><br />
+          <span class="text"
+            >let form = document.getElementById("loginForm");</span
+          ><br /><br />
+          <span class="text"
+            >form.addEventListener("submit", function(event) &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >event.preventDefault(); // منع الإرسال الافتراضي</span
+          ><br /><br />
+          &nbsp;&nbsp;<span class="text">let email = form.email.value;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >let password = form.password.value;</span
+          ><br /><br />
+          &nbsp;&nbsp;<span class="text">if (password.length < 8) &#123;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text"
+            >alert("كلمة المرور قصيرة جداً!");</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">return;</span><br />
+          &nbsp;&nbsp;<span class="text">&#125;</span><br /><br />
+          &nbsp;&nbsp;<span class="text"
+            >console.log("إرسال:", email, password);</span
+          ><br />
+          &nbsp;&nbsp;<span class="comment"
+            >// هنا يمكن إرسال البيانات بـ fetch/AJAX</span
+          ><br />
+          <span class="text">&#125;);</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدم preventDefault() لمنع إعادة تحميل الصفحة</li>
+          <li>تحقق من صحة البيانات قبل الإرسال</li>
+          <li>استخدم FormData لتجميع بيانات النموذج</li>
+          <li>لا تعتمد فقط على التحقق من JavaScript - تحقق من الخادم أيضاً</li>
+        </ul>
+      </div>
+
+      <!-- ==================== mouse events ==================== -->
+      <div class="card">
+        <h2>📌 الأحداث: <span class="tag-display">Mouse Events</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          أحداث الفأرة تُستخدم للتفاعل مع حركة الفأرة والنقر. تشمل mouseenter,
+          mouseleave, mousemove, mousedown, mouseup، وغيرها.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الحدث</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>mouseenter</code></td>
+            <td>دخول الفأرة إلى العنصر</td>
+          </tr>
+          <tr>
+            <td><code>mouseleave</code></td>
+            <td>خروج الفأرة من العنصر</td>
+          </tr>
+          <tr>
+            <td><code>mouseover</code></td>
+            <td>مرور الفأرة فوق العنصر (يتداخل)</td>
+          </tr>
+          <tr>
+            <td><code>mouseout</code></td>
+            <td>خروج الفأرة من العنصر (يتداخل)</td>
+          </tr>
+          <tr>
+            <td><code>mousemove</code></td>
+            <td>حركة الفأرة داخل العنصر</td>
+          </tr>
+          <tr>
+            <td><code>mousedown</code></td>
+            <td>الضغط على زر الفأرة</td>
+          </tr>
+          <tr>
+            <td><code>mouseup</code></td>
+            <td>إفلات زر الفأرة</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Event.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يُطلق الحدث عند تغيير حالة الفأرة بالنسبة للعنصر.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">let box = document.getElementById("box");</span
+          ><br /><br />
+          <span class="text"
+            >box.addEventListener("mouseenter", () => &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >box.style.backgroundColor = "blue";</span
+          ><br />
+          <span class="text">&#125;);</span><br /><br />
+          <span class="text"
+            >box.addEventListener("mouseleave", () => &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >box.style.backgroundColor = "white";</span
+          ><br />
+          <span class="text">&#125;);</span><br /><br />
+          <span class="comment">// معلومات الفأرة</span><br />
+          <span class="text"
+            >box.addEventListener("mousemove", (event) => &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >console.log("X:", event.clientX, "Y:", event.clientY);</span
+          ><br />
+          <span class="text">&#125;);</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>mouseenter/mouseleave لا تتداخل مع الأبناء (أفضل)</li>
+          <li>mouseover/mouseout تتداخل - قد تُطلق كثيراً</li>
+          <li>mousemove يُطلق بشكل مستمر - قد يبطئ الأداء</li>
+          <li>لا تعتمد على mouse events للأجهزة التي تستخدم اللمس</li>
+        </ul>
+      </div>
+
+      <!-- ==================== DOMContentLoaded ==================== -->
+      <div class="card">
+        <h2>📌 الحدث: <span class="tag-display">DOMContentLoaded</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حدث DOMContentLoaded يُطلق عندما يتم تحميل DOM بالكامل (HTML مفصول وتم
+          إنشاء DOM Tree)، دون انتظار تحميل الصور والموارد الأخرى. يُستخدم لضمان
+          أن العناصر متاحة قبل محاولة الوصول إليها.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يختلف عن window.onload الذي ينتظر تحميل كل الموارد (الصور، CSS،
+          iframes). DOMContentLoaded أسرع ويُستخدم عادةً.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Event.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يُطلق فور اكتمال تحليل HTML وإنشاء DOM.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text"
+            >document.addEventListener("DOMContentLoaded", function()
+            &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">console.log("DOM جاهز!");</span
+          ><br /><br />
+          &nbsp;&nbsp;<span class="comment"
+            >// هنا يمكن الوصول إلى جميع العناصر بأمان</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >let button = document.getElementById("myBtn");</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >button.addEventListener("click", () => &#123;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">console.log("نقر!");</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">&#125;);</span><br />
+          <span class="text">&#125;);</span><br /><br />
+          <span class="comment">// أو باستخدام defer في &lt;script&gt;</span
+          ><br />
+          <span class="comment"
+            >// &lt;script src="app.js" defer&gt;&lt;/script&gt;</span
+          >
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدمه دائماً إذا لم تستخدم defer</li>
+          <li>لا تضع script في نهاية body كبديل عن DOMContentLoaded</li>
+          <li>window.onload ينتظر كل الموارد - أبطأ</li>
+          <li>استخدم defer في الـ script tag لأفضل أداء</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Built-in Methods ==================== -->
+      <div class="card">
+        <h2>
+          📌 الدوال المدمجة:
+          <span class="tag-display">alert / console.log / prompt</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          هذه الدوال المدمجة تُستخدم للتفاعل مع المستخدم أو لتصحيح الأخطاء.
+          prompt يطلب إدخالاً، alert يعرض رسالة، و console.log يطبع في console.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الدالة</th>
+            <th>الوصف</th>
+            <th>الإرجاع</th>
+          </tr>
+          <tr>
+            <td><code>alert(message)</code></td>
+            <td>عرض رسالة منبثقة</td>
+            <td>undefined</td>
+          </tr>
+          <tr>
+            <td><code>prompt(message, default)</code></td>
+            <td>طلب إدخال من المستخدم</td>
+            <td>النص المُدخل أو null</td>
+          </tr>
+          <tr>
+            <td><code>confirm(message)</code></td>
+            <td>طلب تأكيد (OK/Cancel)</td>
+            <td>true أو false</td>
+          </tr>
+          <tr>
+            <td><code>console.log(data)</code></td>
+            <td>طباعة في console</td>
+            <td>undefined</td>
+          </tr>
+          <tr>
+            <td><code>console.error(data)</code></td>
+            <td>طباعة خطأ</td>
+            <td>undefined</td>
+          </tr>
+          <tr>
+            <td><code>console.table(data)</code></td>
+            <td>طباعة جدول</td>
+            <td>undefined</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Method / Built-in.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تُعرض رسائل أو تُطبع بيانات للمستخدم أو المطور.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// alert</span><br />
+          <span class="text">alert("مرحباً بك في موقعنا!");</span><br /><br />
+          <span class="comment">// prompt</span><br />
+          <span class="text">let name = prompt("ما اسمك؟", "زائر");</span><br />
+          <span class="text">alert("مرحباً " + name);</span><br /><br />
+          <span class="comment">// confirm</span><br />
+          <span class="text">let isSure = confirm("هل أنت متأكد؟");</span><br />
+          <span class="text">if (isSure) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log("تم التأكيد");</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// console</span><br />
+          <span class="text">console.log("رسالة عادية");</span><br />
+          <span class="text">console.error("خطأ!");</span><br />
+          <span class="text"
+            >console.table([&#123;name: "أحمد", age: 30&#125;, &#123;name:
+            "محمد", age: 25&#125;]);</span
+          >
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>تجنب alert في المواقع الحقيقية - يوقف تنفيذ الصفحة</li>
+          <li>استخدم console.log للتصحيح فقط - أزلها من الإنتاج</li>
+          <li>prompt و confirm يوقفان الصفحة أيضاً</li>
+          <li>في المواقع الحقيقية، استخدام واجهات مخصصة (Modals)</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

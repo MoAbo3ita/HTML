@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - محتوى النصوص | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="active">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - عناصر محتوى النصوص</h1>
+      <p>
+        عناصر النص هي اللبنات الأساسية لمحتوى أي صفحة ويب. تتيح هذه العناصر
+        هيكلة النصوص وتنظيمها وإبراز معاني مختلفة للقراء ومحركات البحث.
+      </p>
+
+      <!-- ==================== h1-h6 ==================== -->
+      <div class="card">
+        <h2>
+          📌 العناصر: <span class="tag-display">&lt;h1&gt; إلى &lt;h6&gt;</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عناصر العناوين (Heading Elements) تُستخدم لتحديد العناوين والترويسات
+          في الصفحة. يوجد ستة مستويات للعناوين، حيث يمثل
+          <code>&lt;h1&gt;</code> أعلى مستوى (أهم عنوان) و
+          <code>&lt;h6&gt;</code> أدنى مستوى (أقل أهمية). هذه التسلسلات الهرمية
+          تساعد في تنظيم المحتوى وتجعله قابلاً للفهم من قبل المستخدمين ومحركات
+          البحث.
+        </p>
+        <p>
+          محركات البحث تستخدم العناوين لفهم بنية المحتوى وتحديد أهمية الأقسام
+          المختلفة. العنوان <code>&lt;h1&gt;</code> يجب أن يصف موضوع الصفحة
+          الرئيسي، بينما <code>&lt;h2&gt;</code> يقسم الصفحة إلى أقسام رئيسية، و
+          <code>&lt;h3&gt;</code> يقسم الأقسام إلى أقسام فرعية، وهكذا.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>
+          لا توجد خصائص خاصة بعناصر العناوين. يمكن استخدام السمات العامة مثل
+          <code>class</code> و <code>id</code> و <code>style</code>.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block - كل عنوان يشغل سطراً كاملاً ويبدأ على سطر جديد.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا - يتطلب وسم فتح ووسم إغلاق لأنه يحتوي على نص.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;h1&gt;</span
+          ><span class="text">عنوان رئيسي للصفحة</span
+          ><span class="tag">&lt;/h1&gt;</span><br />
+          <span class="tag">&lt;h2&gt;</span><span class="text">قسم رئيسي</span
+          ><span class="tag">&lt;/h2&gt;</span><br />
+          <span class="tag">&lt;h3&gt;</span><span class="text">قسم فرعي</span
+          ><span class="tag">&lt;/h3&gt;</span><br />
+          <span class="tag">&lt;h4&gt;</span><span class="text">تفصيل أدنى</span
+          ><span class="tag">&lt;/h4&gt;</span><br />
+          <span class="tag">&lt;h5&gt;</span
+          ><span class="text">تفصيل أدنى أكثر</span
+          ><span class="tag">&lt;/h5&gt;</span><br />
+          <span class="tag">&lt;h6&gt;</span
+          ><span class="text">أدنى مستوى عنوان</span
+          ><span class="tag">&lt;/h6&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يحتوي كل مستند على <code>&lt;h1&gt;</code> واحد فقط يصف موضوع
+            الصفحة الرئيسي
+          </li>
+          <li>لا تتخطى مستويات العناوين (لا تنتقل من h1 إلى h3 مباشرة)</li>
+          <li>لا تستخدم العناوين لتكبير النصوص - استخدم CSS للتحكم في الحجم</li>
+          <li>العناوين مهمة جداً لتحسين محركات البحث (SEO)</li>
+          <li>أدوات قراءة الشاشة تعتمد على التسلسل الهرمي للعناوين للتنقل</li>
+        </ul>
+      </div>
+
+      <!-- ==================== p ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;p&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;p&gt;</code> (Paragraph) يُستخدم لتعريف فقرة نصية.
+          الفقرة هي وحدة من النصوص المترابطة التي تناقش فكرة أو موضوعاً واحداً.
+          يقوم المتصفح تلقائياً بإضافة هامش علوي وسفلي للفقرة (عادة 1em) لفصلها
+          عن الفقرات الأخرى.
+        </p>
+        <p>
+          يُعتبر <code>&lt;p&gt;</code> العنصر الأكثر استخداماً لعرض النصوص في
+          HTML. أي محتوى نصي يجب أن يكون داخل فقرات منظمة. لا تضع نصوصاً مباشرة
+          داخل <code>&lt;body&gt;</code> بدون فقرات - هذا يعتبر ممارسة سيئة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة. يمكن استخدام السمات العامة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block - يشغل سطراً كاملاً ويبدأ على سطر جديد.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا - يتطلب وسم فتح ووسم إغلاق.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text"
+            >هذه فقرة نصية تشرح موضوعاً معيناً. الفقرة تجمع الأفكار المترابطة في
+            وحدة واحدة.</span
+          ><span class="tag">&lt;/p&gt;</span><br /><br />
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text"
+            >هذه فقرة ثانية. لاحظ المسافة التلقائية بين الفقرتين التي يضيفها
+            المتصفح.</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            لا تضع عناصر Block أخرى داخل <code>&lt;p&gt;</code> (مثل div, h1-h6,
+            table)
+          </li>
+          <li>
+            يمكنك وضع عناصر Inline داخل <code>&lt;p&gt;</code> (مثل strong, em,
+            a, span)
+          </li>
+          <li>
+            لا تستخدم <code>&lt;br&gt;</code> لإنشاء فقرات - استخدم
+            <code>&lt;p&gt;</code> بدلاً منه
+          </li>
+          <li>
+            المسافات البيضاء المتعددة والأسطر الجديدة داخل
+            <code>&lt;p&gt;</code> يتم طيها إلى مسافة واحدة
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== strong ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;strong&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;strong&gt;</code> يُستخدم لإعطاء أهمية خاصة (Strong
+          Importance) للنص. هذا العنصر يشير إلى أن المحتوى ذو أهمية عالية أو
+          إلحاحية أو جدية. يعرض المتصفح النص بخط عريض (Bold) افتراضياً، لكن
+          الغرض الأساسي هو المعنى الدلالي (Semantic Meaning) وليس التنسيق.
+        </p>
+        <p>
+          على عكس <code>&lt;b&gt;</code> الذي يستخدم فقط لجذب الانتباه بصرياً،
+          يحمل <code>&lt;strong&gt;</code> معنى دلالياً للمتصفحات وأدوات قراءة
+          الشاشة. أداة قارئ الشاشة قد تغير نبرة الصوت عند قراءة نص
+          <code>&lt;strong&gt;</code> لتعكس أهميته.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline - يبقى ضمن تدفق النص ولا يبدأ سطراً جديداً.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا - يتطلب وسم فتح ووسم إغلاق.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span><span class="text">يرجى </span
+          ><span class="tag">&lt;strong&gt;</span
+          ><span class="text">إغلاق جميع الأبواب</span
+          ><span class="tag">&lt;/strong&gt;</span
+          ><span class="text"> قبل المغادرة.</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;strong&gt;</code> للنص المهم دلالياً، وليس فقط
+            لتكبير الخط
+          </li>
+          <li>
+            للتحكم في المظهر (مثل جعل النص عريضاً) استخدم CSS مع
+            <code>font-weight: bold</code>
+          </li>
+          <li>يمكن تداخل <code>&lt;strong&gt;</code> لزيادة درجة الأهمية</li>
+          <li>
+            لا تستخدم <code>&lt;strong&gt;</code> لعناوين الأقسام - استخدم عناصر
+            العناوين (h1-h6)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== b ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;b&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;b&gt;</code> (Bring Attention) يُستخدم لجذب الانتباه
+          إلى النص دون إضافة أهمية خاصة أو تغيير في نبرة الصوت. يعرض المتصفح
+          النص بخط عريض (Bold). في HTML5، تم إعادة تعريف
+          <code>&lt;b&gt;</code> ليصبح عنصراً بدون دلالة دلالية قوية - فقط لجذب
+          الانتباه بصرياً.
+        </p>
+        <p>
+          استخدم <code>&lt;b&gt;</code> للنصوص التي تريد إبرازها بصرياً مثل:
+          الكلمات المفتاحية في ملخص، أسماء المنتجات في مراجعة، أو أي نص تريد
+          جعله بارزاً دون إعطائه أهمية دلالية إضافية.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا - يتطلب وسم فتح ووسم إغلاق.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">تتضمن المكونات: </span
+          ><span class="tag">&lt;b&gt;</span><span class="text">طحين</span
+          ><span class="tag">&lt;/b&gt;</span><span class="text">، </span
+          ><span class="tag">&lt;b&gt;</span><span class="text">سكر</span
+          ><span class="tag">&lt;/b&gt;</span><span class="text">، و</span
+          ><span class="tag">&lt;b&gt;</span><span class="text">بيض</span
+          ><span class="tag">&lt;/b&gt;</span><span class="text">.</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            <code>&lt;b&gt;</code> لا يحمل دلالة دلالية قوية - استخدم
+            <code>&lt;strong&gt;</code> للأهمية
+          </li>
+          <li>
+            إذا كنت تريد جعل النص عريضاً فقط لأسباب تنسيقية، استخدم CSS بدلاً من
+            <code>&lt;b&gt;</code>
+          </li>
+          <li>
+            الفرق الرئيسي: <code>&lt;strong&gt;</code> = أهمية دلالية،
+            <code>&lt;b&gt;</code> = جذب انتباه بصري فقط
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== em ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;em&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;em&gt;</code> (Emphasis) يُستخدم للتأكيد على النص. يشير
+          هذا العنصر إلى أن النص المضمن يجب أن يُؤكد أو يُبرز بطريقة ما. يعرض
+          المتصفح النص بخط مائل (Italic) افتراضياً، لكن الهدف هو المعنى الدلالي:
+          التأكيد أو التغيير في معنى الجملة.
+        </p>
+        <p>
+          على سبيل المثال: "أنا <em>لا أحب</em> البطيخ" (تأكيد على عدم الإعجاب)
+          مقابل "أنا لا أحب <em>البطيخ</em>" (تأكيد على البطيخ تحديداً). يمكن أن
+          يغير <code>&lt;em&gt;</code> معنى الجملة بناءً على موقعه.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">هل تعني أنك </span
+          ><span class="tag">&lt;em&gt;</span><span class="text">ستأتي</span
+          ><span class="tag">&lt;/em&gt;</span><span class="text"> أم أنك </span
+          ><span class="tag">&lt;em&gt;</span><span class="text">قد</span
+          ><span class="tag">&lt;/em&gt;</span><span class="text"> تأتي؟</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;em&gt;</code> للتأكيد الدلالي، وليس فقط لجعل النص
+            مائلاً
+          </li>
+          <li>يمكن تداخل <code>&lt;em&gt;</code> لزيادة درجة التأكيد</li>
+          <li>
+            أدوات قراءة الشاشة قد تغير نبرة الصوت عند قراءة
+            <code>&lt;em&gt;</code>
+          </li>
+          <li>
+            للتحكم في المظهر المائل، استخدم CSS <code>font-style: italic</code>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== i ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;i&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;i&gt;</code> يُستخدم لتمثيل نص بصوت أو حالة مختلفة عن
+          النص العادي، مثل المصطلحات التقنية، العبارات بلغة أجنبية، أفكار شخصية،
+          أو أسماء السفن. يعرض المتصفح النص بخط مائل (Italic). في HTML5، تم
+          إعادة تعريف <code>&lt;i&gt;</code> ليكون أقل دلالة من
+          <code>&lt;em&gt;</code>.
+        </p>
+        <p>
+          استخدم <code>&lt;i&gt;</code> للنصوص التي تُعرض في حالة مختلفة دون
+          ضرورة إعطائها تأكيداً أو أهمية إضافية. أمثلة: <i>in situ</i>،
+          <i>The Titanic</i>، أو أسماء الأعمال الفنية.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span><span class="text">كلمة </span
+          ><span class="tag">&lt;i&gt;</span><span class="text">rendezvous</span
+          ><span class="tag">&lt;/i&gt;</span
+          ><span class="text"> هي كلمة فرنسية الأصل.</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;p&gt;</span><span class="text">فيلم </span
+          ><span class="tag">&lt;i&gt;</span
+          ><span class="text">The Godfather</span
+          ><span class="tag">&lt;/i&gt;</span
+          ><span class="text"> يُعتبر من أفضل الأفلام.</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            <code>&lt;i&gt;</code> للنص في حالة مختلفة (Alternative Voice)،
+            <code>&lt;em&gt;</code> للتأكيد (Emphasis)
+          </li>
+          <li>
+            للتحكم في المظهر المائل فقط، استخدم CSS
+            <code>font-style: italic</code>
+          </li>
+          <li>
+            لا تستخدم <code>&lt;i&gt;</code> للتأكيد على أهمية نص - استخدم
+            <code>&lt;em&gt;</code>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== mark ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;mark&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;mark&gt;</code> يُستخدم لتحديد النص الذي يجب تمييزه أو
+          تظليله بسبب أهميته في سياق معين. يعرض المتصفح النص بخلفية صفراء
+          (Highlight) افتراضياً. يُستخدم عادةً لتمييز نتائج البحث، أو أجزاء من
+          النص ذات صلة بالسياق الحالي.
+        </p>
+        <p>
+          على سبيل المثال، إذا كان المستخدم يبحث عن كلمة "HTML"، يمكن تظليل كل
+          ظهور لهذه الكلمة في النتائج باستخدام <code>&lt;mark&gt;</code>. هذا
+          العنصر يحمل دلالة دلالية: "هذا النص مرتبط بالسياق الحالي".
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">نتائج البحث عن </span
+          ><span class="tag">&lt;mark&gt;</span><span class="text">HTML</span
+          ><span class="tag">&lt;/mark&gt;</span
+          ><span class="text">: تم العثور على </span
+          ><span class="tag">&lt;mark&gt;</span><span class="text">HTML</span
+          ><span class="tag">&lt;/mark&gt;</span
+          ><span class="text"> في 5 صفحات.</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;mark&gt;</code> للتمييز المرتبط بالسياق، وليس
+            للتظليل العام
+          </li>
+          <li>
+            للتظليل العام بدون دلالة دلالية، استخدم <code>&lt;span&gt;</code> مع
+            CSS
+          </li>
+          <li>
+            لا تستخدم <code>&lt;mark&gt;</code> لتظليل كل فقرة - استخدمه للكلمات
+            أو العبارات المحددة
+          </li>
+          <li>
+            يمكن تغيير لون التظليل باستخدام CSS <code>background-color</code>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== small ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;small&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;small&gt;</code> يُستخدم لتمثيل تعليقات جانبية (Side
+          Comments) أو نصوص بخط أصغر. في HTML5، تم إعادة تعريفه ليصبح عنصراً
+          دلالياً يمثل "طباعة صغيرة" مثل إخلاء المسؤولية، التنبيهات القانونية،
+          أو حقوق النشر. يعرض المتصفح النص بحجم أصغر افتراضياً.
+        </p>
+        <p>
+          على عكس الاستخدام القديم في HTML4 حيث كان
+          <code>&lt;small&gt;</code> مجرد عنصر تنسيقي، أصبح في HTML5 يحمل معنى
+          دلالياً: "هذا النص ثانوي أو تعليق جانبي". يُستخدم لحقوق النشر،
+          الإشعارات القانونية، التحذيرات، أو أي نص يعتبر أقل أهمية من المحتوى
+          الرئيسي.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">جميع الحقوق محفوظة </span
+          ><span class="tag">&lt;small&gt;</span
+          ><span class="text">© 2024 شركة التقنية المتقدمة</span
+          ><span class="tag">&lt;/small&gt;</span><span class="text">.</span
+          ><span class="tag">&lt;/p&gt;</span><br /><br />
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">السعر: 100 ريال </span
+          ><span class="tag">&lt;small&gt;</span
+          ><span class="text">(شامل الضريبة)</span
+          ><span class="tag">&lt;/small&gt;</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;small&gt;</code> للنصوص الثانوية والتعليقات
+            الجانبية
+          </li>
+          <li>
+            لا تستخدم <code>&lt;small&gt;</code> لتصغير حجم النص بشكل عام -
+            استخدم CSS
+          </li>
+          <li>
+            لا يعني <code>&lt;small&gt;</code> أن النص غير مهم - فقط أنه ثانوي
+            أو تعليق
+          </li>
+          <li>
+            يمكن استخدام CSS <code>font-size</code> للتحكم الدقيق في الحجم
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== del ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;del&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;del&gt;</code> (Deleted Text) يُستخدم لتمثيل نص تم حذفه
+          أو إزالته من المستند. يعرض المتصفح النص بخط يتوسطه (Strikethrough)
+          افتراضياً. يحمل هذا العنصر دلالة دلالية قوية: "هذا النص لم يعد جزءاً
+          من المستند".
+        </p>
+        <p>
+          يُستخدم <code>&lt;del&gt;</code> عادةً في تتبع التغييرات (Track
+          Changes)، مقارنة الإصدارات، عرض الأسعار القديمة (مع
+          <code>&lt;ins&gt;</code> للسعر الجديد)، أو أي موقف يحتاج إلى الإشارة
+          إلى محتوى تمت إزالته.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>cite</code></td>
+            <td>عنوان URL يشرح التغيير</td>
+            <td>"https://example.com/changes.html"</td>
+          </tr>
+          <tr>
+            <td><code>datetime</code></td>
+            <td>تاريخ ووقت الحذف</td>
+            <td>"2024-05-03T14:30:00"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Block - يمكن استخدامه في كلا السياقين حسب المحتوى.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">السعر القديم: </span
+          ><span class="tag">&lt;del&gt;</span><span class="text">200 ريال</span
+          ><span class="tag">&lt;/del&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;ins&gt;</span
+          ><span class="text">150 ريال</span
+          ><span class="tag">&lt;/ins&gt;</span><br />
+          <span class="tag">&lt;/p&gt;</span><br /><br />
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">تم حذف الفقرة التالية:</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;del</span> <span class="attr">cite</span>=<span
+            class="value"
+            >"https://example.com/reason"</span
+          >
+          <span class="attr">datetime</span>=<span class="value"
+            >"2024-01-15T10:00:00"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">هذه الفقرة لم تعد صالحة.</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;/del&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;del&gt;</code> مع <code>&lt;ins&gt;</code> لتوضيح
+            التغييرات بشكل كامل
+          </li>
+          <li>
+            لا تستخدم <code>&lt;del&gt;</code> فقط لخط يتوسط النص - استخدم CSS
+            إذا كان الغرض تجميلي
+          </li>
+          <li>
+            خصائص <code>cite</code> و <code>datetime</code> نادراً ما تُستخدم في
+            الواقع لكنها مفيدة لأرشفة التغييرات
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== ins ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;ins&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;ins&gt;</code> (Inserted Text) يُستخدم لتمثيل نص تمت
+          إضافته إلى المستند. يعرض المتصفح النص مع خط تحته (Underline)
+          افتراضياً. يكمل <code>&lt;ins&gt;</code> دور
+          <code>&lt;del&gt;</code> في تتبع التغييرات، حيث يشير إلى المحتوى
+          الجديد المضاف.
+        </p>
+        <p>
+          يُستخدم في نفس السياقات التي يُستخدم فيها <code>&lt;del&gt;</code>:
+          تتبع التغييرات، مقارنة الإصدارات، عرض الأسعار الجديدة، أو الإشارة إلى
+          محتوى جديد تمت إضافته. معاً، <code>&lt;del&gt;</code> و
+          <code>&lt;ins&gt;</code> يشكلان آلية كاملة لتوثيق التعديلات.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>cite</code></td>
+            <td>عنوان URL يشرح التغيير</td>
+            <td>"https://example.com/changes.html"</td>
+          </tr>
+          <tr>
+            <td><code>datetime</code></td>
+            <td>تاريخ ووقت الإضافة</td>
+            <td>"2024-05-03T14:30:00"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">قائمة المهام:</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;ul&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="text">كتابة المقال</span
+          ><span class="tag">&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;li&gt;</span
+          ><span class="tag">&lt;ins&gt;</span
+          ><span class="text">مراجعة التصميم</span
+          ><span class="tag">&lt;/ins&gt;</span
+          ><span class="tag">&lt;/li&gt;</span><br />
+          <span class="tag">&lt;/ul&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;ins&gt;</code> دائماً مع
+            <code>&lt;del&gt;</code> لتوضيح التغييرات الكاملة
+          </li>
+          <li>
+            لا تستخدم <code>&lt;ins&gt;</code> للخط التحتي العام - استخدم CSS
+            <code>text-decoration: underline</code>
+          </li>
+          <li>
+            لا تستخدم <code>&lt;u&gt;</code> (الخط التحتي) للإضافات - استخدم
+            <code>&lt;ins&gt;</code> لأنه يحمل دلالة دلالية
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== sub ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;sub&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;sub&gt;</code> (Subscript) يُستخدم لعرض نص منخفض (أسفل
+          خط الأساس) وأصغر من النص العادي. يُستخدم بشكل شائع في الصيغ الكيميائية
+          (مثل H₂O)، والرياضيات (مثل x₁, x₂)، والمراجع (مثل footnotes₍₁₎).
+        </p>
+        <p>
+          يضع المتصفح النص بمحاذاة أسفل خط الأساس (Baseline) مع تقليل حجمه. هذا
+          العنصر يحمل دلالة دلالية للمحتوى الذي يجب أن يظهر كمنخفض/نازل.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span><span class="text">الماء = H</span
+          ><span class="tag">&lt;sub&gt;</span><span class="text">2</span
+          ><span class="tag">&lt;/sub&gt;</span><span class="text">O</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;p&gt;</span><span class="text">x</span
+          ><span class="tag">&lt;sub&gt;</span><span class="text">1</span
+          ><span class="tag">&lt;/sub&gt;</span><span class="text"> + x</span
+          ><span class="tag">&lt;sub&gt;</span><span class="text">2</span
+          ><span class="tag">&lt;/sub&gt;</span><span class="text"> = 10</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;sub&gt;</code> فقط للمحتوى الذي يجب أن يظهر منخفضاً
+            دلالياً
+          </li>
+          <li>
+            للتحكم في الموضع الرأسي للنص بشكل عام، استخدم CSS
+            <code>vertical-align</code>
+          </li>
+          <li>
+            لا تستخدم <code>&lt;sub&gt;</code> لتصميم العناصر - استخدم CSS
+            للتصميم
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== sup ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;sup&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;sup&gt;</code> (Superscript) يُستخدم لعرض نص مرتفع
+          (أعلى خط الأساس) وأصغر من النص العادي. يُستخدم بشكل شائع في الأسس
+          الرياضية (مثل x²)، والتواريخ (مثل 1<sup>st</sup>، 2<sup>nd</sup>)،
+          والعلامات التجارية (مثل Trademark™)، والمراجع.
+        </p>
+        <p>
+          يضع المتصفح النص بمحاذاة أعلى خط الأساس مع تقليل حجمه. يحمل هذا العنصر
+          دلالة دلالية للمحتوى الذي يجب أن يظهر كمرتفع/ساطع.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">المساحة = الطول</span
+          ><span class="tag">&lt;sup&gt;</span><span class="text">2</span
+          ><span class="tag">&lt;/sup&gt;</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;p&gt;</span><span class="text">E = mc</span
+          ><span class="tag">&lt;sup&gt;</span><span class="text">2</span
+          ><span class="tag">&lt;/sup&gt;</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;p&gt;</span><span class="text"> trademark</span
+          ><span class="tag">&lt;sup&gt;</span><span class="text">™</span
+          ><span class="tag">&lt;/sup&gt;</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;sup&gt;</code> للمحتوى الذي يجب أن يظهر مرتفعاً
+            دلالياً
+          </li>
+          <li>
+            لا تستخدم <code>&lt;sup&gt;</code> للتحكم في التصميم العام - استخدم
+            CSS
+          </li>
+          <li>للأسس الكبيرة أو المعادلات المعقدة، فكر في استخدام MathML</li>
+          <li>
+            ضع في اعتبارك إمكانية الوصول: أحجام الخطوط الصغيرة قد تكون صعبة
+            القراءة
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

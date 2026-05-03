@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - عناصر تفاعلية | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="active">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - عناصر تفاعلية</h1>
+      <p>
+        عناصر HTML التفاعلية تتيح إنشاء واجهات مستخدم ديناميكية دون الحاجة إلى
+        JavaScript. هذه العناصر توفر وظائف مثل القوائم القابلة للطي، والنوافذ
+        المنبثقة، والمزيد.
+      </p>
+
+      <!-- ==================== details ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;details&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;details&gt;</code> يُنشئ عنصر واجهة مستخدم قابل
+          للطي/التوسيع. يتيح للمستخدم إظهار أو إخفاء محتوى إضافي بالنقر على
+          العنوان. يُستخدم بشكل شائع للأسئلة الشائعة (FAQ)، الملاحظات، الإعدادات
+          الإضافية، أو أي محتوى يمكن إخفاؤه لتوفير المساحة.
+        </p>
+        <p>
+          يعمل <code>&lt;details&gt;</code> بشكل أصلي في المتصفح دون JavaScript.
+          عند النقر على العنوان، يتبدل حالة العرض/الإخفاء ويُرسل حدث (Toggle
+          Event) يمكن الاستماع إليه بـ JavaScript.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>open</code></td>
+            <td>الحالة الافتراضية (مفتوح)</td>
+            <td>بدون قيمة (Boolean)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;details&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;summary&gt;</span
+          ><span class="text">ما هي HTML؟</span
+          ><span class="tag">&lt;/summary&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text"
+            >HTML هي لغة ترميز النصوص التشعبية المستخدمة لبناء صفحات
+            الويب.</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;/details&gt;</span><br /><br />
+          <span class="tag">&lt;details</span> <span class="attr">open</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;summary&gt;</span
+          ><span class="text">الشروط والأحكام</span
+          ><span class="tag">&lt;/summary&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">هذه الشروط مفتوحة افتراضياً.</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;/details&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يحتوي <code>&lt;details&gt;</code> على
+            <code>&lt;summary&gt;</code> كأول عنصر
+          </li>
+          <li>
+            يمكن تنسيق السهم الافتراضي باستخدام CSS <code>::marker</code> أو
+            <code>::-webkit-details-marker</code>
+          </li>
+          <li>
+            يمكن تداخل <code>&lt;details&gt;</code> داخل
+            <code>&lt;details&gt;</code>
+          </li>
+          <li>
+            لا يمكن أن يحتوي <code>&lt;details&gt;</code> على
+            <code>&lt;summary&gt;</code> داخل <code>&lt;summary&gt;</code>
+          </li>
+          <li>جميع المتصفحات الحديثة تدعم <code>&lt;details&gt;</code></li>
+        </ul>
+      </div>
+
+      <!-- ==================== summary ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;summary&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;summary&gt;</code> يُستخدم لتحديد العنوان المرئي
+          (القابل للنقر) لعنصر <code>&lt;details&gt;</code>. يمثل
+          <code>&lt;summary&gt;</code> الجزء المرئي دائماً من
+          <code>&lt;details&gt;</code>، بينما باقي المحتوى يُخفى أو يُعرض حسب
+          الحالة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block (داخل details).</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;details&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;summary&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;strong&gt;</span
+          ><span class="text">انقر هنا</span
+          ><span class="tag">&lt;/strong&gt;</span
+          ><span class="text"> لعرض المزيد</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/summary&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">المحتوى المخفي...</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;/details&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;summary&gt;</code> أول عنصر داخل
+            <code>&lt;details&gt;</code>
+          </li>
+          <li>
+            يمكن أن يحتوي <code>&lt;details&gt;</code> على
+            <code>&lt;summary&gt;</code> واحد فقط
+          </li>
+          <li>يمكن تنسيق <code>&lt;summary&gt;</code> باستخدام CSS</li>
+          <li>
+            النقر على <code>&lt;summary&gt;</code> يبدل حالة
+            <code>&lt;details&gt;</code>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== dialog ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;dialog&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;dialog&gt;</code> يُستخدم لإنشاء نافذة منبثقة
+          (Modal/Dialog) أصلية في HTML. يوفر هذا العنصر آلية كاملة للنوافذ
+          المنبثقة بما في ذلك: الحظر (Blocking) للتفاعل مع باقي الصفحة، طبقة
+          خلفية (Backdrop)، والتركيز التلقائي داخل النافذة.
+        </p>
+        <p>
+          قبل وجود <code>&lt;dialog&gt;</code>، كان المطورون يستخدمون
+          <code>&lt;div&gt;</code> مع CSS و JavaScript لإنشاء نوافذ منبثقة.
+          <code>&lt;dialog&gt;</code> يوفر حلاً أصلياً أسهل في الاستخدام وأكثر
+          Accessibility.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>open</code></td>
+            <td>عرض النافذة كـ non-modal</td>
+            <td>بدون قيمة</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- النافذة المنبثقة --&gt;</span><br />
+          <span class="tag">&lt;dialog</span> <span class="attr">id</span>=<span
+            class="value"
+            >"confirmDialog"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;h2&gt;</span
+          ><span class="text">تأكيد الحذف</span
+          ><span class="tag">&lt;/h2&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">هل أنت متأكد من حذف هذا العنصر؟</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;button</span>
+          <span class="attr">id</span>=<span class="value">"confirmBtn"</span
+          ><span class="tag">&gt;</span><span class="text">نعم، احذف</span
+          ><span class="tag">&lt;/button&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;button</span>
+          <span class="attr">id</span>=<span class="value">"cancelBtn"</span
+          ><span class="tag">&gt;</span><span class="text">إلغاء</span
+          ><span class="tag">&lt;/button&gt;</span><br />
+          <span class="tag">&lt;/dialog&gt;</span><br /><br />
+          <span class="comment"
+            >&lt;!-- JavaScript لفتح وإغلاق النافذة --&gt;</span
+          ><br />
+          <span class="tag">&lt;script&gt;</span><br />
+          &nbsp;&nbsp;<span class="text"
+            >const dialog = document.getElementById('confirmDialog');</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >dialog.showModal(); // فتح كـ modal</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">dialog.close(); // إغلاق</span><br />
+          <span class="tag">&lt;/script&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>showModal()</code> للنافذة التي تحظر التفاعل مع باقي
+            الصفحة
+          </li>
+          <li>استخدم <code>show()</code> للنافذة غير المحظرة (non-modal)</li>
+          <li>زر <code>Escape</code> يغلق الـ modal تلقائياً</li>
+          <li>يمكن تنسيف الـ backdrop باستخدام CSS <code>::backdrop</code></li>
+          <li>تأكد من تركيز keyboard داخل الـ dialog (تركيز trap)</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript - الأساسيات | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="active">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>JavaScript - الأساسيات</h1>
+      <p>
+        JavaScript هي لغة البرمجة التي تجعل مواقع الويب تفاعلية. تُستخدم لمعالجة
+        DOM، والتحقق من البيانات، وإنشاء التطبيقات الديناميكية.
+      </p>
+
+      <!-- ==================== Variables ==================== -->
+      <div class="card">
+        <h2>
+          📌 المفهوم:
+          <span class="tag-display">Variables (let, const, var)</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          المتغيرات (Variables) هي حاويات لتخزين البيانات. في JavaScript الحديث،
+          هناك ثلاث طرق لإنشاء متغيرات: <code>let</code> (قابل للتغيير، نطاق
+          كتلي), <code>const</code> (ثابت، لا يمكن إعادة تعيينه), و
+          <code>var</code> (قديم، نطاق دالة).
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الكلمة</th>
+            <th>القابلية للتغيير</th>
+            <th>النطاق (Scope)</th>
+            <th>الاستخدام</th>
+          </tr>
+          <tr>
+            <td><code>let</code></td>
+            <td>نعم</td>
+            <td>Block</td>
+            <td>المتغيرات العامة</td>
+          </tr>
+          <tr>
+            <td><code>const</code></td>
+            <td>لا (للقيمة)</td>
+            <td>Block</td>
+            <td>الثوابت والمراجع الثابتة</td>
+          </tr>
+          <tr>
+            <td><code>var</code></td>
+            <td>نعم</td>
+            <td>Function</td>
+            <td>قديم - تجنبه</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Variable.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          تُنشأ المتغيرات وتُستخدم لتخزين القيم التي يمكن استخدامها لاحقاً في
+          البرنامج.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// let - قابل للتغيير</span><br />
+          <span class="text">let name = "أحمد";</span><br />
+          <span class="text">name = "محمد"; // مسموح</span><br /><br />
+          <span class="comment">// const - ثابت</span><br />
+          <span class="text">const PI = 3.14159;</span><br />
+          <span class="comment">// PI = 3.14; // خطأ!</span><br /><br />
+          <span class="comment"
+            >// const مع الكائنات - المرجع ثابت لكن المحتوى قابل للتغيير</span
+          ><br />
+          <span class="text">const user = { name: "أحمد" };</span><br />
+          <span class="text">user.name = "محمد"; // مسموح</span><br />
+          <span class="comment">// user = {}; // خطأ!</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدم <code>const</code> افتراضياً</li>
+          <li>استخدم <code>let</code> فقط عندما تحتاج لإعادة التعيين</li>
+          <li>تجنب <code>var</code> تماماً - له مشاكل في Hoisting و Scope</li>
+          <li>
+            JavaScript يستخدم dynamic typing - لا تحتاج لتحديد نوع البيانات
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== Data Types ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Data Types</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          JavaScript لديها أنواع بيانات متعددة. يمكن تقسيمها إلى Primitive Types
+          (قيم أولية) و Object Types (كائنات). الأنواع الأولية تُنسخ بالقيمة،
+          بينما الكائنات تُنسخ بالمرجع.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>النوع</th>
+            <th>الوصف</th>
+            <th>مثال</th>
+          </tr>
+          <tr>
+            <td><code>string</code></td>
+            <td>نص</td>
+            <td>"Hello", 'World', `Template`</td>
+          </tr>
+          <tr>
+            <td><code>number</code></td>
+            <td>رقم (صحيح أو عشري)</td>
+            <td>42, 3.14, -10</td>
+          </tr>
+          <tr>
+            <td><code>boolean</code></td>
+            <td>صح/خطأ</td>
+            <td>true, false</td>
+          </tr>
+          <tr>
+            <td><code>null</code></td>
+            <td>قيمة فارغة متعمدة</td>
+            <td>null</td>
+          </tr>
+          <tr>
+            <td><code>undefined</code></td>
+            <td>قيمة غير معينة</td>
+            <td>undefined</td>
+          </tr>
+          <tr>
+            <td><code>object</code></td>
+            <td>كائن/مجموعة</td>
+            <td>{ name: "Ahmed" }, [1, 2, 3]</td>
+          </tr>
+          <tr>
+            <td><code>bigint</code></td>
+            <td>أعداد كبيرة جداً</td>
+            <td>9007199254740991n</td>
+          </tr>
+          <tr>
+            <td><code>symbol</code></td>
+            <td>معرف فريد</td>
+            <td>Symbol('id')</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Variable / Core Concept.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يحدد نوع البيانات ما يمكن فعله بالقيمة والطرق المتاحة لها.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// string</span><br />
+          <span class="text">let message = "مرحباً بك";</span><br /><br />
+          <span class="comment">// number</span><br />
+          <span class="text">let age = 25;</span><br />
+          <span class="text">let price = 19.99;</span><br /><br />
+          <span class="comment">// boolean</span><br />
+          <span class="text">let isActive = true;</span><br /><br />
+          <span class="comment">// null</span><br />
+          <span class="text">let emptyValue = null;</span><br /><br />
+          <span class="comment">// undefined</span><br />
+          <span class="text">let notAssigned;</span><br />
+          <span class="text">console.log(notAssigned); // undefined</span
+          ><br /><br />
+          <span class="comment">// object</span><br />
+          <span class="text">let person = { name: "أحمد", age: 30 };</span
+          ><br /><br />
+          <span class="comment">// array (نوع خاص من object)</span><br />
+          <span class="text">let colors = ["أحمر", "أخضر", "أزرق"];</span
+          ><br /><br />
+          <span class="comment">// التحقق من النوع</span><br />
+          <span class="text">console.log(typeof message); // "string"</span
+          ><br />
+          <span class="text">console.log(typeof person); // "object"</span
+          ><br />
+          <span class="text">console.log(Array.isArray(colors)); // true</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            <code>typeof null</code> يُرجع "object" - هذا خطأ معروف في
+            JavaScript
+          </li>
+          <li>استخدم <code>Array.isArray()</code> للتحقق من المصفوفات</li>
+          <li>الأنواع الأولية (string, number, boolean) تُنسخ بالقيمة</li>
+          <li>الكائنات تُنسخ بالمرجع - كن حذراً عند التعامل معها</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

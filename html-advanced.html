@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - عناصر متقدمة | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="active">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - عناصر متقدمة</h1>
+      <p>
+        هذه العناصر تتيح إمكانيات متقدمة في HTML مثل تضمين صفحات أخرى، الرسومات
+        المتجهة، الرسومات النقطية، والمحتوى الديناميكي.
+      </p>
+
+      <!-- ==================== iframe ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;iframe&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;iframe&gt;</code> (Inline Frame) يُستخدم لتضمين صفحة
+          ويب أخرى داخل الصفحة الحالية. يُستخدم بشكل شائع لتضمين خرائط Google،
+          مقاطع YouTube، لوحات معلومات (Dashboards)، أو أي محتوى خارجي. يعمل
+          <code>&lt;iframe&gt;</code> كإطار منفصل داخل الصفحة مع سياق تحميل خاص
+          به.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>src</code></td>
+            <td>عنوان URL للصفحة المُضمنة</td>
+            <td>"https://maps.google.com/..."</td>
+          </tr>
+          <tr>
+            <td><code>width / height</code></td>
+            <td>أبعاد الإطار</td>
+            <td>"600", "400"</td>
+          </tr>
+          <tr>
+            <td><code>frameborder</code></td>
+            <td>حدود الإطار (مهملة)</td>
+            <td>"0"</td>
+          </tr>
+          <tr>
+            <td><code>allow</code></td>
+            <td>صلاحيات الميزات (fullscreen, camera, microphone)</td>
+            <td>"fullscreen; autoplay"</td>
+          </tr>
+          <tr>
+            <td><code>sandbox</code></td>
+            <td>تقييدات أمنية</td>
+            <td>"allow-scripts", "allow-same-origin"</td>
+          </tr>
+          <tr>
+            <td><code>loading</code></td>
+            <td>طريقة التحميل</td>
+            <td>"lazy", "eager"</td>
+          </tr>
+          <tr>
+            <td><code>title</code></td>
+            <td>وصف لإمكانية الوصول</td>
+            <td>"خريطة الموقع"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;iframe</span>
+          <span class="attr">src</span>=<span class="value"
+            >"https://www.example.com"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">width</span>=<span class="value"
+            >"600"</span
+          >
+          <span class="attr">height</span>=<span class="value">"400"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">title</span>=<span class="value"
+            >"موقع مثال"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">loading</span>=<span class="value"
+            >"lazy"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">sandbox</span>=<span class="value"
+            >"allow-scripts allow-same-origin"</span
+          ><br />
+          &nbsp;&nbsp;<span class="attr">allow</span>=<span class="value"
+            >"fullscreen"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;/iframe&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>sandbox</code> دائماً لتقييد إمكانيات الـ iframe لأسباب
+            أمنية
+          </li>
+          <li>خاصية <code>title</code> ضرورية لإمكانية الوصول</li>
+          <li>استخدم <code>loading="lazy"</code> للـ iframes خارج الشاشة</li>
+          <li>بعض المواقع تمنع التضمين باستخدام X-Frame-Options</li>
+          <li>تأثيرات iframe على الأداء كبيرة - استخدمها بحذر</li>
+        </ul>
+      </div>
+
+      <!-- ==================== canvas ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;canvas&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;canvas&gt;</code> يُستخدم لرسم الرسومات البيانية،
+          والرسوم المتحركة، ومؤثرات الصور، والألعاب باستخدام JavaScript. يوفر
+          <code>&lt;canvas&gt;</code> مساحة رسم نقطية (Bitmap) يمكن التحكم فيها
+          برمجياً عبر Canvas API.
+        </p>
+        <p>
+          على عكس <code>&lt;svg&gt;</code> الذي يستخدم رسومات متجهة،
+          <code>&lt;canvas&gt;</code> يستخدم رسومات نقطية. هذا يجعله مناسباً
+          للصور المعقدة والألعاب، لكنه أقل مرونة من SVG لتغيير الحجم.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>width</code></td>
+            <td>عرض لوحة الرسم بالبكسل</td>
+            <td>"500"</td>
+          </tr>
+          <tr>
+            <td><code>height</code></td>
+            <td>ارتفاع لوحة الرسم بالبكسل</td>
+            <td>"300"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;canvas</span> <span class="attr">id</span>=<span
+            class="value"
+            >"myCanvas"</span
+          >
+          <span class="attr">width</span>=<span class="value">"500"</span>
+          <span class="attr">height</span>=<span class="value">"300"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="text">متصفحك لا يدعم Canvas.</span><br />
+          <span class="tag">&lt;/canvas&gt;</span><br /><br />
+          <span class="tag">&lt;script&gt;</span><br />
+          &nbsp;&nbsp;<span class="text"
+            >const canvas = document.getElementById('myCanvas');</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >const ctx = canvas.getContext('2d');</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">ctx.fillStyle = 'red';</span><br />
+          &nbsp;&nbsp;<span class="text">ctx.fillRect(50, 50, 200, 100);</span
+          ><br />
+          <span class="tag">&lt;/script&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>Canvas يتطلب JavaScript ليكون مفيداً</li>
+          <li>لا يمكن الوصول إلى عناصر Canvas من DOM (على عكس SVG)</li>
+          <li>استخدم <code>getContext('2d')</code> للرسم ثنائي الأبعاد</li>
+          <li>
+            للألعاب والرسوم المتحركة المعقدة، استخدم WebGL مع
+            <code>getContext('webgl')</code>
+          </li>
+          <li>تأكد من توفير محتوى بديل داخل <code>&lt;canvas&gt;</code></li>
+        </ul>
+      </div>
+
+      <!-- ==================== svg ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;svg&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;svg&gt;</code> (Scalable Vector Graphics) يُستخدم
+          لإنشاء رسومات متجهة داخل HTML. الرسومات المتجهة تحافظ على جودتها عند
+          تكبيرها أو تصغيرها. يُستخدم SVG للأيقونات، الشعارات، الرسوم البيانية،
+          والرسوم التوضيحية البسيطة.
+        </p>
+        <p>
+          على عكس <code>&lt;canvas&gt;</code>، SVG يستخدم DOM - كل عنصر SVG هو
+          جزء من DOM ويمكن تنسيقه بـ CSS والتفاعل معه بـ JavaScript. كما أن SVG
+          يدعم إمكانية الوصول بشكل أفضل.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>width / height</code></td>
+            <td>أبعاد SVG</td>
+            <td>"100", "100"</td>
+          </tr>
+          <tr>
+            <td><code>viewBox</code></td>
+            <td>نظام الإحداثيات الداخلي</td>
+            <td>"0 0 100 100"</td>
+          </tr>
+          <tr>
+            <td><code>xmlns</code></td>
+            <td>مساحة الأسماء (لملفات SVG منفصلة)</td>
+            <td>"http://www.w3.org/2000/svg"</td>
+          </tr>
+          <tr>
+            <td><code>fill / stroke</code></td>
+            <td>اللون والحدود</td>
+            <td>"red", "black"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;svg</span> <span class="attr">width</span>=<span
+            class="value"
+            >"100"</span
+          >
+          <span class="attr">height</span>=<span class="value">"100"</span>
+          <span class="attr">viewBox</span>=<span class="value"
+            >"0 0 100 100"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;circle</span>
+          <span class="attr">cx</span>=<span class="value">"50"</span>
+          <span class="attr">cy</span>=<span class="value">"50"</span>
+          <span class="attr">r</span>=<span class="value">"40"</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">fill</span>=<span
+            class="value"
+            >"red"</span
+          >
+          <span class="attr">stroke</span>=<span class="value">"black"</span>
+          <span class="attr">stroke-width</span>=<span class="value">"3"</span>
+          <span class="tag">/&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;rect</span>
+          <span class="attr">x</span>=<span class="value">"20"</span>
+          <span class="attr">y</span>=<span class="value">"20"</span>
+          <span class="attr">width</span>=<span class="value">"60"</span>
+          <span class="attr">height</span>=<span class="value">"20"</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">fill</span>=<span
+            class="value"
+            >"blue"</span
+          >
+          <span class="tag">/&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;text</span>
+          <span class="attr">x</span>=<span class="value">"50"</span>
+          <span class="attr">y</span>=<span class="value">"90"</span>
+          <span class="attr">text-anchor</span>=<span class="value"
+            >"middle"</span
+          ><span class="tag">&gt;</span><span class="text">SVG</span
+          ><span class="tag">&lt;/text&gt;</span><br />
+          <span class="tag">&lt;/svg&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>SVG يحافظ على جودته عند أي حجم - مثالي للأيقونات والشعارات</li>
+          <li>يمكن تنسيف SVG باستخدام CSS كأي عنصر HTML آخر</li>
+          <li>أيقونات SVG أصغر حجماً من الصور النقطية</li>
+          <li>استخدم <code>viewBox</code> للحفاظ على النسب عند تغيير الحجم</li>
+          <li>
+            تأكد من إضافة <code>role="img"</code> و
+            <code>aria-label</code> لإمكانية الوصول
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== template ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;template&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;template&gt;</code> يُستخدم لتخزين محتوى HTML لا يُعرض
+          عند تحميل الصفحة. يُستخدم هذا المحتوى كقالب (Template) يمكن استنساخه
+          وإدراجه في الصفحة ديناميكياً باستخدام JavaScript. يُستخدم بشكل شائع في
+          تطبيقات الويب الحديثة (SPA) لإنشاء عناصر متكررة.
+        </p>
+        <p>
+          المحتوى داخل <code>&lt;template&gt;</code> لا يُحمّل الصور أو ينفذ
+          السكريبتات أو يُطبّق الأنماط حتى يتم استنساخه وإدراجه في DOM الفعلي.
+          هذا يجعله أداءً جيداً لقوالب HTML.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>
+          لا توجد خصائص خاصة. يمكن استخدام <code>id</code> للإشارة إليه بـ
+          JavaScript.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- القالب المخفي --&gt;</span><br />
+          <span class="tag">&lt;template</span>
+          <span class="attr">id</span>=<span class="value"
+            >"product-template"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;div</span>
+          <span class="attr">class</span>=<span class="value">"product"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;h3</span>
+          <span class="attr">class</span>=<span class="value">"title"</span
+          ><span class="tag">&gt;&lt;/h3&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;p</span>
+          <span class="attr">class</span>=<span class="value">"price"</span
+          ><span class="tag">&gt;&lt;/p&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/div&gt;</span><br />
+          <span class="tag">&lt;/template&gt;</span><br /><br />
+          <span class="comment">&lt;!-- JavaScript لاستخدام القالب --&gt;</span
+          ><br />
+          <span class="tag">&lt;script&gt;</span><br />
+          &nbsp;&nbsp;<span class="text"
+            >const template = document.getElementById('product-template');</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >const clone = template.content.cloneNode(true);</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >clone.querySelector('.title').textContent = 'منتج 1';</span
+          ><br />
+          &nbsp;&nbsp;<span class="text"
+            >clone.querySelector('.price').textContent = '100 ريال';</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">document.body.appendChild(clone);</span
+          ><br />
+          <span class="tag">&lt;/script&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            المحتوى داخل <code>&lt;template&gt;</code> غير مرئي ولا يُنفّذ
+          </li>
+          <li>استخدم <code>.content</code> للوصول إلى محتوى القالب</li>
+          <li>استخدم <code>cloneNode(true)</code> لاستنساخ القالب</li>
+          <li>
+            <code>&lt;template&gt;</code> يُستخدم مع Web Components (Shadow DOM)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== slot ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;slot&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;slot&gt;</code> يُستخدم في Web Components لتحديد موضع
+          إدراج المحتوى المخصص. يعمل كمكان احتياطي (Placeholder) داخل Shadow DOM
+          حيث يمكن إدراج محتوى من الخارج. يُستخدم عند إنشاء مكونات HTML قابلة
+          لإعادة الاستخدام.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>اسم الـ slot (للتوجيه المسمى)</td>
+            <td>"header", "footer"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- داخل Shadow DOM للمكون --&gt;</span
+          ><br />
+          <span class="tag">&lt;template</span>
+          <span class="attr">id</span>=<span class="value">"my-card"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;div</span>
+          <span class="attr">class</span>=<span class="value">"card"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;slot</span>
+          <span class="attr">name</span>=<span class="value">"header"</span
+          ><span class="tag">&gt;</span><span class="text">عنوان افتراضي</span
+          ><span class="tag">&lt;/slot&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;slot&gt;</span
+          ><span class="text">محتوى افتراضي</span
+          ><span class="tag">&lt;/slot&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/div&gt;</span><br />
+          <span class="tag">&lt;/template&gt;</span><br /><br />
+          <span class="comment">&lt;!-- استخدام المكون --&gt;</span><br />
+          <span class="tag">&lt;my-card&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;span</span>
+          <span class="attr">slot</span>=<span class="value">"header"</span
+          ><span class="tag">&gt;</span><span class="text">عنوان مخصص</span
+          ><span class="tag">&lt;/span&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">محتوى مخصص هنا.</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;/my-card&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            <code>&lt;slot&gt;</code> يُستخدم فقط مع Web Components و Shadow DOM
+          </li>
+          <li>
+            بدون <code>name</code>، يكون الـ slot افتراضياً (يستقبل أي محتوى)
+          </li>
+          <li>
+            المحتوى الافتراضي داخل <code>&lt;slot&gt;</code> يظهر إذا لم يُقدم
+            محتوى مخصص
+          </li>
+          <li>مفهوم متقدم - يتطلب فهم Web Components</li>
+        </ul>
+      </div>
+
+      <!-- ==================== script ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;script&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;script&gt;</code> يُستخدم لتضمين JavaScript في صفحة
+          HTML. يمكن أن يحتوي على كود JavaScript مباشر (Inline) أو يربط بملف
+          JavaScript خارجي باستخدام <code>src</code>. يُستخدم لإضافة التفاعلية،
+          والتحقق من البيانات، ومعالجة DOM، والمزيد.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>src</code></td>
+            <td>عنوان URL لملف JavaScript</td>
+            <td>"app.js"</td>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>نوع السكريبت</td>
+            <td>"text/javascript" (افتراضي), "module"</td>
+          </tr>
+          <tr>
+            <td><code>async</code></td>
+            <td>تحميل وتنفيذ غير متزامن</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>defer</code></td>
+            <td>تأجيل التنفيذ حتى اكتمال HTML</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>defer</code> + <code>async</code></td>
+            <td>async له الأولوية</td>
+            <td>-</td>
+          </tr>
+          <tr>
+            <td><code>crossorigin</code></td>
+            <td>طريقة CORS</td>
+            <td>"anonymous", "use-credentials"</td>
+          </tr>
+          <tr>
+            <td><code>integrity</code></td>
+            <td>تجزئة للتحقق من الملف</td>
+            <td>"sha384-..."</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline / Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- ملف JavaScript خارجي --&gt;</span><br />
+          <span class="tag">&lt;script</span>
+          <span class="attr">src</span>=<span class="value">"app.js"</span>
+          <span class="attr">defer</span
+          ><span class="tag">&gt;&lt;/script&gt;</span><br /><br />
+          <span class="comment">&lt;!-- JavaScript مدمج --&gt;</span><br />
+          <span class="tag">&lt;script&gt;</span><br />
+          &nbsp;&nbsp;<span class="text"
+            >document.addEventListener('DOMContentLoaded', function() {</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text"
+            >console.log('الصفحة جاهزة!');</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">});</span><br />
+          <span class="tag">&lt;/script&gt;</span><br /><br />
+          <span class="comment">&lt;!-- ES Module --&gt;</span><br />
+          <span class="tag">&lt;script</span>
+          <span class="attr">type</span>=<span class="value">"module"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="text"
+            >import { myFunction } from './module.js';</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">myFunction();</span><br />
+          <span class="tag">&lt;/script&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>defer</code> دائماً للسكريبتات الخارجية لتحسين الأداء
+          </li>
+          <li>استخدم <code>async</code> للسكريبتات المستقلة (مثل Analytics)</li>
+          <li>
+            ضع <code>&lt;script&gt;</code> قبل نهاية
+            <code>&lt;/body&gt;</code> مع <code>defer</code> لأفضل أداء
+          </li>
+          <li>
+            لا تضع <code>&lt;script&gt;</code> داخل
+            <code>&lt;head&gt;</code> بدون <code>defer</code> أو
+            <code>async</code>
+          </li>
+          <li>
+            استخدم <code>integrity</code> للسكريبتات من CDN لمنع هجمات الـ MITM
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== noscript ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;noscript&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;noscript&gt;</code> يُستخدم لعرض محتوى بديل للمستخدمين
+          الذين قاموا بتعطيل JavaScript في متصفحاتهم. المحتوى داخل
+          <code>&lt;noscript&gt;</code> يُعرض فقط عندما يكون JavaScript معطلاً
+          أو غير مدعوم.
+        </p>
+        <p>
+          يُستخدم <code>&lt;noscript&gt;</code> لعرض رسائل تحذير، أو محتوى بديل
+          بسيط، أو روابط لإصدارات بديلة من الموقع. يضمن أن الموقع لا يزال صالحاً
+          حتى بدون JavaScript.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;noscript&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;div</span>
+          <span class="attr">style</span>=<span class="value"
+            >"background: #ffebee; padding: 20px; text-align: center;"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text"
+            >⚠️ يجب تفعيل JavaScript لاستخدام هذا الموقع بشكل كامل.</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/div&gt;</span><br />
+          <span class="tag">&lt;/noscript&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            ضع <code>&lt;noscript&gt;</code> في أعلى
+            <code>&lt;body&gt;</code> لعرض التحذير مبكراً
+          </li>
+          <li>
+            تأكد من أن موقعك يعمل بشكل أساسي بدون JavaScript (Progressive
+            Enhancement)
+          </li>
+          <li>
+            لا تعتمد على <code>&lt;noscript&gt;</code> فقط - فكّر في تصميم موقع
+            يعمل بدون JS
+          </li>
+          <li>
+            يمكن استخدام <code>&lt;noscript&gt;</code> داخل
+            <code>&lt;head&gt;</code> لربط CSS بديل
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

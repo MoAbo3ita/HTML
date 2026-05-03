@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript - الدوال | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="active">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>JavaScript - الدوال (Functions)</h1>
+      <p>
+        الدوال هي كتل من الكود المُعاد استخدامها. تُستخدم لتنظيم الكود، وتقليل
+        التكرار، وإنشاء عمليات قابلة لإعادة الاستخدام.
+      </p>
+
+      <!-- ==================== Function Declaration ==================== -->
+      <div class="card">
+        <h2>
+          📌 المفهوم: <span class="tag-display">Function Declaration</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          إعلان الدالة (Function Declaration) يُنشئ دالة باسم محدد. يمكن
+          استدعاؤها قبل تعريفها (Hoisting). تُستخدم للدوال التي تحتاج إلى إعادة
+          استخدامها في عدة أماكن.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الجزء</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>function</code></td>
+            <td>كلمة مفتاحية</td>
+          </tr>
+          <tr>
+            <td>الاسم</td>
+            <td>اسم الدالة</td>
+          </tr>
+          <tr>
+            <td>المعاملات</td>
+            <td>القيم المدخلة بين الأقواس</td>
+          </tr>
+          <tr>
+            <td>الكتلة</td>
+            <td>الكود بين الأقواس المعقوفة</td>
+          </tr>
+          <tr>
+            <td><code>return</code></td>
+            <td>قيمة الإرجاع (اختياري)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Function.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تُعرف الدالة ثم تُستدعى بالاسم مع تمرير المعاملات.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// إعلان دالة</span><br />
+          <span class="text">function greet(name) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">return "مرحباً، " + name + "!";</span
+          ><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// استدعاء الدالة</span><br />
+          <span class="text">let message = greet("أحمد");</span><br />
+          <span class="text">console.log(message); // "مرحباً، أحمد!"</span
+          ><br /><br />
+          <span class="comment">// دالة متعددة المعاملات</span><br />
+          <span class="text">function add(a, b) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">return a + b;</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">console.log(add(5, 3)); // 8</span><br /><br />
+          <span class="comment">// دالة بدون return</span><br />
+          <span class="text">function logMessage(msg) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log(msg);</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">logMessage("رسالة تجريبية");</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>يمكن استدعاء الدالة قبل تعريفها (Hoisting)</li>
+          <li>return يُوقف تنفيذ الدالة ويُرجع القيمة</li>
+          <li>بدون return، تُرجع الدالة undefined</li>
+          <li>استخدم أسماء وصفية للدوال</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Parameters & Return Values ==================== -->
+      <div class="card">
+        <h2>
+          📌 المفهوم:
+          <span class="tag-display">Parameters & Return Values</span>
+        </h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          المعاملات (Parameters) هي القيم التي تتلقاها الدالة عند استدعائها.
+          قيمة الإرجاع (Return Value) هي النتيجة التي تُرجعها الدالة. يمكن أن
+          يكون للدالة معاملات افتراضية وعدد متغير من المعاملات.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>المفهوم</th>
+            <th>الوصف</th>
+            <th>مثال</th>
+          </tr>
+          <tr>
+            <td>Parameters</td>
+            <td>المعاملات المُعلنة</td>
+            <td>function(a, b)</td>
+          </tr>
+          <tr>
+            <td>Arguments</td>
+            <td>القيم الفعلية المُمررة</td>
+            <td>add(5, 3)</td>
+          </tr>
+          <tr>
+            <td>Default Parameters</td>
+            <td>قيم افتراضية</td>
+            <td>function(a = 1)</td>
+          </tr>
+          <tr>
+            <td>Rest Parameters</td>
+            <td>عدد متغير من المعاملات</td>
+            <td>function(...args)</td>
+          </tr>
+          <tr>
+            <td>Return</td>
+            <td>قيمة الإرجاع</td>
+            <td>return a + b</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Function.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          تُمرر القيم كـ arguments -> تُستقبل كـ parameters -> تُعالج -> تُرجع
+          الناتج.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// معاملات افتراضية</span><br />
+          <span class="text">function greet(name = "زائر") &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">return "مرحباً " + name;</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">console.log(greet()); // "مرحباً زائر"</span><br />
+          <span class="text">console.log(greet("أحمد")); // "مرحباً أحمد"</span
+          ><br /><br />
+          <span class="comment">// Rest parameters</span><br />
+          <span class="text">function sum(...numbers) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">let total = 0;</span><br />
+          &nbsp;&nbsp;<span class="text">for (let num of numbers) &#123;</span
+          ><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">total += num;</span><br />
+          &nbsp;&nbsp;<span class="text">&#125;</span><br />
+          &nbsp;&nbsp;<span class="text">return total;</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">console.log(sum(1, 2, 3, 4)); // 10</span
+          ><br /><br />
+          <span class="comment">// إرجاع كائن</span><br />
+          <span class="text">function createUser(name, age) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">return &#123;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">name: name,</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">age: age,</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">isAdult: age >= 18</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">&#125;;</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">let user = createUser("أحمد", 25);</span><br />
+          <span class="text"
+            >console.log(user); // { name: "أحمد", age: 25, isAdult: true
+            }</span
+          >
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدم معاملات افتراضية لتجنب undefined</li>
+          <li>استخدم Rest Parameters (...) بدلاً من arguments</li>
+          <li>return يُوقف الدالة - أي كود بعده لا يُنفذ</li>
+          <li>يمكن إرجاع أي نوع: string, number, object, array, function</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Arrow Functions ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Arrow Functions</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          الدوال السهمية (Arrow Functions) هي صيغة مختصرة لكتابة الدوال في
+          JavaScript ES6. لا تحتوي على this خاص بها - تُرث this من النطاق
+          المحيط. مفيدة للدوال القصيرة والـ callbacks.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الصيغة</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>(a) => a + 1</code></td>
+            <td>تعبير واحد - return ضمني</td>
+          </tr>
+          <tr>
+            <td><code>(a, b) => a + b</code></td>
+            <td>معاملات متعددة</td>
+          </tr>
+          <tr>
+            <td><code>() => ...</code></td>
+            <td>بدون معاملات</td>
+          </tr>
+          <tr>
+            <td><code>a => a + 1</code></td>
+            <td>معامل واحد - بدون أقواس</td>
+          </tr>
+          <tr>
+            <td><code>(a) => &#123; return a + 1; &#125;</code></td>
+            <td>كتلة مع return صريح</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Function.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تُكتب بشكل مختصر. return ضمني للتعبير الواحد.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// تعبير واحد</span><br />
+          <span class="text">const square = x => x * x;</span><br />
+          <span class="text">console.log(square(5)); // 25</span><br /><br />
+          <span class="comment">// معاملات متعددة</span><br />
+          <span class="text">const add = (a, b) => a + b;</span><br /><br />
+          <span class="comment">// كتلة مع return صريح</span><br />
+          <span class="text">const greet = (name) => &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">let message = "مرحباً " + name;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">return message;</span><br />
+          <span class="text">&#125;;</span><br /><br />
+          <span class="comment">// مع callback</span><br />
+          <span class="text">let numbers = [1, 2, 3];</span><br />
+          <span class="text">let doubled = numbers.map(n => n * 2);</span><br />
+          <span class="text">console.log(doubled); // [2, 4, 6]</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تستخدم Arrow Functions كـ methods للكائنات (this يتغير)</li>
+          <li>لا يمكن استخدامها كـ constructors (مع new)</li>
+          <li>لا تحتوي على arguments object</li>
+          <li>مثالية للـ callbacks والدوال القصيرة</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

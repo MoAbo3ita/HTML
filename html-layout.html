@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - التخطيط الدلالي | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="active">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - عناصر التخطيط الدلالي (Semantic Layout)</h1>
+      <p>
+        عناصر التخطيط الدلالي في HTML5 تساعد في تنظيم محتوى الصفحة بشكل هيكلي
+        ومعنوي. هذه العناصر تجعل الكود أكثر قابلية للقراءة وتساعد محركات البحث
+        وأدوات قراءة الشاشة في فهم بنية الصفحة.
+      </p>
+
+      <!-- ==================== header ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;header&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;header&gt;</code> يُستخدم لتجميع المحتوى التمهيدي أو
+          الملاحة لأقسام الصفحة أو للصفحة بأكملها. يمكن أن يحتوي على شعار
+          الموقع، عنوان القسم، روابط التنقل، نموذج البحث، أو أي محتوى تمهيدي.
+        </p>
+        <p>
+          يمكن استخدام <code>&lt;header&gt;</code> أكثر من مرة في الصفحة: مرة
+          كرأس رئيسي للموقع، ومرات أخرى كرأس لأقسام
+          <code>&lt;article&gt;</code> أو <code>&lt;section&gt;</code>. لكن لا
+          يمكن وضع <code>&lt;header&gt;</code> داخل
+          <code>&lt;footer&gt;</code> أو <code>&lt;address&gt;</code> أو داخل
+          <code>&lt;header&gt;</code> آخر.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;header&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;h1&gt;</span
+          ><span class="text">اسم الموقع</span
+          ><span class="tag">&lt;/h1&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;nav&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;ul&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag"
+            >&lt;li&gt;&lt;a</span
+          >
+          <span class="attr">href</span>=<span class="value">"index.html"</span
+          ><span class="tag">&gt;</span><span class="text">الرئيسية</span
+          ><span class="tag">&lt;/a&gt;&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="tag"
+            >&lt;li&gt;&lt;a</span
+          >
+          <span class="attr">href</span>=<span class="value">"about.html"</span
+          ><span class="tag">&gt;</span><span class="text">من نحن</span
+          ><span class="tag">&lt;/a&gt;&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;/ul&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/nav&gt;</span><br />
+          <span class="tag">&lt;/header&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يمكن استخدام <code>&lt;header&gt;</code> لكل قسم دلالي في الصفحة
+          </li>
+          <li>
+            لا تستخدم <code>&lt;header&gt;</code> فقط لمحتوى في الأعلى - استخدمه
+            لمحتوى تمهيدي
+          </li>
+          <li>
+            لا يُعتبر <code>&lt;header&gt;</code> إلزامياً - يمكنك استخدام
+            <code>&lt;div&gt;</code> إذا لم يكن هناك محتوى تمهيدي واضح
+          </li>
+          <li>
+            الفرق بين <code>&lt;header&gt;</code> و <code>&lt;head&gt;</code>:
+            الأول مرئي في الصفحة، الثاني للبيانات الوصفية
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== footer ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;footer&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;footer&gt;</code> يُستخدم لتجميع المحتوى الختامي لأقسام
+          الصفحة أو للصفحة بأكملها. يحتوي عادةً على معلومات حقوق النشر، روابط
+          قانونية، معلومات التواصل، خرائط الموقع، أو روابط إلى شبكات التواصل
+          الاجتماعي.
+        </p>
+        <p>
+          يمكن استخدام <code>&lt;footer&gt;</code> أكثر من مرة في الصفحة: تذييل
+          رئيسي للموقع، وتذييلات لكل <code>&lt;article&gt;</code> أو
+          <code>&lt;section&gt;</code>. مثال: تذييل مقال يحتوي على تاريخ النشر،
+          اسم المؤلف، وروابط مشاركة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;footer&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">© 2024 شركة التقنية. جميع الحقوق محفوظة.</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+            class="value"
+            >"privacy.html"</span
+          ><span class="tag">&gt;</span><span class="text">سياسة الخصوصية</span
+          ><span class="tag">&lt;/a&gt;</span><span class="text"> | </span
+          ><span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+            class="value"
+            >"terms.html"</span
+          ><span class="tag">&gt;</span><span class="text">شروط الاستخدام</span
+          ><span class="tag">&lt;/a&gt;</span><span class="tag">&lt;/p&gt;</span
+          ><br />
+          <span class="tag">&lt;/footer&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يمكن استخدام <code>&lt;footer&gt;</code> لكل قسم دلالي في الصفحة
+          </li>
+          <li>
+            لا يمكن وضع <code>&lt;footer&gt;</code> داخل
+            <code>&lt;header&gt;</code> أو <code>&lt;address&gt;</code>
+          </li>
+          <li>
+            لا تستخدم <code>&lt;footer&gt;</code> فقط لمحتوى في الأسفل - استخدمه
+            لمحتوى ختامي
+          </li>
+          <li>تذييل الصفحة الجيد يحسن ثقة المستخدم ويوفر معلومات مهمة</li>
+        </ul>
+      </div>
+
+      <!-- ==================== main ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;main&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;main&gt;</code> يُستخدم لتحديد المحتوى الرئيسي للصفحة.
+          يجب أن يحتوي <code>&lt;main&gt;</code> على المحتوى الفريد للصفحة
+          الحالية - أي المحتوى الذي لا يتكرر عبر الصفحات (مثل شريط التنقل أو
+          التذييل).
+        </p>
+        <p>
+          هذا العنصر يساعد أدوات قراءة الشاشة في الانتقال مباشرة إلى المحتوى
+          الرئيسي، مما يحسن إمكانية الوصول بشكل كبير. محركات البحث تستخدم
+          <code>&lt;main&gt;</code> لفهم المحتوى الأساسي للصفحة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;main&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;h1&gt;</span
+          ><span class="text">عنوان المقال الرئيسي</span
+          ><span class="tag">&lt;/h1&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;article&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">محتوى المقال...</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/article&gt;</span><br />
+          <span class="tag">&lt;/main&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            لا يمكن أن تحتوي الصفحة على أكثر من عنصر
+            <code>&lt;main&gt;</code> واحد ظاهر (بدون <code>hidden</code>)
+          </li>
+          <li>
+            لا يمكن وضع <code>&lt;main&gt;</code> داخل
+            <code>&lt;article&gt;</code> أو <code>&lt;aside&gt;</code> أو
+            <code>&lt;footer&gt;</code> أو <code>&lt;header&gt;</code> أو
+            <code>&lt;nav&gt;</code>
+          </li>
+          <li>
+            المحتوى داخل <code>&lt;main&gt;</code> يجب أن يكون فريداً للصفحة
+            الحالية
+          </li>
+          <li>استخدم <code>&lt;main&gt;</code> لتحسين SEO وإمكانية الوصول</li>
+        </ul>
+      </div>
+
+      <!-- ==================== section ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;section&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;section&gt;</code> يُستخدم لتقسيم المحتوى إلى أقسام
+          موضوعية مترابطة. كل قسم يجب أن يكون موضوعياً متماسكاً ويحتوي عادةً على
+          عنوان (Heading). يُستخدم <code>&lt;section&gt;</code> لتقسيم الصفحة
+          إلى أجزاء منطقية مثل "مميزات المنتج"، "الشهادات"، "الأسعار".
+        </p>
+        <p>
+          على عكس <code>&lt;div&gt;</code> الذي هو حاوية عامة بدون معنى دلالي،
+          يحمل <code>&lt;section&gt;</code> دلالة دلالية: "هذا قسم محتوى موضوعي
+          مستقل". يُستخدم عندما يكون المحتوى يستحق عنواناً خاصاً.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;section&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;h2&gt;</span
+          ><span class="text">مميزات المنتج</span
+          ><span class="tag">&lt;/h2&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">شرح المميزات...</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;/section&gt;</span><br /><br />
+          <span class="tag">&lt;section&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;h2&gt;</span
+          ><span class="text">آراء العملاء</span
+          ><span class="tag">&lt;/h2&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;article&gt;</span
+          ><span class="text">...</span><span class="tag">&lt;/article&gt;</span
+          ><br />
+          <span class="tag">&lt;/section&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            كل <code>&lt;section&gt;</code> يجب أن يحتوي على عنوان (h1-h6) بشكل
+            عام
+          </li>
+          <li>
+            لا تستخدم <code>&lt;section&gt;</code> كبديل عن
+            <code>&lt;div&gt;</code> للتصميم - استخدمه للمعنى الدلالي
+          </li>
+          <li>
+            إذا كان المحتوى يمكن نشره بشكل مستقل، استخدم
+            <code>&lt;article&gt;</code> بدلاً منه
+          </li>
+          <li>
+            يمكن تداخل <code>&lt;section&gt;</code> داخل
+            <code>&lt;section&gt;</code> لأقسام فرعية
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== article ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;article&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;article&gt;</code> يُستخدم للمحتوى المستقل والمتماسك
+          الذي يمكن نشره بشكل منفصل. الأمثلة تشمل: مقال مدونة، تعليق، منشور
+          منتدى، منتج في متجر، خبر، بطاقة تويتر. يجب أن يكون محتوى
+          <code>&lt;article&gt;</code> مفهوماً بشكل مستقل حتى لو تم عزله عن بقية
+          الصفحة.
+        </p>
+        <p>
+          هذا العنصر يمثل "وحدة محتوى" كاملة. يمكن أن يحتوي
+          <code>&lt;article&gt;</code> على <code>&lt;header&gt;</code>،
+          <code>&lt;footer&gt;</code>، <code>&lt;section&gt;</code>، وحتى
+          <code>&lt;article&gt;</code> أخرى (مثل تعليقات داخل مقال).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;article&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;header&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;h2&gt;</span
+          ><span class="text">عنوان المقال</span
+          ><span class="tag">&lt;/h2&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">بواسطة المؤلف | 3 مايو 2024</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/header&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">محتوى المقال الكامل...</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;footer&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="tag">&lt;a</span> <span class="attr">href</span>=<span
+            class="value"
+            >"#"</span
+          ><span class="tag">&gt;</span><span class="text">مشاركة المقال</span
+          ><span class="tag">&lt;/a&gt;</span><span class="tag">&lt;/p&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/footer&gt;</span><br />
+          <span class="tag">&lt;/article&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;article&gt;</code> فقط للمحتوى المستقل - إذا لم يكن
+            مستقلاً، استخدم <code>&lt;section&gt;</code>
+          </li>
+          <li>
+            يمكن أن يحتوي <code>&lt;article&gt;</code> على
+            <code>&lt;article&gt;</code> أخرى (تعليقات، منشورات متعلقة)
+          </li>
+          <li>
+            كل <code>&lt;article&gt;</code> يجب أن يكون قابلاً للتضمين
+            (Syndication) بشكل مستقل
+          </li>
+          <li>
+            الفرق بين <code>&lt;article&gt;</code> و
+            <code>&lt;section&gt;</code>: المقال = محتوى مستقل، القسم = تجميع
+            موضوعي
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== aside ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;aside&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;aside&gt;</code> يُستخدم للمحتوى الجانبي الذي يتعلق
+          بشكل غير مباشر بالمحتوى الرئيسي. يمثل "محتوى ثانوي" أو "ملاحظة
+          جانبية". أمثلة: الشريط الجانبي (Sidebar)، إعلانات، اقتباسات جانبية،
+          روابط متعلقة، معلومات إضافية.
+        </p>
+        <p>
+          عند استخدام <code>&lt;aside&gt;</code> داخل
+          <code>&lt;article&gt;</code>، يجب أن يكون المحتوى مرتبطاً بالمقال. عند
+          استخدامه خارج <code>&lt;article&gt;</code>، يمكن أن يكون محتوى جانبي
+          عام للموقع بأكمله (مثل الشريط الجانبي).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>لا توجد خصائص خاصة.</p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;aside&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;h3&gt;</span
+          ><span class="text">مقالات ذات صلة</span
+          ><span class="tag">&lt;/h3&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;ul&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;li&gt;&lt;a</span>
+          <span class="attr">href</span>=<span class="value"
+            >"article1.html"</span
+          ><span class="tag">&gt;</span><span class="text">مقال 1</span
+          ><span class="tag">&lt;/a&gt;&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;li&gt;&lt;a</span>
+          <span class="attr">href</span>=<span class="value"
+            >"article2.html"</span
+          ><span class="tag">&gt;</span><span class="text">مقال 2</span
+          ><span class="tag">&lt;/a&gt;&lt;/li&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/ul&gt;</span><br />
+          <span class="tag">&lt;/aside&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>&lt;aside&gt;</code> للمحتوى الثانوي فقط - المحتوى
+            الرئيسي يجب أن يكون في <code>&lt;main&gt;</code>
+          </li>
+          <li>
+            لا تستخدم <code>&lt;aside&gt;</code> فقط لإنشاء عمود جانبي - استخدم
+            CSS Grid أو Flexbox
+          </li>
+          <li>
+            المحتوى داخل <code>&lt;aside&gt;</code> يجب أن يكون له علاقة
+            بالمحتوى الرئيسي
+          </li>
+          <li>
+            يمكن استخدام <code>&lt;aside&gt;</code> داخل
+            <code>&lt;article&gt;</code> للاقتباسات الجانبية
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== div ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;div&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;div&gt;</code> (Division) هو حاوية عامة (Generic
+          Container) لا تحمل أي دلالة دلالية. يُستخدم لتجميع العناصر وتنسيقها
+          باستخدام CSS أو معالجتها باستخدام JavaScript.
+          <code>&lt;div&gt;</code> هو العنصر الأكثر استخداماً في HTML، لكن يجب
+          استخدامه فقط عندما لا يوجد عنصر دلالي أكثر ملاءمة.
+        </p>
+        <p>
+          قبل ظهور HTML5، كان <code>&lt;div&gt;</code> يُستخدم لكل شيء: الرأس،
+          التذييل، الأقسام، التنقل. اليوم، مع وجود عناصر دلالية مثل
+          <code>&lt;header&gt;</code>، <code>&lt;nav&gt;</code>،
+          <code>&lt;section&gt;</code>، يجب استخدام <code>&lt;div&gt;</code> فقط
+          للتجميعات العامة التي لا تحمل معنى دلالياً محدداً.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>
+          لا توجد خصائص خاصة. يُستخدم بشكل شائع مع <code>class</code> و
+          <code>id</code> و <code>style</code>.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;div</span> <span class="attr">class</span>=<span
+            class="value"
+            >"card"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;h3&gt;</span
+          ><span class="text">عنوان البطاقة</span
+          ><span class="tag">&lt;/h3&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span
+          ><span class="text">محتوى البطاقة...</span
+          ><span class="tag">&lt;/p&gt;</span><br />
+          <span class="tag">&lt;/div&gt;</span><br /><br />
+          <span class="tag">&lt;div</span> <span class="attr">class</span>=<span
+            class="value"
+            >"container"</span
+          >
+          <span class="attr">id</span>=<span class="value">"main-wrapper"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;div</span>
+          <span class="attr">class</span>=<span class="value">"row"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;div</span>
+          <span class="attr">class</span>=<span class="value">"column"</span
+          ><span class="tag">&gt;</span><span class="text">...</span
+          ><span class="tag">&lt;/div&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="tag">&lt;div</span>
+          <span class="attr">class</span>=<span class="value">"column"</span
+          ><span class="tag">&gt;</span><span class="text">...</span
+          ><span class="tag">&lt;/div&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/div&gt;</span><br />
+          <span class="tag">&lt;/div&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم عناصر HTML5 الدلالية (header, nav, section, article) عند
+            الإمكان بدلاً من <code>&lt;div&gt;</code>
+          </li>
+          <li>
+            لا تستخدم <code>&lt;div&gt;</code> فقط لتطبيق الأنماط - فكر في
+            <code>&lt;span&gt;</code> للمحتوى Inline
+          </li>
+          <li>
+            التداخل العميق لـ <code>&lt;div&gt;</code> (Div Soup) يجعل الكود صعب
+            القراءة - استخدم العناصر الدلالية
+          </li>
+          <li>
+            يمكن أن يحتوي <code>&lt;div&gt;</code> على أي عناصر أخرى باستثناء
+            <code>&lt;div&gt;</code> داخل عناصر Inline
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== span ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;span&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;span&gt;</code> هو حاوية عامة Inline. يُستخدم لتجميع
+          أجزاء صغيرة من النص أو عناصر Inline أخرى لتنسيقها أو معالجتها. على عكس
+          <code>&lt;div&gt;</code> الذي هو Block، يبقى
+          <code>&lt;span&gt;</code> ضمن تدفق النص ولا يبدأ سطراً جديداً.
+        </p>
+        <p>
+          يُستخدم <code>&lt;span&gt;</code> عندما لا يوجد عنصر دلالي أكثر
+          ملاءمة. مثال: تغيير لون كلمة واحدة في فقرة، تطبيق خط مختلف على عبارة،
+          أو تحديد جزء من النص لمعالجته بـ JavaScript.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>
+          لا توجد خصائص خاصة. يُستخدم بشكل شائع مع <code>class</code> و
+          <code>id</code> و <code>style</code>.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;p&gt;</span><span class="text">السعر: </span
+          ><span class="tag">&lt;span</span>
+          <span class="attr">class</span>=<span class="value">"price"</span
+          ><span class="tag">&gt;</span><span class="text">150 ريال</span
+          ><span class="tag">&lt;/span&gt;</span><br />
+          <span class="tag">&lt;span</span>
+          <span class="attr">class</span>=<span class="value">"old-price"</span
+          ><span class="tag">&gt;</span><span class="text">200 ريال</span
+          ><span class="tag">&lt;/span&gt;</span
+          ><span class="tag">&lt;/p&gt;</span><br /><br />
+          <span class="tag">&lt;p&gt;</span
+          ><span class="text">حالة الطلب: </span
+          ><span class="tag">&lt;span</span>
+          <span class="attr">style</span>=<span class="value"
+            >"color: green;"</span
+          ><span class="tag">&gt;</span><span class="text">تم التسليم</span
+          ><span class="tag">&lt;/span&gt;</span
+          ><span class="tag">&lt;/p&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم عناصر دلالية مثل <code>&lt;strong&gt;</code>،
+            <code>&lt;em&gt;</code>، <code>&lt;mark&gt;</code> عندما يكون المعنى
+            واضحاً
+          </li>
+          <li>
+            استخدم <code>&lt;span&gt;</code> فقط للتجميعات العامة بدون دلالة
+            دلالية
+          </li>
+          <li>
+            لا تستخدم <code>&lt;span&gt;</code> لتغيير التصميم فقط - يمكن
+            استخدام CSS على العناصر الأخرى مباشرة
+          </li>
+          <li>
+            <code>&lt;span&gt;</code> لا يضيف أي مسافة أو سطر جديد - هو غير مرئي
+            افتراضياً
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

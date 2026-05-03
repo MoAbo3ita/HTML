@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS - نموذج الصندوق | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="active">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>CSS - نموذج الصندوق (Box Model)</h1>
+      <p>
+        نموذج الصندوق (Box Model) هو المفهوم الأساسي في CSS الذي يصف كيفية بناء
+        كل عنصر في الصفحة. يتكون كل عنصر من أربعة طبقات: المحتوى، الحشو، الحدود،
+        والهامش.
+      </p>
+
+      <!-- ==================== Box Model Deep Explanation ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Box Model</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          نموذج الصندوق هو المبدأ الأساسي الذي يحكم كيفية حساب حجم كل عنصر في
+          CSS. عند تحديد <code>width</code> و <code>height</code> لعنصر، يُحسب
+          الحجم النهائي بناءً على طبقات النموذج. فهم هذه الطبقات ضروري لتجنب
+          مشاكل التخطيط غير المتوقعة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل - الطبقات الأربع</span>
+        <table class="data-table">
+          <tr>
+            <th>الطبقة</th>
+            <th>الوصف</th>
+            <th>الخواص</th>
+          </tr>
+          <tr>
+            <td>1. Content</td>
+            <td>المحتوى الفعلي (نص، صورة، إلخ)</td>
+            <td>width, height</td>
+          </tr>
+          <tr>
+            <td>2. Padding</td>
+            <td>المسافة الداخلية بين المحتوى والحدود</td>
+            <td>padding</td>
+          </tr>
+          <tr>
+            <td>3. Border</td>
+            <td>الحدود المحيطة بالحشو</td>
+            <td>border</td>
+          </tr>
+          <tr>
+            <td>4. Margin</td>
+            <td>المسافة الخارجية بين الحدود والعناصر المجاورة</td>
+            <td>margin</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Layout / Core Concept.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          الحجم الكلي = content + padding + border + margin. (بدون box-sizing:
+          border-box)
+        </p>
+
+        <span class="label">🧪 مثال عملي - الحجم الكلي</span>
+        <div class="code-block">
+          <span class="text">.box &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">300px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">20px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">border</span>:
+          <span class="value">5px solid black</span>;<br />
+          &nbsp;&nbsp;<span class="attr">margin</span>:
+          <span class="value">10px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* الحجم الكلي: */</span><br />
+          <span class="comment"
+            >/* العرض = 300 + 20*2 + 5*2 + 10*2 = 370px */</span
+          ><br />
+          <span class="comment">/* المحتوى الداخلي = 300px */</span><br />
+          <span class="comment">/* المحتوى + padding = 340px */</span><br />
+          <span class="comment">/* المحتوى + padding + border = 350px */</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>الهامش (Margin) لا يُضاف إلى حجم الخلفية</li>
+          <li>الحشو (Padding) يكون جزءاً من الخلفية</li>
+          <li>الحدود (Border) تفصل بين padding و margin</li>
+          <li>
+            في الوضع الافتراضي (content-box)، الـ width/height يشيران إلى
+            المحتوى فقط
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== box-sizing ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">box-sizing</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>box-sizing</code> تتحكم في كيفية حساب <code>width</code> و
+          <code>height</code> للعنصر. في الوضع الافتراضي (content-box)، يشير
+          width/height إلى المحتوى فقط. مع <code>border-box</code>، يشير
+          width/height إلى المحتوى + padding + border معاً.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>القيمة</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>content-box</code></td>
+            <td>width/height = المحتوى فقط (افتراضي)</td>
+          </tr>
+          <tr>
+            <td><code>border-box</code></td>
+            <td>width/height = المحتوى + padding + border</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property / Layout.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          مع border-box، إذا حددت width: 300px، فإن العنصر الكامل (محتوى +
+          padding + border) سيكون 300px. المحتوى سيصبح أصغر ليتسع للـ padding
+          والـ border.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* إعادة تعيين عامة - أفضل ممارسة */</span
+          ><br />
+          <span class="text">* &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">box-sizing</span>:
+          <span class="value">border-box</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.box &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">300px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">20px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">border</span>:
+          <span class="value">5px solid black</span>;<br />
+          &nbsp;&nbsp;<span class="comment"
+            >/* العرض الكلي = 300px (المحتوى = 250px) */</span
+          ><br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            استخدم <code>* &#123; box-sizing: border-box; &#125;</code> دائماً
+          </li>
+          <li>border-box يجعل التخطيط أكثر سهولة وقابلية للتنبؤ</li>
+          <li>
+            القيمة الافتراضية content-box هي السبب الرئيسي لمشاكل المبتدئين
+          </li>
+          <li>تتوارث (Not Inherited) لكن تطبيقها على * يغطي كل شيء</li>
+        </ul>
+      </div>
+
+      <!-- ==================== margin collapse ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Margin Collapse</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          انهيار الهامش (Margin Collapse) هو ظاهرة في CSS حيث يتم دمج (Collapse)
+          الهوامش العمودية المتجاورة (top/bottom) بين عنصرين block-level في قيمة
+          واحدة (الأكبر). لا يحدث هذا للهوامش الأفقية (left/right).
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يحدث الانهيار في ثلاث حالات: بين عنصرين متجاورين، بين أب وابنه (إذا لم
+          يكن للأب padding/border)، وبين عنصر فارغ (zero-height) له margin top و
+          bottom.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Layout / Behavior.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          إذا كان لديك عنصر بـ margin-bottom: 30px وعنصر آخر تحته بـ margin-top:
+          20px، فإن المسافة بينهما ستكون 30px (وليس 50px).
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.box1 &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">margin-bottom</span>:
+          <span class="value">30px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.box2 &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">margin-top</span>:
+          <span class="value">20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment"
+            >/* المسافة بين box1 و box2 = 30px (وليس 50px) */</span
+          >
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>يحدث فقط للهوامش العمودية (top/bottom)</li>
+          <li>لا يحدث بين عناصر flex أو grid</li>
+          <li>لا يحدث مع inline-block</li>
+          <li>لمنعه، أضف padding أو border للأب، أو استخدم overflow: hidden</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS - الخصائص الأساسية | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="active">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>CSS - الخصائص الأساسية</h1>
+      <p>
+        هذه الخصائص هي الأدوات الأساسية في CSS لتنسيق النصوص والألوان والخلفيات
+        والأبعاد. فهمها ضروري لأي مطور ويب.
+      </p>
+
+      <!-- ==================== color ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">color</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>color</code> تحدد لون النص (المحتوى) للعنصر. لا تؤثر على
+          لون الخلفية أو لون الحدود - فقط النص والزخارف (مثل underline). يُمكن
+          استخدامها على أي عنصر يحتوي على نص.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>القيمة</th>
+            <th>الوصف</th>
+            <th>مثال</th>
+          </tr>
+          <tr>
+            <td>اسم اللون</td>
+            <td>اسم CSS للون</td>
+            <td>red, blue, black</td>
+          </tr>
+          <tr>
+            <td>HEX</td>
+            <td>ترميز سداسي عشري</td>
+            <td>#FF0000, #333</td>
+          </tr>
+          <tr>
+            <td>RGB</td>
+            <td>الأحمر، الأخضر، الأزرق</td>
+            <td>rgb(255, 0, 0)</td>
+          </tr>
+          <tr>
+            <td>RGBA</td>
+            <td>RGB + شفافية</td>
+            <td>rgba(255, 0, 0, 0.5)</td>
+          </tr>
+          <tr>
+            <td>HSL</td>
+            <td>تدرج، تشبع، سطوع</td>
+            <td>hsl(0, 100%, 50%)</td>
+          </tr>
+          <tr>
+            <td>HSLA</td>
+            <td>HSL + شفافية</td>
+            <td>hsla(0, 100%, 50%, 0.5)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          تُطبق على النص والعناصر المرتبطة به (مثل underline للروابط). تتوارث
+          (Inherited) من الأب إلى الأبناء.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">body &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">#1a1a2e</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">a &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">#e94560</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.muted &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">rgba(0, 0, 0, 0.5)</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>خاصية inherited - يكتسبها الأبناء من الأب تلقائياً</li>
+          <li>استخدم HEX أو RGB للألوان الثابتة</li>
+          <li>استخدم HSL عندما تريد تعديل التدرج أو السطوع بسهولة</li>
+          <li>تأكد من تباين النص مع الخلفية (Contrast) لإمكانية الوصول</li>
+        </ul>
+      </div>
+
+      <!-- ==================== background ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">background</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>background</code> هي خاصية مختصرة (Shorthand) تجمع عدة
+          خصائص خلفية في خاصية واحدة. يمكن استخدامها لتحديد: اللون، الصورة،
+          الموضع، الحجم، التكرار، والمزيد.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية الفرعية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>background-color</code></td>
+            <td>لون الخلفية</td>
+          </tr>
+          <tr>
+            <td><code>background-image</code></td>
+            <td>صورة الخلفية</td>
+          </tr>
+          <tr>
+            <td><code>background-position</code></td>
+            <td>موضع الصورة (center, top left, 50% 50%)</td>
+          </tr>
+          <tr>
+            <td><code>background-size</code></td>
+            <td>حجم الصورة (cover, contain, 100px 100px)</td>
+          </tr>
+          <tr>
+            <td><code>background-repeat</code></td>
+            <td>تكرار الصورة (repeat, no-repeat, repeat-x, repeat-y)</td>
+          </tr>
+          <tr>
+            <td><code>background-attachment</code></td>
+            <td>التثبيت (scroll, fixed, local)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property (Shorthand).</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تُطبق على منطقة الخلفية للعنصر. لا تتوارث.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* لون خلفية */</span><br />
+          <span class="text">.header &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">background-color</span>:
+          <span class="value">#16213e</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* صورة خلفية */</span><br />
+          <span class="text">.hero &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">background-image</span>:
+          <span class="value">url('hero.jpg')</span>;<br />
+          &nbsp;&nbsp;<span class="attr">background-size</span>:
+          <span class="value">cover</span>;<br />
+          &nbsp;&nbsp;<span class="attr">background-position</span>:
+          <span class="value">center</span>;<br />
+          &nbsp;&nbsp;<span class="attr">background-repeat</span>:
+          <span class="value">no-repeat</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* مختصر */</span><br />
+          <span class="text">.banner &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">background</span>:
+          <span class="value"
+            >url('banner.jpg') center/cover no-repeat #333</span
+          >;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تتوارث (Not Inherited)</li>
+          <li>
+            استخدم <code>background: cover</code> لصور تغطي العنصر بالكامل
+          </li>
+          <li>استخدم <code>background: contain</code> لعرض الصورة كاملة</li>
+          <li>عند استخدام الصورة، ضع لون احتياطي (Fallback color)</li>
+        </ul>
+      </div>
+
+      <!-- ==================== font-family ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">font-family</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>font-family</code> تحدد نوع الخط (Font) المستخدم لعرض
+          النص. يمكن تحديد عدة خطوط كبدائل (Fallback Fonts) في حال عدم توفر الخط
+          الأول. تُفصل الخطوط بفاصلة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>نوع الخط</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td>Generic</td>
+            <td>عائلة الخطوط العامة</td>
+            <td>serif, sans-serif, monospace, cursive, fantasy</td>
+          </tr>
+          <tr>
+            <td>System</td>
+            <td>خطوط النظام</td>
+            <td>Arial, Georgia, Times New Roman</td>
+          </tr>
+          <tr>
+            <td>Web</td>
+            <td>خطوط الويب (Google Fonts)</td>
+            <td>'Roboto', 'Open Sans'</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          تُطبق على النص داخل العنصر وتتوارث. المتصفح يختار أول خط متاح من
+          القائمة.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">body &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-family</span>:
+          <span class="value"
+            >'Segoe UI', Tahoma, Geneva, Verdana, sans-serif</span
+          >;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">h1, h2, h3 &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-family</span>:
+          <span class="value">'Georgia', 'Times New Roman', serif</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">code &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-family</span>:
+          <span class="value">'Courier New', Courier, monospace</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>تتوارث (Inherited)</li>
+          <li>استخدم دائماً generic family كآخر بديل (sans-serif, serif)</li>
+          <li>ضع أسماء الخطوط المكونة من كلمتين بين علامات اقتباس</li>
+          <li>استخدم خطوط الويب (Google Fonts) لتحسين التصميم</li>
+        </ul>
+      </div>
+
+      <!-- ==================== font-size ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">font-size</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>font-size</code> تحدد حجم الخط. يمكن تحديد الحجم بوحدات
+          ثابتة (px) أو نسبية (em, rem, %, vw).
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الوحدة</th>
+            <th>الوصف</th>
+            <th>الاستخدام</th>
+          </tr>
+          <tr>
+            <td>px</td>
+            <td>بكسل</td>
+            <td>ثابت - غير مرن</td>
+          </tr>
+          <tr>
+            <td>em</td>
+            <td>ضعف حجم الخط الأب</td>
+            <td>نسبي - للمكونات</td>
+          </tr>
+          <tr>
+            <td>rem</td>
+            <td>ضعف حجم الخط الجذر (html)</td>
+            <td>نسبي - مفضل للمواقع</td>
+          </tr>
+          <tr>
+            <td>%</td>
+            <td>نسبة مئوية من الأب</td>
+            <td>نسبي</td>
+          </tr>
+          <tr>
+            <td>vw</td>
+            <td>نسبة من عرض النافذة</td>
+            <td>للتصميم المتجاوب</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تحدد حجم الخط بالنسبة للعنصر أو الجذر.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">html &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-size</span>:
+          <span class="value">16px</span>;
+          <span class="comment">/* القاعدة */</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">h1 &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-size</span>:
+          <span class="value">2rem</span>;
+          <span class="comment">/* 32px */</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.lead &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-size</span>:
+          <span class="value">1.2em</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>تتوارث (Inherited)</li>
+          <li>استخدم rem بدلاً من px للوصولية (يتأثر بإعدادات المتصفح)</li>
+          <li>تجنب استخدام px للأحجام الرئيسية</li>
+          <li>1rem = حجم الخط للعنصر html (عادة 16px افتراضياً)</li>
+        </ul>
+      </div>
+
+      <!-- ==================== font-weight ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">font-weight</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>font-weight</code> تحدد سماكة (ثقل) الخط. يمكن استخدام قيم
+          رقمية أو كلمات مفتاحية.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>القيمة</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>normal</code></td>
+            <td>عادي (400)</td>
+          </tr>
+          <tr>
+            <td><code>bold</code></td>
+            <td>عريض (700)</td>
+          </tr>
+          <tr>
+            <td><code>lighter</code></td>
+            <td>أخف من الأب</td>
+          </tr>
+          <tr>
+            <td><code>bolder</code></td>
+            <td>أثقل من الأب</td>
+          </tr>
+          <tr>
+            <td>100-900</td>
+            <td>درجات رقمية (100=أخف، 900=أثقل)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تُطبق على النص. تتوارث.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">p &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-weight</span>:
+          <span class="value">400</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">strong, .bold &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-weight</span>:
+          <span class="value">700</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">h1 &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">font-weight</span>:
+          <span class="value">900</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>تأكد من أن الخط يدعم الوزن المحدد</li>
+          <li>
+            لا تستخدم <code>font-weight: bold</code> للعناوين - دع الخط يحدد
+            الوزن
+          </li>
+          <li>تتوارث (Inherited)</li>
+        </ul>
+      </div>
+
+      <!-- ==================== margin ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">margin</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>margin</code> تحدد المسافة الخارجية حول العنصر (المسافة
+          بين العنصر والعناصر المجاورة). هي جزء من نموذج الصندوق (Box Model) ولا
+          تملك خلفية أو لون.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية الفرعية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>margin-top</code></td>
+            <td>الهامش العلوي</td>
+          </tr>
+          <tr>
+            <td><code>margin-right</code></td>
+            <td>الهامش الأيمن</td>
+          </tr>
+          <tr>
+            <td><code>margin-bottom</code></td>
+            <td>الهامش السفلي</td>
+          </tr>
+          <tr>
+            <td><code>margin-left</code></td>
+            <td>الهامش الأيسر</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property (Box Model).</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تنشئ مسافة خارجية حول العنصر. لا تتوارث.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* هامش متساوي من جميع الجهات */</span><br />
+          <span class="text">.box &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">margin</span>:
+          <span class="value">20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* أعلى/سفل ويمين/يسار */</span><br />
+          <span class="text">.card &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">margin</span>:
+          <span class="value">10px 20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment"
+            >/* أعلى، يمين، سفل، يسار (باتجاه عقارب الساعة) */</span
+          ><br />
+          <span class="text">.item &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">margin</span>:
+          <span class="value">10px 20px 10px 20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* margin: auto للتوسيط الأفقي */</span><br />
+          <span class="text">.centered &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">margin</span>:
+          <span class="value">0 auto</span>;<br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">800px</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تتوارث (Not Inherited)</li>
+          <li>الهوامش العمودية تتداخل (Margin Collapse) في Block Elements</li>
+          <li>استخدم <code>margin: 0 auto</code> لتوسيط عنصر Block أفقياً</li>
+          <li>القيمة السالبة تعني إزاحة في الاتجاه المعاكس</li>
+        </ul>
+      </div>
+
+      <!-- ==================== padding ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">padding</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>padding</code> تحدد المسافة الداخلية حول محتوى العنصر (بين
+          المحتوى والحدود). هي جزء من خلفية العنصر ويمكن أن يكون لها لون.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية الفرعية</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>padding-top</code></td>
+            <td>الحشو العلوي</td>
+          </tr>
+          <tr>
+            <td><code>padding-right</code></td>
+            <td>الحشو الأيمن</td>
+          </tr>
+          <tr>
+            <td><code>padding-bottom</code></td>
+            <td>الحشو السفلي</td>
+          </tr>
+          <tr>
+            <td><code>padding-left</code></td>
+            <td>الحشو الأيسر</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property (Box Model).</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تنشئ مسافة داخلية بين المحتوى والحدود. لا تتوارث.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.button &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">10px 20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.card &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.sidebar &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">padding-top</span>:
+          <span class="value">10px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">padding-left</span>:
+          <span class="value">15px</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تتوارث (Not Inherited)</li>
+          <li>
+            الحشو يزيد من حجم العنصر إذا لم يُستخدم
+            <code>box-sizing: border-box</code>
+          </li>
+          <li>استخدم الحشو لإنشاء مساحة داخلية للعناصر (أزرار، بطاقات)</li>
+          <li>لا تستخدم padding للتوسيط - استخدم margin أو flexbox/grid</li>
+        </ul>
+      </div>
+
+      <!-- ==================== border ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">border</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>border</code> هي خاصية مختصرة تحدد الحدود حول العنصر. تجمع
+          <code>border-width</code>، <code>border-style</code>، و
+          <code>border-color</code> في خاصية واحدة.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>border-width</code></td>
+            <td>thin, medium, thick, px</td>
+          </tr>
+          <tr>
+            <td><code>border-style</code></td>
+            <td>
+              none, solid, dashed, dotted, double, groove, ridge, inset, outset
+            </td>
+          </tr>
+          <tr>
+            <td><code>border-color</code></td>
+            <td>أي قيمة لون</td>
+          </tr>
+          <tr>
+            <td><code>border-radius</code></td>
+            <td>تدوير الزوايا (px, %)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property (Box Model / Effect).</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>ترسم حدوداً حول العنصر بين الحشو (padding) والهامش (margin).</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.box &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">border</span>:
+          <span class="value">2px solid #333</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.card &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">border</span>:
+          <span class="value">1px solid #ddd</span>;<br />
+          &nbsp;&nbsp;<span class="attr">border-radius</span>:
+          <span class="value">8px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.dashed &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">border</span>:
+          <span class="value">2px dashed red</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تتوارث (Not Inherited)</li>
+          <li>استخدم <code>border: none</code> لإزالة الحدود</li>
+          <li>
+            <code>border-radius: 50%</code> يُنشئ دائرة إذا كان العنصر مربعاً
+          </li>
+          <li>
+            الحدود تزيد من حجم العنصر إذا لم يُستخدم
+            <code>box-sizing: border-box</code>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== width / height ==================== -->
+      <div class="card">
+        <h2>📌 الخاصيتان: <span class="tag-display">width و height</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خصائص <code>width</code> و <code>height</code> تحددان عرض وارتفاع
+          العنصر. يمكن استخدام قيم ثابتة (px) أو نسبية (% أو vw/vh).
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>القيمة</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td>px</td>
+            <td>عرض/ارتفاع ثابت بالبكسل</td>
+          </tr>
+          <tr>
+            <td>%</td>
+            <td>نسبة من العنصر الأب</td>
+          </tr>
+          <tr>
+            <td>vw / vh</td>
+            <td>نسبة من عرض/ارتفاع النافذة</td>
+          </tr>
+          <tr>
+            <td>auto</td>
+            <td>حساب تلقائي (افتراضي)</td>
+          </tr>
+          <tr>
+            <td>min-width / max-width</td>
+            <td>حدود أدنى/أقصى للعرض</td>
+          </tr>
+          <tr>
+            <td>min-height / max-height</td>
+            <td>حدود أدنى/أقصى للارتفاع</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property (Box Model).</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تحدد أبعاد العنصر. Block elements تأخذ 100% عرض افتراضياً.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.container &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">100%</span>;<br />
+          &nbsp;&nbsp;<span class="attr">max-width</span>:
+          <span class="value">1200px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">margin</span>:
+          <span class="value">0 auto</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.hero &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">100vw</span>;<br />
+          &nbsp;&nbsp;<span class="attr">height</span>:
+          <span class="value">50vh</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.image &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">300px</span>;<br />
+          &nbsp;&nbsp;<span class="attr">height</span>:
+          <span class="value">auto</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تتوارث (Not Inherited)</li>
+          <li>
+            استخدم <code>max-width</code> للحاويات لمنع التمدد الزائد على
+            الشاشات الكبيرة
+          </li>
+          <li>استخدم <code>height: auto</code> للصور للحفاظ على النسبة</li>
+          <li>
+            Inline elements تتجاهل <code>width</code> و
+            <code>height</code> (استخدم inline-block أو block)
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

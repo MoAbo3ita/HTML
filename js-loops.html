@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript - الحلقات | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="active">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>JavaScript - الحلقات (Loops)</h1>
+      <p>
+        الحلقات تتيح تنفيذ كود متكرر عدة مرات. تُستخدم لمعالجة المصفوفات، تكرار
+        العمليات، والمزيد.
+      </p>
+
+      <!-- ==================== for loop ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">for loop</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حلقة for هي الحلقة الأكثر استخداماً في JavaScript. تتكون من ثلاثة
+          أجزاء: التهيئة (initialization)، الشرط (condition)، والتحديث
+          (increment/decrement). تُستخدم عندما تعرف عدد التكرارات مسبقاً.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          الجزء الأول يُنفذ مرة واحدة. الجزء الثاني يُتحقق قبل كل تكرار. الجزء
+          الثالث يُنفذ بعد كل تكرار.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Control Structure.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تهيئة -> تحقق من الشرط -> تنفيذ الكتلة -> تحديث -> تكرار.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// حلقة أساسية</span><br />
+          <span class="text">for (let i = 0; i < 5; i++) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log(i); // 0, 1, 2, 3, 4</span
+          ><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// طباعة مصفوفة</span><br />
+          <span class="text">let colors = ["أحمر", "أخضر", "أزرق"];</span><br />
+          <span class="text"
+            >for (let i = 0; i < colors.length; i++) &#123;</span
+          ><br />
+          &nbsp;&nbsp;<span class="text">console.log(colors[i]);</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// حلقة عكسية</span><br />
+          <span class="text">for (let i = 10; i >= 0; i--) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log(i);</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// for...of (للمصفوفات)</span><br />
+          <span class="text">for (let color of colors) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log(color);</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// for...in (للكائنات - الفهارس/المفاتيح)</span
+          ><br />
+          <span class="text">let person = { name: "أحمد", age: 30 };</span
+          ><br />
+          <span class="text">for (let key in person) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text"
+            >console.log(key + ": " + person[key]);</span
+          ><br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدم let في for (وليس var) لتجنب مشاكل النطاق</li>
+          <li>for...of للمصفوفات والـ iterables</li>
+          <li>for...in للكائنات (Objects) - لا تستخدمه للمصفوفات</li>
+          <li>استخدم break للخروج، continue للتخطي</li>
+        </ul>
+      </div>
+
+      <!-- ==================== while loop ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">while loop</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          حلقة while تُنفذ كتلة الكود طالما أن الشرط صحيح (true). تُستخدم عندما
+          لا تعرف عدد التكرارات مسبقاً أو عندما يعتمد الشرط على شيء خارجي.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          يُتحقق من الشرط قبل كل تكرار. إذا كان false من البداية، لن يُنفذ الكود
+          أبداً. do...while تُنفذ الكود مرة واحدة على الأقل ثم تتحقق.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Control Structure.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تحقق من الشرط -> إذا true، نفذ الكتلة -> كرر.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">// while أساسي</span><br />
+          <span class="text">let count = 0;</span><br />
+          <span class="text">while (count < 5) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log(count);</span><br />
+          &nbsp;&nbsp;<span class="text">count++;</span><br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">// do...while - ينفذ مرة واحدة على الأقل</span
+          ><br />
+          <span class="text">let num = 0;</span><br />
+          <span class="text">do &#123;</span><br />
+          &nbsp;&nbsp;<span class="text">console.log(num);</span><br />
+          &nbsp;&nbsp;<span class="text">num++;</span><br />
+          <span class="text">&#125; while (num < 3);</span><br /><br />
+          <span class="comment">// مثال عملي: التحقق من المدخل</span><br />
+          <span class="text">let password = "";</span><br />
+          <span class="text">while (password.length < 8) &#123;</span><br />
+          &nbsp;&nbsp;<span class="text"
+            >password = prompt("أدخل كلمة مرور (8 أحرف على الأقل):");</span
+          ><br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>تأكد من أن الشرط سيصبح false في مرحلة ما - وإلا حلقة لانهائية</li>
+          <li>do...while مفيد عندما تحتاج لتنفيذ مرة واحدة على الأقل</li>
+          <li>while أفضل عندما يعتمد الشرط على شيء خارجي</li>
+          <li>استخدم for للمصفوفات بدلاً من while</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

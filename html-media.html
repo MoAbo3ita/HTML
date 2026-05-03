@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - الوسائط المتعددة | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="active">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - الوسائط المتعددة</h1>
+      <p>
+        عناصر الوسائط المتعددة تتيح إدراج الصور والصوت والفيديو والمحتوى المرئي
+        في صفحات الويب. هذه العناصر تجعل الويب غنياً وتفاعلياً.
+      </p>
+
+      <!-- ==================== img ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;img&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;img&gt;</code> يُستخدم لإدراج صورة في صفحة HTML. يعد
+          هذا العنصر من أهم عناصر الوسائط في الويب حيث يضيف المحتوى المرئي
+          والرسوم التوضيحية. يدعم <code>&lt;img&gt;</code> تنسيقات متعددة مثل
+          JPEG، PNG، GIF، SVG، WebP، و BMP.
+        </p>
+        <p>
+          عنصر <code>&lt;img&gt;</code> هو عنصر فارغ (Void) - لا يحتوي على محتوى
+          داخلي. يتم تحديد مصدر الصورة باستخدام خاصية <code>src</code>، ويجب
+          دائماً توفير نص بديل باستخدام <code>alt</code> لوصف الصورة للمستخدمين
+          الذين لا يمكنهم رؤيتها (أدوات قراءة الشاشة، أو عند تعطل تحميل الصورة).
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>src</code></td>
+            <td>عنوان URL للصورة</td>
+            <td>"photo.jpg", "https://example.com/img.png"</td>
+          </tr>
+          <tr>
+            <td><code>alt</code></td>
+            <td>نص بديل لوصف الصورة</td>
+            <td>"صورة لمنظر طبيعي"</td>
+          </tr>
+          <tr>
+            <td><code>width</code></td>
+            <td>عرض الصورة بالبكسل</td>
+            <td>"300"</td>
+          </tr>
+          <tr>
+            <td><code>height</code></td>
+            <td>ارتفاع الصورة بالبكسل</td>
+            <td>"200"</td>
+          </tr>
+          <tr>
+            <td><code>loading</code></td>
+            <td>طريقة تحميل الصورة</td>
+            <td>"eager", "lazy"</td>
+          </tr>
+          <tr>
+            <td><code>title</code></td>
+            <td>تلميح يظهر عند تمرير الفأرة</td>
+            <td>"انقر للتكبير"</td>
+          </tr>
+          <tr>
+            <td><code>crossorigin</code></td>
+            <td>طريقة CORS</td>
+            <td>"anonymous", "use-credentials"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Inline - يبقى ضمن تدفق النص.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>
+          نعم - عنصر <code>&lt;img&gt;</code> هو عنصر فارغ (Void Element) لا
+          يحتوي على محتوى داخلي.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- صورة أساسية --&gt;</span><br />
+          <span class="tag">&lt;img</span> <span class="attr">src</span>=<span
+            class="value"
+            >"photo.jpg"</span
+          >
+          <span class="attr">alt</span>=<span class="value">"وصف الصورة"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="comment">&lt;!-- صورة بأبعاد محددة --&gt;</span><br />
+          <span class="tag">&lt;img</span> <span class="attr">src</span>=<span
+            class="value"
+            >"logo.png"</span
+          >
+          <span class="attr">alt</span>=<span class="value">"شعار الشركة"</span>
+          <span class="attr">width</span>=<span class="value">"200"</span>
+          <span class="attr">height</span>=<span class="value">"100"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="comment"
+            >&lt;!-- تحميل كسول للصور خارج الشاشة --&gt;</span
+          ><br />
+          <span class="tag">&lt;img</span> <span class="attr">src</span>=<span
+            class="value"
+            >"gallery.jpg"</span
+          >
+          <span class="attr">alt</span>=<span class="value">"صورة معرض"</span>
+          <span class="attr">loading</span>=<span class="value">"lazy"</span
+          ><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            خاصية <code>alt</code> إلزامية من الناحية الفنية وضرورية للوصولية
+            (Accessibility)
+          </li>
+          <li>
+            إذا كانت الصورة زخرفية فقط، استخدم <code>alt=""</code> فارغاً (وليس
+            بدون alt)
+          </li>
+          <li>
+            استخدم <code>loading="lazy"</code> للصور خارج الشاشة لتحسين الأداء
+          </li>
+          <li>
+            حدد دائماً <code>width</code> و <code>height</code> لتجنب تغيرات
+            التخطيط (CLS)
+          </li>
+          <li>
+            تجنب الصور الكبيرة جداً - قم بضغطها واستخدم التنسيقات الحديثة مثل
+            WebP
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== audio ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;audio&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;audio&gt;</code> يُستخدم لتضمين محتوى صوتي في صفحة
+          الويب. يدعم هذا العنصر تنسيقات متعددة مثل MP3، WAV، و OGG. يوفر
+          المتصفح واجهة تحكم افتراضية (Play/Pause/Volume) للمستخدم.
+        </p>
+        <p>
+          عنصر <code>&lt;audio&gt;</code> يدعم خاصية <code>src</code> لتحديد
+          الملف مباشرة، أو يمكن استخدام عناصر <code>&lt;source&gt;</code> داخله
+          لتوفير عدة تنسيقات (Fallback) لضمان التوافقية مع المتصفحات المختلفة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>src</code></td>
+            <td>عنوان URL للملف الصوتي</td>
+            <td>"audio.mp3"</td>
+          </tr>
+          <tr>
+            <td><code>controls</code></td>
+            <td>عرض أزرار التحكم</td>
+            <td>بدون قيمة (Boolean)</td>
+          </tr>
+          <tr>
+            <td><code>autoplay</code></td>
+            <td>التشغيل التلقائي</td>
+            <td>بدون قيمة (Boolean)</td>
+          </tr>
+          <tr>
+            <td><code>loop</code></td>
+            <td>التكرار التلقائي</td>
+            <td>بدون قيمة (Boolean)</td>
+          </tr>
+          <tr>
+            <td><code>muted</code></td>
+            <td>كتم الصوت افتراضياً</td>
+            <td>بدون قيمة (Boolean)</td>
+          </tr>
+          <tr>
+            <td><code>preload</code></td>
+            <td>طريقة التحميل المسبق</td>
+            <td>"auto", "metadata", "none"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block - يشغل سطراً كاملاً.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>
+          لا - يتطلب وسم فتح ووسم إغلاق، ويمكن أن يحتوي على عناصر
+          <code>&lt;source&gt;</code> ونص بديل.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- مشغل صوت أساسي --&gt;</span><br />
+          <span class="tag">&lt;audio</span> <span class="attr">src</span>=<span
+            class="value"
+            >"music.mp3"</span
+          >
+          <span class="attr">controls</span><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="text">متصفحك لا يدعم عنصر الصوت.</span><br />
+          <span class="tag">&lt;/audio&gt;</span><br /><br />
+          <span class="comment">&lt;!-- مشغل مع عدة تنسيقات --&gt;</span><br />
+          <span class="tag">&lt;audio</span> <span class="attr">controls</span>
+          <span class="attr">preload</span>=<span class="value">"metadata"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;source</span>
+          <span class="attr">src</span>=<span class="value">"audio.mp3"</span>
+          <span class="attr">type</span>=<span class="value">"audio/mpeg"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;source</span>
+          <span class="attr">src</span>=<span class="value">"audio.ogg"</span>
+          <span class="attr">type</span>=<span class="value">"audio/ogg"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="text">متصفحك لا يدعم عنصر الصوت.</span><br />
+          <span class="tag">&lt;/audio&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            التشغيل التلقائي (<code>autoplay</code>) محظور في معظم المتصفحات
+            بدون تفاعل المستخدم
+          </li>
+          <li>
+            قدّم دائماً نصاً بديلاً داخل <code>&lt;audio&gt;</code> للمتصفحات
+            التي لا تدعمه
+          </li>
+          <li>تنسيق MP3 هو الأكثر توافقية عبر المتصفحات</li>
+          <li>
+            استخدم <code>preload="none"</code> للملفات الكبيرة لتجنب تحميل
+            البيانات غير الضرورية
+          </li>
+          <li>يمكن تنسيق مشغل الصوت بشكل كبير باستخدام CSS والأنماط المخصصة</li>
+        </ul>
+      </div>
+
+      <!-- ==================== video ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;video&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;video&gt;</code> يُستخدم لتضمين مقطع فيديو في صفحة
+          الويب. يدعم تنسيقات MP4، WebM، و OGG. يوفر المتصفح واجهة تحكم افتراضية
+          للمستخدم مشابهة لمشغل الصوت.
+        </p>
+        <p>
+          عنصر <code>&lt;video&gt;</code> هو الأداة الأساسية لعرض المحتوى المرئي
+          المتحرك في HTML5 دون الحاجة إلى إضافات خارجية مثل Flash. يدعم أيضاً
+          خاصية <code>poster</code> لعرض صورة غلاف قبل تشغيل الفيديو.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>src</code></td>
+            <td>عنوان URL للملف</td>
+            <td>"video.mp4"</td>
+          </tr>
+          <tr>
+            <td><code>controls</code></td>
+            <td>عرض أزرار التحكم</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>width / height</code></td>
+            <td>أبعاد مشغل الفيديو</td>
+            <td>"640", "360"</td>
+          </tr>
+          <tr>
+            <td><code>poster</code></td>
+            <td>صورة الغلاف الافتراضية</td>
+            <td>"cover.jpg"</td>
+          </tr>
+          <tr>
+            <td><code>autoplay</code></td>
+            <td>التشغيل التلقائي</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>loop</code></td>
+            <td>التكرار التلقائي</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>muted</code></td>
+            <td>كتم الصوت افتراضياً</td>
+            <td>بدون قيمة</td>
+          </tr>
+          <tr>
+            <td><code>preload</code></td>
+            <td>طريقة التحميل المسبق</td>
+            <td>"auto", "metadata", "none"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا - يتطلب وسم فتح ووسم إغلاق.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- فيديو أساسي --&gt;</span><br />
+          <span class="tag">&lt;video</span> <span class="attr">src</span>=<span
+            class="value"
+            >"movie.mp4"</span
+          >
+          <span class="attr">controls</span>
+          <span class="attr">width</span>=<span class="value">"640"</span>
+          <span class="attr">height</span>=<span class="value">"360"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="text">متصفحك لا يدعم تشغيل الفيديو.</span
+          ><br />
+          <span class="tag">&lt;/video&gt;</span><br /><br />
+          <span class="comment"
+            >&lt;!-- فيديو مع عدة تنسيقات وصورة غلاف --&gt;</span
+          ><br />
+          <span class="tag">&lt;video</span> <span class="attr">controls</span>
+          <span class="attr">poster</span>=<span class="value"
+            >"cover.jpg"</span
+          >
+          <span class="attr">preload</span>=<span class="value">"metadata"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;source</span>
+          <span class="attr">src</span>=<span class="value">"movie.mp4"</span>
+          <span class="attr">type</span>=<span class="value">"video/mp4"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;source</span>
+          <span class="attr">src</span>=<span class="value">"movie.webm"</span>
+          <span class="attr">type</span>=<span class="value">"video/webm"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="text">متصفحك لا يدعم تشغيل الفيديو.</span
+          ><br />
+          <span class="tag">&lt;/video&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>تنسيق MP4 (H.264) هو الأكثر توافقية عبر المتصفحات</li>
+          <li>استخدم WebM كبديل لأنه يوفر جودة أفضل بحجم أصغر</li>
+          <li>
+            صورة <code>poster</code> مهمة لتجربة المستخدم قبل تحميل الفيديو
+          </li>
+          <li>
+            التشغيل التلقائي محظور في معظم المتصفحات إلا إذا كان
+            <code>muted</code>
+          </li>
+          <li>
+            استخدم دائماً <code>width</code> و <code>height</code> لتجنب تغيرات
+            التخطيط
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== source ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;source&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;source&gt;</code> يُستخدم لتحديد مصادر وسائط متعددة
+          لعناصر <code>&lt;video&gt;</code> أو <code>&lt;audio&gt;</code> أو
+          <code>&lt;picture&gt;</code>. يتيح هذا العنصر للمطورين توفير نفس
+          الوسائط بتنسيقات مختلفة، حيث يختار المتصفح أول تنسيق يدعمه.
+        </p>
+        <p>
+          هذا يحل مشكلة توافقية المتصفحات - فكل متصفح يدعم تنسيقات مختلفة.
+          باستخدام <code>&lt;source&gt;</code>، يمكنك توفير MP3 و OGG و WAV
+          للصوت، و MP4 و WebM للفيديو، مما يضمن عمل المحتوى في جميع المتصفحات
+          الحديثة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>src</code></td>
+            <td>عنوان URL للملف</td>
+            <td>"video.mp4"</td>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>نوع MIME للملف</td>
+            <td>"video/mp4", "audio/mpeg"</td>
+          </tr>
+          <tr>
+            <td><code>media</code></td>
+            <td>استعلام وسائط للصورة</td>
+            <td>"(min-width: 800px)"</td>
+          </tr>
+          <tr>
+            <td><code>sizes</code></td>
+            <td>أحجام الصورة</td>
+            <td>"100vw", "(max-width: 600px) 100vw, 50vw"</td>
+          </tr>
+          <tr>
+            <td><code>srcset</code></td>
+            <td>مجموعة مصادر للصور المتجاوبة</td>
+            <td>"img-480.jpg 480w, img-800.jpg 800w"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Void - يُستخدم فقط كعنصر فرعي.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم - عنصر <code>&lt;source&gt;</code> هو عنصر فارغ.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;video</span> <span class="attr">controls</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;source</span>
+          <span class="attr">src</span>=<span class="value">"movie.mp4"</span>
+          <span class="attr">type</span>=<span class="value">"video/mp4"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;source</span>
+          <span class="attr">src</span>=<span class="value">"movie.webm"</span>
+          <span class="attr">type</span>=<span class="value">"video/webm"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="text">متصفحك لا يدعم تشغيل الفيديو.</span
+          ><br />
+          <span class="tag">&lt;/video&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            لا يمكن استخدام <code>&lt;source&gt;</code> خارج
+            <code>&lt;video&gt;</code> أو <code>&lt;audio&gt;</code> أو
+            <code>&lt;picture&gt;</code>
+          </li>
+          <li>ضع التنسيق الأكثر استخداماً/كفاءة أولاً لتقليل التحميل</li>
+          <li>
+            خاصية <code>type</code> تساعد المتصفح في اتخاذ القرار السريع دون
+            تحميل الملف
+          </li>
+          <li>
+            لا تضع محتوى داخل <code>&lt;source&gt;</code> - ضع النص البديل في
+            العنصر الأب
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== track ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;track&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;track&gt;</code> يُستخدم لإضافة مسارات نصية (Text
+          Tracks) لمقاطع الفيديو أو الصوت. يُستخدم بشكل أساسي لإضافة الترجمات
+          (Subtitles/Captions)، والعناوين الوصفية (Chapters)، والأوصاف
+          (Descriptions). يدعم تنسيق WebVTT (.vtt).
+        </p>
+        <p>
+          يُعد هذا العنصر ضرورياً لإمكانية الوصول (Accessibility)، حيث يتيح
+          للأشخاص ذوي الإعاقة السمعية فهم محتوى الفيديو. كما يتيح ترجمات بلغات
+          مختلفة للمحتوى متعدد اللغات.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>kind</code></td>
+            <td>نوع المسار</td>
+            <td>
+              "subtitles", "captions", "descriptions", "chapters", "metadata"
+            </td>
+          </tr>
+          <tr>
+            <td><code>src</code></td>
+            <td>عنوان URL لملف WebVTT</td>
+            <td>"subtitles-ar.vtt"</td>
+          </tr>
+          <tr>
+            <td><code>srclang</code></td>
+            <td>لغة المسار</td>
+            <td>"ar", "en"</td>
+          </tr>
+          <tr>
+            <td><code>label</code></td>
+            <td>اسم عرض المسار</td>
+            <td>"العربية", "English"</td>
+          </tr>
+          <tr>
+            <td><code>default</code></td>
+            <td>جعل هذا المسار افتراضياً</td>
+            <td>بدون قيمة</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>
+          Void - يُستخدم فقط داخل <code>&lt;video&gt;</code> أو
+          <code>&lt;audio&gt;</code>.
+        </p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;video</span> <span class="attr">src</span>=<span
+            class="value"
+            >"movie.mp4"</span
+          >
+          <span class="attr">controls</span><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;track</span>
+          <span class="attr">kind</span>=<span class="value">"subtitles"</span>
+          <span class="attr">src</span>=<span class="value">"subs-ar.vtt"</span>
+          <span class="attr">srclang</span>=<span class="value">"ar"</span>
+          <span class="attr">label</span>=<span class="value">"العربية"</span
+          ><span class="tag">&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;track</span>
+          <span class="attr">kind</span>=<span class="value">"subtitles"</span>
+          <span class="attr">src</span>=<span class="value">"subs-en.vtt"</span>
+          <span class="attr">srclang</span>=<span class="value">"en"</span>
+          <span class="attr">label</span>=<span class="value">"English"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;/video&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>ملفات WebVTT (.vtt) هي التنسيق القياسي للمسارات النصية</li>
+          <li>
+            استخدم <code>kind="captions"</code> للترجمات التي تشمل أصواتاً
+            (للصم)
+          </li>
+          <li>استخدم <code>kind="subtitles"</code> للترجمات النصية العادية</li>
+          <li>
+            الترجمات تُعتبر إلزامية للمحتوى الحكومي والتعليمي في كثير من البلدان
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== picture ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;picture&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;picture&gt;</code> يُستخدم لتوفر تحكم أكثر دقة في الصور
+          المتجاوبة. يتيح هذا العنصر تحديد عدة مصادر لنفس الصورة مع شروط مختلفة
+          (مثل عرض الشاشة، دقة الجهاز)، حيث يختار المتصفح أفضل مصدر يناسب الجهاز
+          الحالي.
+        </p>
+        <p>
+          على عكس <code>&lt;img&gt;</code> الذي يدعم <code>srcset</code> فقط،
+          يتيح <code>&lt;picture&gt;</code> استخدام استعلامات وسائط (Media
+          Queries) كاملة لتغيير الصورة بالكامل (وليس فقط حجمها). مثال: عرض صورة
+          أفقية على سطح المكتب وصورة عمودية على الهاتف.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>
+          لا توجد خصائص خاصة لـ <code>&lt;picture&gt;</code> - الخصائص تكون على
+          <code>&lt;source&gt;</code> و <code>&lt;img&gt;</code> الداخلية.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Block.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا - يتطلب وسم فتح ووسم إغلاق.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;picture&gt;</span><br />
+          &nbsp;&nbsp;<span class="comment"
+            >&lt;!-- صورة كبيرة للشاشات الواسعة --&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;source</span>
+          <span class="attr">media</span>=<span class="value"
+            >"(min-width: 1024px)"</span
+          >
+          <span class="attr">srcset</span>=<span class="value"
+            >"hero-large.jpg"</span
+          ><span class="tag">&gt;</span><br /><br />
+          &nbsp;&nbsp;<span class="comment"
+            >&lt;!-- صورة متوسطة للأجهزة اللوحية --&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;source</span>
+          <span class="attr">media</span>=<span class="value"
+            >"(min-width: 768px)"</span
+          >
+          <span class="attr">srcset</span>=<span class="value"
+            >"hero-medium.jpg"</span
+          ><span class="tag">&gt;</span><br /><br />
+          &nbsp;&nbsp;<span class="comment"
+            >&lt;!-- تنسيق WebP مع بديل JPEG --&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;source</span>
+          <span class="attr">type</span>=<span class="value">"image/webp"</span>
+          <span class="attr">srcset</span>=<span class="value">"hero.webp"</span
+          ><span class="tag">&gt;</span><br /><br />
+          &nbsp;&nbsp;<span class="comment"
+            >&lt;!-- الصورة الافتراضية (يجب وجودها دائماً) --&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;img</span>
+          <span class="attr">src</span>=<span class="value">"hero.jpg"</span>
+          <span class="attr">alt</span>=<span class="value">"صورة رئيسية"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;/picture&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يحتوي <code>&lt;picture&gt;</code> دائماً على عنصر
+            <code>&lt;img&gt;</code> كآخر عنصر (للتوافقية)
+          </li>
+          <li>
+            المتصفح يختار أول <code>&lt;source&gt;</code> يطابق الشرط، ثم يتجاهل
+            الباقي
+          </li>
+          <li>رتب المصادر من الأكثر تحديداً إلى الأقل تحديداً</li>
+          <li>استخدم WebP مع JPEG كبديل لأفضل ضغط وتوافقية</li>
+          <li>
+            <code>&lt;picture&gt;</code> يختلف عن
+            <code>&lt;img srcset&gt;</code> - الأول يغير الصورة، الثاني يغير
+            الحجم فقط
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

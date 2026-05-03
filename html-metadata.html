@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML - البيانات الوصفية | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="active">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>HTML - عناصر البيانات الوصفية (Metadata)</h1>
+      <p>
+        عناصر البيانات الوصفية توجد داخل <code>&lt;head&gt;</code> وتقدم معلومات
+        حول الصفحة لا تظهر مباشرة للمستخدم. هذه العناصر ضرورية لتحسين محركات
+        البحث (SEO)، وتحديد الترميز، وربط الأنماط، وتهيئة الصفحة بشكل عام.
+      </p>
+
+      <!-- ==================== title tag ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;title&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;title&gt;</code> يحدد عنوان الصفحة الذي يظهر في شريط
+          عنوان المتصفح (Browser Tab) وفي نتائج محركات البحث. هذا العنصر إلزامي
+          في كل صفحة HTML صالحة ويعتبر من أهم عوامل SEO.
+        </p>
+        <p>
+          العنوان يظهر أيضاً في الإشارات المرجعية (Bookmarks/Favorites) وفي
+          معاينات المشاركات على وسائل التواصل الاجتماعي. عنوان جيد يجب أن يكون
+          مختصراً (50-60 حرفاً) ووصفيّاً ويحتوي على الكلمات المفتاحية الرئيسية.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <p>
+          لا يحتوي <code>&lt;title&gt;</code> على أي خصائص خاصة. يستخدم فقط النص
+          الداخلي.
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>عنصر metadata - يوجد داخل <code>&lt;head&gt;</code> فقط.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>لا - يتطلب وسم فتح ووسم إغلاق لأنه يحتوي على نص.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;head&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;title&gt;</span
+          ><span class="text">دليل شامل لتعلم HTML - موسوعة تطوير الويب</span
+          ><span class="tag">&lt;/title&gt;</span><br />
+          <span class="tag">&lt;/head&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب أن يكون <code>&lt;title&gt;</code> العنصر الوحيد المطلوب داخل
+            <code>&lt;head&gt;</code>
+          </li>
+          <li>
+            لا يمكن أن تحتوي الصفحة على أكثر من عنصر
+            <code>&lt;title&gt;</code> واحد
+          </li>
+          <li>يجب أن يكون العنوان فريداً لكل صفحة في الموقع</li>
+          <li>تجنب العناوين الطويلة جداً أو القصيرة جداً</li>
+          <li>
+            لا تضع عناصر HTML أخرى داخل <code>&lt;title&gt;</code> - فقط نص عادي
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== meta tag ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;meta&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;meta&gt;</code> يستخدم لإدخال أنواع مختلفة من البيانات
+          الوصفية التي لا يمكن التعبير عنها بعناصر <code>&lt;title&gt;</code> أو
+          <code>&lt;base&gt;</code> أو <code>&lt;link&gt;</code> أو
+          <code>&lt;style&gt;</code> أو <code>&lt;script&gt;</code>. يستخدم
+          <code>&lt;meta&gt;</code> لتحديد ترميز الأحرف، ووصف الصفحة، وكلمات
+          مفتاحية، ومؤلف الصفحة، وإعدادات العرض (Viewport) للأجهزة المحمولة،
+          وإعادة التوجيه، والمزيد.
+        </p>
+        <p>
+          عنصر <code>&lt;meta&gt;</code> هو أداة متعددة الأغراض في HTML. كل عنصر
+          <code>&lt;meta&gt;</code> يمثل زوجاً من الاسم والقيمة (name-value
+          pair) يقدم معلومة محددة للمتصفح أو لمحرك البحث.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>charset</code></td>
+            <td>تحديد ترميز الأحرف</td>
+            <td>"UTF-8"</td>
+          </tr>
+          <tr>
+            <td><code>name</code></td>
+            <td>اسم نوع البيانات الوصفية</td>
+            <td>"description", "keywords", "author"</td>
+          </tr>
+          <tr>
+            <td><code>content</code></td>
+            <td>قيمة البيانات الوصفية</td>
+            <td>"وصف الصفحة هنا"</td>
+          </tr>
+          <tr>
+            <td><code>http-equiv</code></td>
+            <td>محاكاة ترويسة HTTP</td>
+            <td>"refresh", "content-type"</td>
+          </tr>
+          <tr>
+            <td><code>property</code></td>
+            <td>بيانات وصفية لـ Open Graph</td>
+            <td>"og:title", "og:image"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Void - عنصر فارغ لا يحتوي على محتوى داخلي.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>
+          نعم - عنصر <code>&lt;meta&gt;</code> هو عنصر فارغ (Void Element) لا
+          يحتوي على محتوى داخلي، لذا لا يحتاج إلى وسم إغلاق منفصل.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- ترميز الأحرف --&gt;</span><br />
+          <span class="tag">&lt;meta</span>
+          <span class="attr">charset</span>=<span class="value">"UTF-8"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="comment"
+            >&lt;!-- إعدادات العرض للأجهزة المحمولة --&gt;</span
+          ><br />
+          <span class="tag">&lt;meta</span> <span class="attr">name</span>=<span
+            class="value"
+            >"viewport"</span
+          >
+          <span class="attr">content</span>=<span class="value"
+            >"width=device-width, initial-scale=1.0"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="comment">&lt;!-- وصف الصفحة لمحركات البحث --&gt;</span
+          ><br />
+          <span class="tag">&lt;meta</span> <span class="attr">name</span>=<span
+            class="value"
+            >"description"</span
+          >
+          <span class="attr">content</span>=<span class="value"
+            >"دليل شامل لتعلم HTML و CSS و JavaScript"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="comment">&lt;!-- مؤلف الصفحة --&gt;</span><br />
+          <span class="tag">&lt;meta</span> <span class="attr">name</span>=<span
+            class="value"
+            >"author"</span
+          >
+          <span class="attr">content</span>=<span class="value"
+            >"اسم المؤلف"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="comment">&lt;!-- إعادة التوجيه بعد 5 ثوانٍ --&gt;</span
+          ><br />
+          <span class="tag">&lt;meta</span>
+          <span class="attr">http-equiv</span>=<span class="value"
+            >"refresh"</span
+          >
+          <span class="attr">content</span>=<span class="value"
+            >"5;url=https://example.com"</span
+          ><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب وضع <code>&lt;meta charset="UTF-8"&gt;</code> في أول 1024 بايت
+            من الملف
+          </li>
+          <li>وسم viewport إلزامي لأي موقع يستهدف الأجهزة المحمولة</li>
+          <li>
+            لا تستخدم <code>&lt;meta name="keywords"&gt;</code> بكثرة - معظم
+            محركات البحث لا تعتمد عليها
+          </li>
+          <li>
+            يمكن استخدام Open Graph meta tags لتحسين عرض الروابط على وسائل
+            التواصل
+          </li>
+          <li>
+            استخدم <code>http-equiv="X-UA-Compatible"</code> لتحديد وضع IE
+            (للتوافقية)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== link tag ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;link&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;link&gt;</code> يستخدم لربط المستند الحالي بمورد خارجي.
+          الاستخدام الأكثر شيوعاً هو ربط ملفات CSS (أنماط الطباعة)، لكنه يستخدم
+          أيضاً لإضافة أيقونات الموقع (Favicon)، وتحديد روابط بديلة للغات
+          مختلفة، وربط ملفات الخطوط، وتحديد ملفات التنسيق المخصصة للطباعة.
+        </p>
+        <p>
+          عنصر <code>&lt;link&gt;</code> يسمح بفصل المحتوى عن التصميم، وهو مبدأ
+          أساسي في تطوير الويب الحديث. بدلاً من وضع الأنماط داخل الصفحة، يتم
+          وضعها في ملف خارجي وربطه بالصفحة.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>href</code></td>
+            <td>عنوان URL للمورد</td>
+            <td>"styles.css", "https://example.com/style.css"</td>
+          </tr>
+          <tr>
+            <td><code>rel</code></td>
+            <td>نوع العلاقة بين المستند والمورد</td>
+            <td>"stylesheet", "icon", "alternate"</td>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>نوع MIME للمورد</td>
+            <td>"text/css", "image/x-icon"</td>
+          </tr>
+          <tr>
+            <td><code>media</code></td>
+            <td>تحديد وسائط العرض المستهدفة</td>
+            <td>"screen", "print", "(max-width: 600px)"</td>
+          </tr>
+          <tr>
+            <td><code>sizes</code></td>
+            <td>أحجام الأيقونة (للأيقونات فقط)</td>
+            <td>"16x16", "32x32"</td>
+          </tr>
+          <tr>
+            <td><code>crossorigin</code></td>
+            <td>طريقة معالجة CORS</td>
+            <td>"anonymous", "use-credentials"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Void - عنصر فارغ لا يحتوي على محتوى داخلي.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>
+          نعم - عنصر <code>&lt;link&gt;</code> هو عنصر فارغ (Void Element) لا
+          يحتوي على محتوى داخلي.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">&lt;!-- ربط ملف CSS --&gt;</span><br />
+          <span class="tag">&lt;link</span> <span class="attr">rel</span>=<span
+            class="value"
+            >"stylesheet"</span
+          >
+          <span class="attr">href</span>=<span class="value">"styles.css"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="comment">&lt;!-- أيقونة الموقع --&gt;</span><br />
+          <span class="tag">&lt;link</span> <span class="attr">rel</span>=<span
+            class="value"
+            >"icon"</span
+          >
+          <span class="attr">type</span>=<span class="value"
+            >"image/x-icon"</span
+          >
+          <span class="attr">href</span>=<span class="value">"favicon.ico"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="comment">&lt;!-- تنسيق للطباعة فقط --&gt;</span><br />
+          <span class="tag">&lt;link</span> <span class="attr">rel</span>=<span
+            class="value"
+            >"stylesheet"</span
+          >
+          <span class="attr">href</span>=<span class="value">"print.css"</span>
+          <span class="attr">media</span>=<span class="value">"print"</span
+          ><span class="tag">&gt;</span><br /><br />
+          <span class="comment"
+            >&lt;!-- ربط ملف الخطوط من Google Fonts --&gt;</span
+          ><br />
+          <span class="tag">&lt;link</span> <span class="attr">rel</span>=<span
+            class="value"
+            >"preconnect"</span
+          >
+          <span class="attr">href</span>=<span class="value"
+            >"https://fonts.googleapis.com"</span
+          ><span class="tag">&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            يجب وضع <code>&lt;link&gt;</code> داخل <code>&lt;head&gt;</code> فقط
+          </li>
+          <li>يمكن ربط عدة ملفات CSS في نفس الصفحة - سيتم تطبيقها بالترتيب</li>
+          <li>
+            استخدم <code>rel="preload"</code> لتحميل موارد مهمة مسبقاً وتحسين
+            الأداء
+          </li>
+          <li>
+            أيقونة الموقع (Favicon) تعزز هوية الموقع وتظهر في شريط العنوان
+          </li>
+          <li>
+            لا تخلط بين <code>&lt;link&gt;</code> (للموارد الخارجية) و
+            <code>&lt;a&gt;</code> (للروابط التشعبية)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== style tag ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;style&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;style&gt;</code> يستخدم لتضمين أنماط CSS مباشرة داخل
+          صفحة HTML. هذه الأنماط تُعرف باسم "أنماط داخلية" (Internal Styles)
+          وتنطبق فقط على الصفحة التي تحتويها. يستخدم هذا العنصر عندما نريد
+          تنسيقات خاصة بصفحة معينة دون الحاجة إلى إنشاء ملف CSS منفصل.
+        </p>
+        <p>
+          على الرغم من أن أفضل الممارسات تفضل استخدام ملفات CSS خارجية (External
+          Stylesheets)، إلا أن <code>&lt;style&gt;</code> مفيد في الحالات
+          التالية: تنسيق صفحة مستقلة، تجاوز أنماط عامة لصفحة محددة، أو تضمين CSS
+          حرج (Critical CSS) لتحسين سرعة التحميل الأولية.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>القيم</th>
+          </tr>
+          <tr>
+            <td><code>type</code></td>
+            <td>نوع MIME</td>
+            <td>"text/css" (افتراضي، لم يعد مطلوباً في HTML5)</td>
+          </tr>
+          <tr>
+            <td><code>media</code></td>
+            <td>تحديد وسائط العرض</td>
+            <td>"all", "screen", "print"</td>
+          </tr>
+          <tr>
+            <td><code>scoped</code></td>
+            <td>تطبيق الأنماط على الأب فقط (مهملة)</td>
+            <td>-</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>عنصر metadata - يوجد داخل <code>&lt;head&gt;</code> فقط.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>
+          لا - يتطلب وسم فتح <code>&lt;style&gt;</code> ووسم إغلاق
+          <code>&lt;/style&gt;</code> لأنه يحتوي على قواعد CSS داخلية.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;head&gt;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;style&gt;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">body &#123;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="attr"
+            >font-family</span
+          >: <span class="value">'Segoe UI', sans-serif</span>;<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="attr"
+            >background-color</span
+          >: <span class="value">#f4f7f9</span>;<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">&#125;</span><br /><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">h1 &#123;</span><br />
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">#16213e</span>;<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;<span class="text">&#125;</span><br />
+          &nbsp;&nbsp;<span class="tag">&lt;/style&gt;</span><br />
+          <span class="tag">&lt;/head&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>يمكن وضع عدة عناصر <code>&lt;style&gt;</code> في نفس الصفحة</li>
+          <li>
+            الأنماط الداخلية لها أولوية أعلى من الأنماط الخارجية (إذا كانت محددة
+            بنفس التخصص)
+          </li>
+          <li>
+            تجنب استخدام <code>&lt;style&gt;</code> بكثرة - يفضل استخدام ملفات
+            CSS خارجية لإعادة الاستخدام
+          </li>
+          <li>
+            لا يمكن وضع <code>&lt;style&gt;</code> داخل
+            <code>&lt;body&gt;</code> في HTML الصحيح (على الرغم من أن المتصفحات
+            تتسامح)
+          </li>
+          <li>
+            يمكن استخدام <code>media="print"</code> لتنسيقات خاصة بالطباعة
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== base tag ==================== -->
+      <div class="card">
+        <h2>📌 العنصر: <span class="tag-display">&lt;base&gt;</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          عنصر <code>&lt;base&gt;</code> يحدد عنوان URL الأساسي (Base URL) لجميع
+          الروابط النسبية في الصفحة. هذا يعني أن أي رابط نسبي (مثل
+          <code>href="about.html"</code> أو <code>src="image.jpg"</code>) سيتم
+          حله بالنسبة إلى هذا العنوان الأساسي بدلاً من عنوان الصفحة الحالية.
+        </p>
+        <p>
+          يستخدم <code>&lt;base&gt;</code> بشكل أساسي في المواقع الكبيرة أو
+          عندما تكون الصفحة قد تُعرض من مواقع مختلفة (مثل CDN) وتريد ضمان عمل
+          الروابط بشكل صحيح. كما يمكنه تحديد الهدف الافتراضي (target) للروابط.
+        </p>
+
+        <span class="label">⚙️ الخصائص (Attributes)</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>href</code></td>
+            <td>عنوان URL الأساسي للصفحة</td>
+            <td>"https://example.com/pages/"</td>
+          </tr>
+          <tr>
+            <td><code>target</code></td>
+            <td>الهدف الافتراضي للروابط</td>
+            <td>"_blank", "_self", "_parent", "_top"</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Void - عنصر فارغ لا يحتوي على محتوى داخلي.</p>
+
+        <span class="label">🔁 إغلاق ذاتي</span>
+        <p>نعم - عنصر <code>&lt;base&gt;</code> هو عنصر فارغ (Void Element).</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="tag">&lt;head&gt;</span><br />
+          &nbsp;&nbsp;<span class="comment"
+            >&lt;!-- تحديد عنوان أساسي --&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;base</span>
+          <span class="attr">href</span>=<span class="value"
+            >"https://example.com/assets/"</span
+          >
+          <span class="attr">target</span>=<span class="value">"_blank"</span
+          ><span class="tag">&gt;</span><br />
+          <span class="tag">&lt;/head&gt;</span><br /><br />
+          <span class="tag">&lt;body&gt;</span><br />
+          &nbsp;&nbsp;<span class="comment"
+            >&lt;!-- هذا الرابط سيتحول تلقائياً إلى:
+            https://example.com/assets/images/logo.png --&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;img</span>
+          <span class="attr">src</span>=<span class="value"
+            >"images/logo.png"</span
+          >
+          <span class="attr">alt</span>=<span class="value">"الشعار"</span
+          ><span class="tag">&gt;</span><br /><br />
+          &nbsp;&nbsp;<span class="comment"
+            >&lt;!-- هذا الرابط سيفتح في نافذة جديدة تلقائياً --&gt;</span
+          ><br />
+          &nbsp;&nbsp;<span class="tag">&lt;a</span>
+          <span class="attr">href</span>=<span class="value">"about.html"</span
+          ><span class="tag">&gt;</span><span class="text">من نحن</span
+          ><span class="tag">&lt;/a&gt;</span><br />
+          <span class="tag">&lt;/body&gt;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>
+            لا يمكن أن تحتوي الصفحة على أكثر من عنصر
+            <code>&lt;base&gt;</code> واحد
+          </li>
+          <li>
+            يجب وضع <code>&lt;base&gt;</code> داخل <code>&lt;head&gt;</code>
+          </li>
+          <li>
+            تأثير <code>&lt;base&gt;</code> ينطبق على جميع الروابط النسبية في
+            الصفحة
+          </li>
+          <li>
+            الروابط المطلقة (التي تبدأ بـ http:// أو https://) لا تتأثر بـ
+            <code>&lt;base&gt;</code>
+          </li>
+          <li>
+            استخدام <code>target="_blank"</code> في
+            <code>&lt;base&gt;</code> يعني فتح كل الروابط في نافذة جديدة
+          </li>
+          <li>
+            يجب أن يأتي <code>&lt;base&gt;</code> قبل أي عناصر أخرى تستخدم
+            عناوين URL
+          </li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

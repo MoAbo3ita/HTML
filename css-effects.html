@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS - التأثيرات | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="active">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>CSS - التأثيرات والحالات (Effects)</h1>
+      <p>
+        تأثيرات CSS تضيف التفاعلية والجمالية للعناصر. تشمل التأثيرات hover،
+        transitions، opacity، و visibility.
+      </p>
+
+      <!-- ==================== hover ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">:hover</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          الحالة الزائفة <code>:hover</code> تُطبق الأنماط عندما يكون مؤشر
+          الفأرة فوق العنصر. تُستخدم لتوفير تغذية راجعة بصرية للمستخدم، مثل
+          تغيير لون الروابط، تكبير الأزرار، أو إظهار معلومات إضافية.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <p>
+          تعمل مع أي عنصر HTML. يمكن تطبيقها على العنصر نفسه أو على أبنائه (مثل
+          <code>.card:hover .details</code> لإظهار تفاصيل عند التمرير على
+          البطاقة).
+        </p>
+
+        <span class="label">📦 النوع</span>
+        <p>Effect / Pseudo-class.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يقوم المتصفح بتطبيق الأنماط عند تحرك الفأرة فوق العنصر.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* تغيير لون الرابط */</span><br />
+          <span class="text">a:hover &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">color</span>:
+          <span class="value">#e94560</span>;<br />
+          &nbsp;&nbsp;<span class="attr">text-decoration</span>:
+          <span class="value">underline</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تكبير الزر */</span><br />
+          <span class="text">.button:hover &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">transform</span>:
+          <span class="value">scale(1.05)</span>;<br />
+          &nbsp;&nbsp;<span class="attr">box-shadow</span>:
+          <span class="value">0 4px 8px rgba(0,0,0,0.2)</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* إظهار عنصر مخفي */</span><br />
+          <span class="text">.card:hover .details &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">opacity</span>:
+          <span class="value">1</span>;<br />
+          &nbsp;&nbsp;<span class="attr">visibility</span>:
+          <span class="value">visible</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تعمل على الأجهزة التي تستخدم اللمس (Touch devices)</li>
+          <li>استخدم media query <code>@media (hover: hover)</code> للتحقق</li>
+          <li>لا تخف محتوى مهم خلف hover فقط</li>
+          <li>يجب أن يكون لون hover واضحاً ومميزاً</li>
+        </ul>
+      </div>
+
+      <!-- ==================== transitions ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">transition</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>transition</code> تتيح تغيير قيم الخصائص بشكل تدريجي
+          (Smooth) على مدى فترة زمنية. تُستخدم لإنشاء حركات ناعمة عند تغيير
+          الأنماط (مثل hover)، بدلاً من التغيير الفوري.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية</th>
+            <th>الوصف</th>
+            <th>أمثلة</th>
+          </tr>
+          <tr>
+            <td><code>transition-property</code></td>
+            <td>الخصائص المطلوب تحريكها</td>
+            <td>all, color, width, transform</td>
+          </tr>
+          <tr>
+            <td><code>transition-duration</code></td>
+            <td>المدة الزمنية</td>
+            <td>0.3s, 500ms</td>
+          </tr>
+          <tr>
+            <td><code>transition-timing-function</code></td>
+            <td>منحنى السرعة</td>
+            <td>ease, linear, ease-in, ease-out, cubic-bezier()</td>
+          </tr>
+          <tr>
+            <td><code>transition-delay</code></td>
+            <td>التأخير قبل البدء</td>
+            <td>0.2s, 1s</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Effect / Property.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          عند تغيير خاصية CSS (مثل hover)، يقوم المتصفح بتحريك التغيير بشكل
+          تدريجي بدلاً من الفوري.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* انتقال بسيط */</span><br />
+          <span class="text">.button &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">background-color</span>:
+          <span class="value">blue</span>;<br />
+          &nbsp;&nbsp;<span class="attr">transition</span>:
+          <span class="value">background-color 0.3s ease</span>;<br />
+          <span class="text">&#125;</span><br />
+          <span class="text">.button:hover &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">background-color</span>:
+          <span class="value">red</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* انتقال متعدد الخصائص */</span><br />
+          <span class="text">.card &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">transform</span>:
+          <span class="value">scale(1)</span>;<br />
+          &nbsp;&nbsp;<span class="attr">box-shadow</span>:
+          <span class="value">0 2px 4px rgba(0,0,0,0.1)</span>;<br />
+          &nbsp;&nbsp;<span class="attr">transition</span>:
+          <span class="value">transform 0.3s ease, box-shadow 0.3s ease</span
+          >;<br />
+          <span class="text">&#125;</span><br />
+          <span class="text">.card:hover &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">transform</span>:
+          <span class="value">scale(1.05)</span>;<br />
+          &nbsp;&nbsp;<span class="attr">box-shadow</span>:
+          <span class="value">0 8px 16px rgba(0,0,0,0.2)</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>استخدم transitions للحركات البسيطة (hover, focus)</li>
+          <li>
+            تجنب تحريك <code>width/height/top/left</code> - استخدم
+            <code>transform</code> لأفضل أداء
+          </li>
+          <li>الحد الأقصى للمدة الموصى به: 0.5 ثانية</li>
+          <li>استخدم <code>transition: all</code> بحذر - قد يؤثر على الأداء</li>
+        </ul>
+      </div>
+
+      <!-- ==================== opacity ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">opacity</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>opacity</code> تحدد درجة شفافية العنصر. قيمة 1 تعني غير
+          شفاف (مرئي بالكامل)، و 0 تعني شفاف بالكامل (غير مرئي). القيم بين 0 و 1
+          تعني شفافية جزئية.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>القيمة</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td>0</td>
+            <td>شفاف بالكامل (غير مرئي)</td>
+          </tr>
+          <tr>
+            <td>0.5</td>
+            <td>شفاف نصفياً</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>غير شفاف (افتراضي)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property / Effect.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تطبق الشفافية على العنصر وأبنائه بالكامل.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.fade &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">opacity</span>:
+          <span class="value">0.5</span>;<br />
+          &nbsp;&nbsp;<span class="attr">transition</span>:
+          <span class="value">opacity 0.3s</span>;<br />
+          <span class="text">&#125;</span><br />
+          <span class="text">.fade:hover &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">opacity</span>:
+          <span class="value">1</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.hidden &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">opacity</span>:
+          <span class="value">0</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تتوارث (Not Inherited)</li>
+          <li>
+            العنصر بـ <code>opacity: 0</code> لا يزال يحجز مساحة ويستقبل الأحداث
+          </li>
+          <li>
+            لإخفاء العنصر تماماً، استخدم <code>display: none</code> أو
+            <code>visibility: hidden</code>
+          </li>
+          <li>تأثير opacity أفضل أداءً من تغيير background-color</li>
+        </ul>
+      </div>
+
+      <!-- ==================== visibility ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">visibility</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>visibility</code> تحدد ما إذا كان العنصر مرئياً أم لا. على
+          عكس <code>display: none</code>، العنصر بـ
+          <code>visibility: hidden</code> يبقى يحجز مساحته في التخطيط - فقط يصبح
+          غير مرئي.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>القيمة</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>visible</code></td>
+            <td>مرئي (افتراضي)</td>
+          </tr>
+          <tr>
+            <td><code>hidden</code></td>
+            <td>غير مرئي لكن يحجز المساحة</td>
+          </tr>
+          <tr>
+            <td><code>collapse</code></td>
+            <td>للجداول - يخفي الصف/العمود ويُفقد المساحة</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property / Effect.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>يخفي العنصر مع الحفاظ على مساحته في التخطيط.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="text">.invisible &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">visibility</span>:
+          <span class="value">hidden</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="text">.show &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">visibility</span>:
+          <span class="value">visible</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>العنصر hidden لا يزال يحجز مساحة (على عكس display: none)</li>
+          <li>لا يستقبل الأحداث (Click, Hover) عندما يكون hidden</li>
+          <li>يمكن استخدامه مع transition للـ fade</li>
+          <li>collapse للجداول أفضل من hidden</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS - أنظمة التخطيط | موسوعة تطوير الويب</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>موسوعة تعلم تطوير الويب</h1>
+      <p>مرجع شامل لتعلم HTML و CSS و JavaScript</p>
+    </header>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="html-structure.html" class="">HTML - الهيكل</a>
+      <a href="html-metadata.html" class="">HTML - البيانات الوصفية</a>
+      <a href="html-text.html" class="">HTML - النصوص</a>
+      <a href="html-links.html" class="">HTML - الروابط</a>
+      <a href="html-media.html" class="">HTML - الوسائط</a>
+      <a href="html-layout.html" class="">HTML - التخطيط</a>
+      <a href="html-lists.html" class="">HTML - القوائم</a>
+      <a href="html-tables.html" class="">HTML - الجداول</a>
+      <a href="html-forms.html" class="">HTML - النماذج</a>
+      <a href="html-interactive.html" class="">HTML - التفاعلية</a>
+      <a href="html-classification.html" class="">HTML - التصنيف</a>
+      <a href="html-advanced.html" class="">HTML - المتقدم</a>
+      <a href="css-selectors.html" class="">CSS - المحددات</a>
+      <a href="css-properties.html" class="">CSS - الخصائص</a>
+      <a href="css-layout.html" class="active">CSS - التخطيط</a>
+      <a href="css-positioning.html" class="">CSS - الموضع</a>
+      <a href="css-effects.html" class="">CSS - التأثيرات</a>
+      <a href="css-boxmodel.html" class="">CSS - نموذج الصندوق</a>
+      <a href="css-responsive.html" class="">CSS - التصميم المتجاوب</a>
+      <a href="js-basics.html" class="">JS - الأساسيات</a>
+      <a href="js-operators.html" class="">JS - المعاملات</a>
+      <a href="js-controlflow.html" class="">JS - التحكم</a>
+      <a href="js-loops.html" class="">JS - الحلقات</a>
+      <a href="js-functions.html" class="">JS - الدوال</a>
+      <a href="js-dom.html" class="">JS - DOM</a>
+      <a href="js-events.html" class="">JS - الأحداث</a>
+    </nav>
+    <main class="container">
+      <h1>CSS - أنظمة التخطيط (Layout Systems)</h1>
+      <p>
+        أنظمة التخطيط في CSS تتحكم في كيفية توزيع العناصر في الصفحة. تشمل هذه
+        الأنظمة: display العادي، Flexbox، Grid، و float القديم.
+      </p>
+
+      <!-- ==================== display ==================== -->
+      <div class="card">
+        <h2>📌 الخاصية: <span class="tag-display">display</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>display</code> تحدد كيفية عرض العنصر في الصفحة. هي الخاصية
+          الأساسية التي تحدد نوع صندوق العرض (Box Type) للعنصر. تؤثر على كيفية
+          ترتيب العنصر، وعلاقته بالعناصر المجاورة، وما إذا كان يبدأ سطراً
+          جديداً.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>القيمة</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>block</code></td>
+            <td>يشغل العرض الكامل، يبدأ سطراً جديداً</td>
+          </tr>
+          <tr>
+            <td><code>inline</code></td>
+            <td>يبقى ضمن تدفق النص، يأخذ العرض اللازم</td>
+          </tr>
+          <tr>
+            <td><code>inline-block</code></td>
+            <td>يبقى inline لكن يقبل width/height/margin</td>
+          </tr>
+          <tr>
+            <td><code>none</code></td>
+            <td>يُخفي العنصر تماماً (لا يحجز مساحة)</td>
+          </tr>
+          <tr>
+            <td><code>flex</code></td>
+            <td>تفعيل Flexbox للأب</td>
+          </tr>
+          <tr>
+            <td><code>grid</code></td>
+            <td>تفعيل Grid للأب</td>
+          </tr>
+          <tr>
+            <td><code>table</code></td>
+            <td>يعمل كجدول</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Property / Layout.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>تغيير نوع صندوق العرض يؤثر على كل جوانب التخطيط للعنصر.</p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* إظهار روابط كـ Block */</span><br />
+          <span class="text">nav a &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">display</span>:
+          <span class="value">block</span>;<br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">10px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* inline-block للأزرار جنباً إلى جنب */</span
+          ><br />
+          <span class="text">.button &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">display</span>:
+          <span class="value">inline-block</span>;<br />
+          &nbsp;&nbsp;<span class="attr">padding</span>:
+          <span class="value">10px 20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* إخفاء العنصر */</span><br />
+          <span class="text">.hidden &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">display</span>:
+          <span class="value">none</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>لا تتوارث (Not Inherited)</li>
+          <li>
+            <code>display: none</code> يُزيل العنصر من التخطيط (على عكس
+            <code>visibility: hidden</code>)
+          </li>
+          <li>
+            <code>inline-block</code> مفيد لإنشاء عناصر جانبية مع الحفاظ على
+            خصائص Block
+          </li>
+          <li>تغيير <code>display</code> يؤثر على الأبناء أيضاً</li>
+        </ul>
+      </div>
+
+      <!-- ==================== Flexbox ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">Flexbox</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          Flexbox (Flexible Box Layout) هو نظام تخطيط أحادي البعد
+          (One-dimensional) يُستخدم لتوزيع العناصر ضمن صف أو عمود. يوفر طريقة
+          فعالة ومرنة لتنظيم العناصر، ومحاذاتها، وتوزيع المساحة بينها.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية (الأب)</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>display: flex</code></td>
+            <td>تفعيل Flexbox</td>
+          </tr>
+          <tr>
+            <td><code>flex-direction</code></td>
+            <td>الاتجاه: row, row-reverse, column, column-reverse</td>
+          </tr>
+          <tr>
+            <td><code>justify-content</code></td>
+            <td>
+              محاذاة أفقية: flex-start, center, flex-end, space-between,
+              space-around, space-evenly
+            </td>
+          </tr>
+          <tr>
+            <td><code>align-items</code></td>
+            <td>
+              محاذاة رأسية: stretch, flex-start, center, flex-end, baseline
+            </td>
+          </tr>
+          <tr>
+            <td><code>flex-wrap</code></td>
+            <td>الالتفاف: nowrap, wrap, wrap-reverse</td>
+          </tr>
+          <tr>
+            <td><code>gap</code></td>
+            <td>المسافة بين العناصر</td>
+          </tr>
+          <tr>
+            <th>الخاصية (الابن)</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>flex</code></td>
+            <td>مختصر لـ flex-grow, flex-shrink, flex-basis</td>
+          </tr>
+          <tr>
+            <td><code>align-self</code></td>
+            <td>محاذاة فردية للابن</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Layout.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يتم ترتيب الأبناء (Flex Items) على المحور الرئيسي (Main Axis) حسب
+          <code>flex-direction</code>. <code>justify-content</code> يتحكم في
+          توزيع المساحة على المحور الرئيسي، و <code>align-items</code> على
+          المحور العرضي (Cross Axis).
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* تخطيط مرن أفقي مع توسيط */</span><br />
+          <span class="text">.navbar &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">display</span>:
+          <span class="value">flex</span>;<br />
+          &nbsp;&nbsp;<span class="attr">flex-direction</span>:
+          <span class="value">row</span>;<br />
+          &nbsp;&nbsp;<span class="attr">justify-content</span>:
+          <span class="value">space-between</span>;<br />
+          &nbsp;&nbsp;<span class="attr">align-items</span>:
+          <span class="value">center</span>;<br />
+          &nbsp;&nbsp;<span class="attr">gap</span>:
+          <span class="value">20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* عنصر ينمو ليملأ المساحة */</span><br />
+          <span class="text">.main-content &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">flex</span>:
+          <span class="value">1</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تخطيط عمودي */</span><br />
+          <span class="text">.sidebar &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">display</span>:
+          <span class="value">flex</span>;<br />
+          &nbsp;&nbsp;<span class="attr">flex-direction</span>:
+          <span class="value">column</span>;<br />
+          &nbsp;&nbsp;<span class="attr">gap</span>:
+          <span class="value">10px</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>Flexbox أحادي البعد (صف أو عمود واحد)</li>
+          <li>
+            استخدم <code>flex-wrap: wrap</code> للسماح بالالتفاف على الشاشات
+            الصغيرة
+          </li>
+          <li>
+            <code>gap</code> هي الطريقة الحديثة لإضافة مسافات (تعمل في كل
+            المتصفحات الحديثة)
+          </li>
+          <li>لا تستخدم margins للمسافات في Flexbox - استخدم gap</li>
+        </ul>
+      </div>
+
+      <!-- ==================== CSS Grid ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">CSS Grid</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          CSS Grid هو نظام تخطيط ثنائي البعد (Two-dimensional) يُستخدم لإنشاء
+          تخطيطات شبكية معقدة. على عكس Flexbox الذي يعمل في اتجاه واحد، يتيح
+          Grid التحكم في الصفوف والأعمدة معاً.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>الخاصية (الأب)</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>display: grid</code></td>
+            <td>تفعيل Grid</td>
+          </tr>
+          <tr>
+            <td><code>grid-template-columns</code></td>
+            <td>تعريف الأعمدة (مثل 1fr 2fr 1fr أو repeat(3, 1fr))</td>
+          </tr>
+          <tr>
+            <td><code>grid-template-rows</code></td>
+            <td>تعريف الصفوف</td>
+          </tr>
+          <tr>
+            <td><code>gap / row-gap / column-gap</code></td>
+            <td>المسافات بين الخلايا</td>
+          </tr>
+          <tr>
+            <td><code>grid-template-areas</code></td>
+            <td>تسمية المناطق للتخطيط</td>
+          </tr>
+          <tr>
+            <th>الخاصية (الابن)</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>grid-column</code></td>
+            <td>العمود/الأعمدة المشغولة</td>
+          </tr>
+          <tr>
+            <td><code>grid-row</code></td>
+            <td>الصف/الصفوف المشغولة</td>
+          </tr>
+          <tr>
+            <td><code>grid-area</code></td>
+            <td>تعيين منطقة مسماه</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Layout.</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          يتم تعريف شبكة من الصفوف والأعمدة. العناصر تُوضع في هذه الشبكة. يمكن
+          للعناصر امتداد عدة خلايا.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* شبكة ثلاثة أعمدة متساوية */</span><br />
+          <span class="text">.grid-3 &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">display</span>:
+          <span class="value">grid</span>;<br />
+          &nbsp;&nbsp;<span class="attr">grid-template-columns</span>:
+          <span class="value">repeat(3, 1fr)</span>;<br />
+          &nbsp;&nbsp;<span class="attr">gap</span>:
+          <span class="value">20px</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* شبكة متجاوبة */</span><br />
+          <span class="text">.responsive-grid &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">display</span>:
+          <span class="value">grid</span>;<br />
+          &nbsp;&nbsp;<span class="attr">grid-template-columns</span>:
+          <span class="value">repeat(auto-fit, minmax(250px, 1fr))</span>;<br />
+          &nbsp;&nbsp;<span class="attr">gap</span>:
+          <span class="value">1.5rem</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تخطيط بمناطق مسماه */</span><br />
+          <span class="text">.layout &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">display</span>:
+          <span class="value">grid</span>;<br />
+          &nbsp;&nbsp;<span class="attr">grid-template-areas</span>:
+          <span class="value"
+            >"header header" "sidebar main" "footer footer"</span
+          >;<br />
+          &nbsp;&nbsp;<span class="attr">grid-template-columns</span>:
+          <span class="value">200px 1fr</span>;<br />
+          <span class="text">&#125;</span><br />
+          <span class="text"
+            >.header &#123; <span class="attr">grid-area</span>:
+            <span class="value">header</span>; &#125;</span
+          ><br />
+          <span class="text"
+            >.sidebar &#123; <span class="attr">grid-area</span>:
+            <span class="value">sidebar</span>; &#125;</span
+          ><br />
+          <span class="text"
+            >.main &#123; <span class="attr">grid-area</span>:
+            <span class="value">main</span>; &#125;</span
+          ><br />
+          <span class="text"
+            >.footer &#123; <span class="attr">grid-area</span>:
+            <span class="value">footer</span>; &#125;</span
+          >
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>Grid ثنائي البعد (صفوف + أعمدة) - مثالي للتخطيطات الكلية</li>
+          <li>
+            استخدم <code>repeat()</code> و <code>minmax()</code> للشبكات
+            المتجاوبة
+          </li>
+          <li>
+            استخدم <code>auto-fit</code> أو <code>auto-fill</code> لإنشاء أعمدة
+            ديناميكية
+          </li>
+          <li>
+            يمكن مزج Grid و Flexbox (Grid للتخطيط الكلي، Flexbox للمكونات)
+          </li>
+        </ul>
+      </div>
+
+      <!-- ==================== Float ==================== -->
+      <div class="card">
+        <h2>📌 المفهوم: <span class="tag-display">float</span></h2>
+        <span class="label">🧠 الهدف</span>
+        <p>
+          خاصية <code>float</code> كانت تُستخدم قديماً لإنشاء تخطيطات متعددة
+          الأعمدة ومحاذاة الصور مع النص. تُزيح العنصر إلى اليمين أو اليسار وتسمح
+          للمحتوى بالالتفاف حوله. اليوم، تم استبدالها بـ Flexbox و Grid في معظم
+          الاستخدامات.
+        </p>
+
+        <span class="label">⚙️ التفاصيل</span>
+        <table class="data-table">
+          <tr>
+            <th>القيمة</th>
+            <th>الوصف</th>
+          </tr>
+          <tr>
+            <td><code>left</code></td>
+            <td>إزاحة لليسار</td>
+          </tr>
+          <tr>
+            <td><code>right</code></td>
+            <td>إزاحة لليمين</td>
+          </tr>
+          <tr>
+            <td><code>none</code></td>
+            <td>بدون إزاحة (افتراضي)</td>
+          </tr>
+        </table>
+
+        <span class="label">📦 النوع</span>
+        <p>Layout (Legacy).</p>
+
+        <span class="label">🔁 كيف يعمل</span>
+        <p>
+          تُزيح العنصر إلى الاتجاه المحدد وتسمح للمحتوى المجاور بالالتفاف حوله.
+          يجب استخدام <code>clear</code> لمنع الالتفاف.
+        </p>
+
+        <span class="label">🧪 مثال عملي</span>
+        <div class="code-block">
+          <span class="comment">/* صورة ملتفة بالنص */</span><br />
+          <span class="text">.float-left &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">float</span>:
+          <span class="value">left</span>;<br />
+          &nbsp;&nbsp;<span class="attr">margin</span>:
+          <span class="value">0 15px 15px 0</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* منع الالتفاف */</span><br />
+          <span class="text">.clear &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">clear</span>:
+          <span class="value">both</span>;<br />
+          <span class="text">&#125;</span><br /><br />
+          <span class="comment">/* تخطيط أعمدة قديم (غير مستحسن) */</span><br />
+          <span class="text">.column &#123;</span><br />
+          &nbsp;&nbsp;<span class="attr">float</span>:
+          <span class="value">left</span>;<br />
+          &nbsp;&nbsp;<span class="attr">width</span>:
+          <span class="value">50%</span>;<br />
+          <span class="text">&#125;</span>
+        </div>
+
+        <span class="label">⚠️ ملاحظات</span>
+        <ul class="notes-list">
+          <li>تجنب استخدام float للتخطيطات - استخدم Flexbox أو Grid</li>
+          <li>float لا يزال مفيداً لمحاذاة الصور مع النص</li>
+          <li>استخدم <code>clearfix</code> لإصلاح مشاكل float</li>
+          <li>float يُخرج العنصر من تدفق العادي (Normal Flow)</li>
+        </ul>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>By Mohamed Hany Abo3ita</p>
+    </footer>
+  </body>
+</html>
